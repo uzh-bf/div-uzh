@@ -1,0 +1,54 @@
+import React, { Component } from "react"
+import { withTranslation } from "react-i18next"
+import styled from "styled-components"
+import LanguageSwitcher from "./LanguageSwitcher"
+
+const Title = styled.h1`
+  font-size: 1.5em;
+  text-align: left;
+  color: white;
+`;
+
+const Subtitle = styled.p`
+  font-size: 1em;
+  text-align: left top;
+  color: white;
+`;
+
+//https://stackoverflow.com/questions/10272605/align-two-inline-blocks-left-and-right-on-same-line
+const TagLanguageWrapper = styled.div`
+  display: flex;
+  justify-content: space-between;
+`;
+
+const Tag = styled.button`
+  padding: 0.4em;
+  border: 1px solid white;
+  border-radius: 3px;
+  color: white;
+  background: transparent;
+`;
+
+
+class Header extends Component {
+    render() {
+        const { t } = this.props
+        return (
+          <div>
+            <TagLanguageWrapper>
+              <Tag>
+                {t("toolbox")}
+              </Tag>
+              <LanguageSwitcher/>
+            </TagLanguageWrapper>
+            <Title>
+              {t("title")}
+            </Title>
+            <Subtitle>
+              {t("subtitle")}
+            </Subtitle>
+          </div>
+        )
+    }
+}
+export default withTranslation()(Header)

@@ -1,0 +1,8 @@
+html,body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../images/background_fade.png);
+    background-color: #f3e4e5;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
