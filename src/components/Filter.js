@@ -6,7 +6,7 @@ import Header from "./FilterHeader"
 
 const Content = styled.div`
     padding: 1em;
-    background: white;
+    background-color: white;
 `;
 
 const FilterTitle = styled.h2`

@@ -17,6 +17,7 @@ export default index => (
     <Wrapper>
         <PageHeader/>   
         <Filter/> 
+        <br/>
         <Grid/>
     </Wrapper>
 )

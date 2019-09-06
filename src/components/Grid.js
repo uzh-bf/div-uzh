@@ -1,18 +1,22 @@
 import React, { Component } from "react"
+import styled from "styled-components"
+
+import GridTile from "./GridTile";
+
+const TileWrapper = styled.section`
+  display: flex;
+  justify-content: flex-start;
+`;
 
 class Grid extends Component {
     render() {
         return (
-            <div>
-                <div class="my-grid">
-                    <div class="item">Hund</div>
-                    <div class="item">Katze</div>
-                    <div class="item">Maus</div>
-                    <div class="item">Vogel</div>
-                    <div class="item">Giraffe</div>
-                    <div class="item">Elefant</div>
-                </div>
-            </div>
+            <TileWrapper>
+                <GridTile title="A" subtitle="a" category="Schriften" cost="gratis"/>
+                <GridTile title="B" subtitle="b" category="Tools" cost="kostenpflichtig"/>
+                <GridTile title="C" subtitle="c" category="Tools" cost="gratis"/>
+                <GridTile title="D" subtitle="d" category="Schriften" cost="gratis"/>
+            </TileWrapper>
         )
     }
 }
