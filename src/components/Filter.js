@@ -1,6 +1,6 @@
 import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
-import styled, { css } from "styled-components"
+import styled from "styled-components"
 
 import Header from "./FilterHeader"
 
@@ -17,16 +17,15 @@ const FilterTitle = styled.h2`
 
 class Filter extends Component {
     render() {
-        const { t } = this.props
         return (
           <div>
               <Header/>
               <Content>
-                  <FilterTitle>TEST</FilterTitle>
-                  <FilterTitle>TEST</FilterTitle>
-                  <FilterTitle>TEST</FilterTitle>
-                  <FilterTitle>TEST</FilterTitle>
-                  <FilterTitle>TEST</FilterTitle>
+                  <FilterTitle>Haustiere</FilterTitle>
+                  <FilterTitle>Wüste</FilterTitle>
+                  <FilterTitle>Bli</FilterTitle>
+                  <FilterTitle>Bla</FilterTitle>
+                  <FilterTitle>Blu</FilterTitle>
               </Content>
           </div>
         )

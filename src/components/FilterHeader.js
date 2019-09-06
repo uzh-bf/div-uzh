@@ -1,6 +1,6 @@
 import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
-import styled, { css } from "styled-components"
+import styled from "styled-components"
 
 const Title = styled.p`
   font-size: 1em;
