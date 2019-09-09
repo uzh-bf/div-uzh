@@ -1,4 +1,5 @@
-import React from "react"
+import React, { Component } from "react"
+import { graphql } from 'gatsby'
 import styled from "styled-components"
 
 //internationalization
@@ -13,11 +14,41 @@ const Wrapper = styled.div `
     padding: 3em;
 `;
 
-export default index => (
-    <Wrapper>
-        <PageHeader/>   
-        <Filter/> 
-        <br/>
-        <Grid/>
-    </Wrapper>
-)
+class Index extends Component {
+    render() {
+        return (
+            <Wrapper>
+                <PageHeader/>   
+                <Filter data={this.props.data.allFiltersCsv}/> 
+                <br/>
+                <Grid data={this.props.data.allToolsCsv}/>
+            </Wrapper>
+        )
+    }
+}
+
+export default Index
+
+export const GridQuery = graphql`
+  query {
+    allToolsCsv {
+        edges {
+            node {
+                key
+                title
+                link
+        }
+      }
+    }
+    allFiltersCsv {
+        edges {
+            node {
+                title
+                filter1
+                filter2
+                filter3
+            }
+        }
+    } 
+  }
+`

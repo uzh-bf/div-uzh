@@ -3,30 +3,25 @@ import { withTranslation } from "react-i18next"
 import styled from "styled-components"
 
 import Header from "./FilterHeader"
+import Column from "./FilterColumn"
 
 const Content = styled.div`
-    padding: 1em;
+    display: flex;
+    justify-content: flex-start;
     background-color: white;
-`;
-
-const FilterTitle = styled.h2`
-    margin: 0;
-    font-size: 1em;
-    color: black;
 `;
 
 class Filter extends Component {
     render() {
+        const filters = this.props.data.edges
         return (
-          <div>
-              <Header/>
-              <Content>
-                  <FilterTitle>Haustiere</FilterTitle>
-                  <FilterTitle>Wüste</FilterTitle>
-                  <FilterTitle>Bli</FilterTitle>
-                  <FilterTitle>Bla</FilterTitle>
-                  <FilterTitle>Blu</FilterTitle>
-              </Content>
+            <div>
+                <Header/>
+                <Content>
+                    {filters.map((element, i) => (
+                        <Column key={ i } data={ element } />
+                    ))}
+                </Content>
           </div>
         )
     }

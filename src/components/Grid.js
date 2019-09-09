@@ -10,12 +10,14 @@ const TileWrapper = styled.section`
 
 class Grid extends Component {
     render() {
+        const tools = this.props.data.edges
         return (
             <TileWrapper>
-                <GridTile title="A" subtitle="a" category="Schriften" cost="gratis"/>
-                <GridTile title="B" subtitle="b" category="Tools" cost="kostenpflichtig"/>
-                <GridTile title="C" subtitle="c" category="Tools" cost="gratis"/>
-                <GridTile title="D" subtitle="d" category="Schriften" cost="gratis"/>
+                {tools.map((row, i) => (
+                <GridTile key={row.node.key} title={row.node.title} link={row.node.link}/>
+                        )
+                    )
+                }
             </TileWrapper>
         )
     }

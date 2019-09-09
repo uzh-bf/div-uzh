@@ -10,10 +10,10 @@ module.exports = {
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        name: `images`,
-        path: path.join(__dirname, `src`, `images`),
+        path: `${__dirname}/src/data`,
+        name: `data`,
       },
     },
-    `gatsby-transformer-sharp`,
-    `gatsby-plugin-sharp`]
+    `gatsby-transformer-csv`,
+  ]
 }
