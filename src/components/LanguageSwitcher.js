@@ -12,12 +12,18 @@ const Language = styled.button`
 
     :hover {
         text-decoration:underline;
+        background-color:white;
+        color:black;
     }
 `;
 
 const Wrapper = styled.div`
 `;
 
+/**
+ * Component to so the user can choose a language manually.
+ * The language is however determined automatically from the users browser settings.
+ */
 class LanguageSwitcher extends Component {
     render () {
         const changeLanguage = (lng) => {

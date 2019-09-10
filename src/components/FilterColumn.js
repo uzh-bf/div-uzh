@@ -1,10 +1,10 @@
 import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
 import styled from "styled-components"
+import LabledCheckbox from "./Checkbox";
 
-const Content = styled.div`
+const Content = styled.table`
     margin: 1em;
-    background-color: red;
 `;
 
 class Column extends Component {
@@ -12,11 +12,11 @@ class Column extends Component {
         const { t } = this.props
         const data = this.props.data.node
         return (
-          <Content>
-            <h2>{t(data.title)}</h2>
-            <p>{t(data.filter1)}</p>
-            <p>{t(data.filter2)}</p>
-            <p>{t(data.filter3)}</p>
+            <Content>
+                <tr>{t(data.title)}</tr>
+                <tr><LabledCheckbox label={ t(data.filter1) }/></tr>
+                <tr><LabledCheckbox label={ t(data.filter2) }/></tr>
+                <tr><LabledCheckbox label={ t(data.filter3) }/></tr>
           </Content>
         )
     }

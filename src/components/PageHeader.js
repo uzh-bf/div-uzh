@@ -29,7 +29,9 @@ const Tag = styled.button`
   background: transparent;
 `;
 
-
+/**
+ * Simple Header of the page with a title, subtitle and the language buttons
+ */
 class Header extends Component {
     render() {
         const { t } = this.props

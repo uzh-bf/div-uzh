@@ -18,7 +18,7 @@ class Filter extends Component {
             <div>
                 <Header/>
                 <Content>
-                    {filters.map((element, i) => (
+                    {filters.map((element, i) => ( // TODO filter elements
                         <Column key={ i } data={ element } />
                     ))}
                 </Content>
