@@ -6,8 +6,10 @@ import Header from "./FilterHeader"
 import Column from "./FilterColumn"
 
 const Content = styled.div`
-  display: flex;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-gap: 1rem;
+  padding: 1em;
   background-color: white;
 `;
 

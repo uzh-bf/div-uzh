@@ -4,7 +4,6 @@ import styled from "styled-components"
 import LabledCheckbox from "./Checkbox";
 
 const Content = styled.table`
-  margin: 1em;
 `;
 
 class Column extends Component {
