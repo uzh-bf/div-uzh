@@ -1,5 +1,5 @@
 {
-  "name": "DigiViz",
+  "name": "digviz",
   "private": true,
   "description": "Digitial Visualization",
   "version": "0.1.0",
@@ -32,5 +32,5 @@
   },
   "devDependencies": {
     "prettier": "^1.18.2"
-  },
+  }
 }
