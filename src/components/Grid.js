@@ -4,8 +4,9 @@ import styled from "styled-components"
 import GridTile from "./GridTile";
 
 const TileWrapper = styled.section`
-  display: flex;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-gap: 1rem;
 `;
 
 class Grid extends Component {
