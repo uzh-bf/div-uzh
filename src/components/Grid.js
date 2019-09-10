@@ -9,17 +9,17 @@ const TileWrapper = styled.section`
 `;
 
 class Grid extends Component {
-    render() {
-        const tools = this.props.data.edges
-        return (
-            <TileWrapper>
-                {tools.map((row, i) => (
-                <GridTile key={row.node.key} title={row.node.title} link={row.node.link}/>
-                        )
-                    )
-                }
-            </TileWrapper>
-        )
-    }
+  render() {
+    const tools = this.props.data.edges
+    return (
+      <TileWrapper>
+        {tools.map((row, i) => (
+        <GridTile key={row.node.key} title={row.node.title} link={row.node.link}/>
+                )
+            )
+        }
+      </TileWrapper>
+    )
+  }
 }
 export default Grid;

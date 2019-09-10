@@ -6,9 +6,9 @@ import Header from "./FilterHeader"
 import Column from "./FilterColumn"
 
 const Content = styled.div`
-    display: flex;
-    justify-content: flex-start;
-    background-color: white;
+  display: flex;
+  justify-content: flex-start;
+  background-color: white;
 `;
 
 class Filter extends Component {

@@ -3,6 +3,7 @@ import { withTranslation } from "react-i18next"
 import styled from "styled-components"
 
 const Title = styled.p`
+  font-family: 'IBM Plex Sans';
   font-size: 1em;
   text-align: left;
   color: white;

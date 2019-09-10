@@ -4,12 +4,15 @@ import styled from "styled-components"
 import LanguageSwitcher from "./LanguageSwitcher"
 
 const Title = styled.h1`
-  font-size: 1.5em;
+  margin-bottom:0.25em;
+  font-size: 2em;
   text-align: left;
   color: white;
 `;
 
 const Subtitle = styled.p`
+  margin-top:0em;
+  font-family: 'IBM Plex Sans';
   font-size: 1em;
   text-align: left top;
   color: white;

@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css?family=Bitter');
 
 html {
-  font-family: 'IBM Plex Sans';
+  font-family: 'Bitter','IBM Plex Sans', sans-serif;
 }
 
 html,body {
