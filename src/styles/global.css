@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css?family=IBM+Plex+Sans');
+@import url('https://fonts.googleapis.com/css?family=Bitter');
+
+html {
+  font-family: 'IBM Plex Sans';
+}
+
 html,body {
     margin: 0;
     padding: 0;

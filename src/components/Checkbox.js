@@ -56,7 +56,7 @@ const Checkbox = ({ className, checked, ...props }) => (
 )
 
 class LabledCheckbox extends Component {
-    state = { checked: true }
+    state = { checked: false }
 
     handleCheckboxChange = event => {
       this.setState({ checked: event.target.checked })
