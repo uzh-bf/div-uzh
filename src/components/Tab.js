@@ -1,41 +1,15 @@
-import React, { Component } from 'react';
-import PropTypes from 'prop-types';
+import { Component } from "react";
 
 class Tab extends Component {
-  static propTypes = {
-    activeTab: PropTypes.string.isRequired,
-    label: PropTypes.string.isRequired,
-    onClick: PropTypes.func.isRequired,
-  };
-
-  onClick = () => {
-    const { label, onClick } = this.props;
-    onClick(label);
+  componentDidMount() {
+    this.props.addTab({
+      id: this.props.id,
+      title: this.props.title
+    });
   }
 
   render() {
-    const { 
-      onClick,
-      props: {
-        activeTab,
-        label,
-      },
-    } = this;
-
-    let className = 'tab-list-item';
-
-    if (activeTab === label) {
-      className += ' tab-list-active';
-    }
-
-    return (
-      <li 
-        className={className}
-        onClick={onClick}
-      >
-        {label}
-      </li>
-    );
+    return this.props.activeTab.id === this.props.id && this.props.children;
   }
 }
 

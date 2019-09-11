@@ -2,8 +2,16 @@ import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
 import styled from "styled-components"
 
-import Header from "./FilterHeader"
 import Column from "./FilterColumn"
+import Tabs from "./Tabs"
+
+const Title = styled.p`
+  font-family: 'IBM Plex Sans';
+  font-size: 1em;
+  text-align: left;
+  color: white;
+  margin-bottom: 0.25em;
+`
 
 const Content = styled.div`
   display: grid;
@@ -11,37 +19,31 @@ const Content = styled.div`
   grid-gap: 1rem;
   padding: 1em;
   background-color: white;
-`;
+`
 
 class Filter extends Component {
     render() {
-        const filters = this.props.data.edges
-        return (
-            <div>
-                <Header/>
+      const { t } = this.props
+      const filters = this.props.data.edges
+      return (
+          <div>
+            <Title>
+              {t("choose")}
+            </Title>
+            <Tabs activeTab={{id: "tab1"}}>
+              <Tabs.Tab id="tab1" title={t("media")}>
                 <Content>
-                    {filters.map((element, i) => ( // TODO filter elements
-                        <Column key={ i } data={ element } />
-                    ))}
+                  {filters.map((element, i) => ( // TODO filter elements
+                    <Column key={ i } data={ element } />
+                  ))}
                 </Content>
+              </Tabs.Tab>
+              <Tabs.Tab id="tab2" title={t("tools")}>
+                <Content>WORK IN PROGRESS</Content>
+              </Tabs.Tab>
+            </Tabs>
           </div>
-        )
+      )
     }
 }
 export default withTranslation()(Filter)
-
-/*
-<div>
-<Title>
-  {t("choose")}
-</Title>
-<Tabs>
-  <div label={t("media")}>
-    See ya later, Alligator!
-  </div>
-  <div label={t("tools")}>
-    After &apos;while, Crocodile!
-  </div>
-</Tabs>
-</div>
-*/
