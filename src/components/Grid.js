@@ -1,7 +1,10 @@
 import React, { Component } from "react"
 import styled from "styled-components"
 
-import GridTile from "./GridTile";
+const Tile = styled.div`
+  padding: 1em;
+  background-color: palevioletred;
+`;
 
 const TileWrapper = styled.section`
   display: grid;
@@ -23,4 +26,20 @@ class Grid extends Component {
     )
   }
 }
+
+// TODO translation?
+class GridTile extends Component {
+  render() {
+    return (
+      <Tile>
+        <h2>{this.props.title}</h2>
+        <a href= {this.props.link} target="_blank" rel="noopener noreferrer">CLICK</a>
+        <br/>
+        <p>{this.props.category}</p>
+        <p>{this.props.cost}</p>
+      </Tile>
+    )
+  }
+}
+
 export default Grid;

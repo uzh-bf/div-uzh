@@ -1,7 +1,8 @@
 import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
 import styled from "styled-components"
-import LanguageSwitcher from "./LanguageSwitcher"
+
+import LanguageSwitcher from "./util/LanguageSwitcher"
 
 const Title = styled.h1`
   margin-bottom:0.25em;

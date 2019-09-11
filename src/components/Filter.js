@@ -2,8 +2,8 @@ import React, { Component } from "react"
 import { withTranslation } from "react-i18next"
 import styled from "styled-components"
 
-import Column from "./FilterColumn"
-import Tabs from "./Tabs"
+import Column from "./util/FilterColumn"
+import Tabs from "./util/Tabs"
 
 const Title = styled.p`
   font-family: 'IBM Plex Sans';

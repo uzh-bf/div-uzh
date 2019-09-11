@@ -1,5 +1,5 @@
 import React, { Component } from "react"
-import i18n from "../i18n"
+import i18n from "../../i18n"
 import styled from "styled-components"
 
 const Language = styled.button`

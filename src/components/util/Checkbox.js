@@ -1,6 +1,7 @@
 import React, { Component } from 'react'
 import styled from 'styled-components'
-// TODO rewrite and check!
+
+// TODO rewrite!
 // Source: https://medium.com/@colebemis/building-a-checkbox-component-with-react-and-styled-components-8d3aa1d826dd
 const CheckboxContainer = styled.div`
   display: inline-block;
