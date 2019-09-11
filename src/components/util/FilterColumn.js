@@ -34,7 +34,7 @@ function getCheckboxes(t, items) {
   items.forEach(name => columns.push(
   <tr key={ name }>
     <td>
-      <LabledCheckbox key={ name } label={ t(name) }/>
+      <LabledCheckbox label={ t(name) }/>
     </td>
   </tr>))
   return columns

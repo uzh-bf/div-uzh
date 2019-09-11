@@ -46,10 +46,9 @@ function GridTile (props) {
   return (
     <Tile>
       <h2>{ data.name }</h2>
-      <a href= { props.link } target="_blank" rel="noopener noreferrer">CLICK</a>
+      <a href= { data.link } target="_blank" rel="noopener noreferrer">CLICK</a>
       <br/>
-      <p>{ data.category }</p>
-      <p>{ props.pricing }</p>
+      <p>{ data.output }</p>
     </Tile>
   )
 }
