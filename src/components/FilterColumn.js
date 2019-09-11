@@ -4,20 +4,42 @@ import styled from "styled-components"
 import LabledCheckbox from "./Checkbox";
 
 const Content = styled.table`
-`;
+`
+
+const Header = styled.th`
+  padding-bottom:0.25em;
+  text-align: left;
+`
 
 class Column extends Component {
   render() {
     const { t } = this.props
-      const data = this.props.data.node
-      return (
-          <Content>
-              <tr>{t(data.title)}</tr>
-              <tr><LabledCheckbox label={ t(data.filter1) }/></tr>
-              <tr><LabledCheckbox label={ t(data.filter2) }/></tr>
-              <tr><LabledCheckbox label={ t(data.filter3) }/></tr>
-          </Content>
-      )
+    const title = this.props.title
+    const items = this.props.items
+    return (
+        <Content>
+          <tbody>
+            <tr>
+              <Header>
+                { t(title)  }
+              </Header>
+            </tr>
+            {getCheckboxes(t, items)}
+          </tbody>
+        </Content>
+    )
   }
 }
+
+function getCheckboxes(t, items) {
+  const columns = [];
+  items.forEach(name => columns.push(
+  <tr>
+    <td>
+      <LabledCheckbox label={ t(name) }/>
+    </td>
+  </tr>));
+  return columns;
+}
+
 export default withTranslation()(Column)

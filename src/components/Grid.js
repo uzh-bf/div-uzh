@@ -15,7 +15,7 @@ class Grid extends Component {
     return (
       <TileWrapper>
         {tools.map((row, i) => (
-        <GridTile key={row.node.key} title={row.node.title} link={row.node.link}/>
+        <GridTile key={row.node.key} title={row.node.name} link={row.node.link}/>
                 )
             )
         }

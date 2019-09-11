@@ -14,6 +14,6 @@ module.exports = {
         name: `data`,
       },
     },
-    `gatsby-transformer-csv`,
+    `gatsby-transformer-json`,
   ]
 }

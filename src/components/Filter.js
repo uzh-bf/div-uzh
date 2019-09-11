@@ -23,8 +23,8 @@ const Content = styled.div`
 
 class Filter extends Component {
     render() {
-      const { t } = this.props
-      const filters = this.props.data.edges
+      const { t } = this.props;
+      const data = this.props.data
       return (
           <div>
             <Title>
@@ -33,9 +33,7 @@ class Filter extends Component {
             <Tabs activeTab={{id: "tab1"}}>
               <Tabs.Tab id="tab1" title={t("media")}>
                 <Content>
-                  {filters.map((element, i) => ( // TODO filter elements
-                    <Column key={ i } data={ element } />
-                  ))}
+                  {getFilterColumns(data)}
                 </Content>
               </Tabs.Tab>
               <Tabs.Tab id="tab2" title={t("tools")}>
@@ -46,4 +44,13 @@ class Filter extends Component {
       )
     }
 }
+
+function getFilterColumns(data) {
+  const columns = [];
+  data.edges.forEach(filter => 
+    columns.push(<Column key={ filter.node.title } title={ filter.node.title } items={ filter.node.items }/>));
+
+  return columns; 
+}
+
 export default withTranslation()(Filter)

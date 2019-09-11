@@ -11,44 +11,47 @@ import Filter from "../components/Filter"
 import Grid from "../components/Grid"
 
 const Wrapper = styled.div `
-    padding: 3em;
+  padding: 3em;
 `;
 
 class Index extends Component {
-    render() {
-        return (
-            <Wrapper>
-                <PageHeader/>   
-                <Filter data={this.props.data.allFiltersCsv}/> 
-                <br/>
-                <Grid data={this.props.data.allToolsCsv}/>
-            </Wrapper>
-        )
-    }
+  render() {
+    return (
+      <Wrapper>
+        <PageHeader/> 
+        <Filter data={ this.props.data.allFilterJson }/> 
+        <br/>
+        <Grid data={ this.props.data.allToolsJson }/>
+      </Wrapper>
+    )
+  }
 }
 
 export default Index
 
+//TODO move the querys to their components with StaticQuery
 export const GridQuery = graphql`
   query {
-    allToolsCsv {
-        edges {
-            node {
-                key
-                title
-                link
+    allFilterJson {
+      edges {
+        node {
+          title
+          items
         }
       }
     }
-    allFiltersCsv {
-        edges {
-            node {
-                title
-                filter1
-                filter2
-                filter3
-            }
+
+    allToolsJson {
+      edges {
+        node {
+          name
+          visualization
+          output
+          interaktiv
+          pricing
+          link
         }
-    } 
-  }
-`
+      }
+    }
+  }  
+`   

@@ -1,0 +1,106 @@
+[
+  {
+      "name": "Animaker",
+      "visualization": ["Präsentation", "Animation"],
+      "output": ["Präsentation", "Film"],
+      "interaktiv": "Nein",
+      "pricing": "0-39$ / Monat",
+      "link": "https://www.animaker.com/register/success"
+  },
+  {
+      "name": "Google Web Designer",
+      "visualization": ["Animation"],
+      "output": ["HTML 5 Website"],
+      "interaktiv": "Ja",
+      "pricing": "gratis",
+      "link": "https://webdesigner.withgoogle.com/"
+  },
+  {
+      "name": "Tumult Hype",
+      "visualization": ["Animation"],
+      "output": ["HTML 5 Website"],
+      "interaktiv": "Ja",
+      "pricing": "99$ (Mac online)",
+      "link": "https://tumult.com/hype/"
+  },
+  {
+      "name": "Atomi ActivePresenter",
+      "visualization": ["Screen Recording"],
+      "output": ["Film", "HTML 5 Website"],
+      "interaktiv": "Ja",
+      "pricing": "199",
+      "link": "https://atomisystems.com/activepresenter/"
+  },
+  {
+      "name": "Atomi Animate 2",
+      "visualization": ["Animation"],
+      "output": ["HTML 5 Website"],
+      "interaktiv": "Ja",
+      "pricing": "59",
+      "link": "https://atomisystems.com/saola-animate/"
+  },
+  {
+      "name": "Desygner",
+      "visualization": ["Online Design Tools"],
+      "output": ["Bild"],
+      "interaktiv": "Nein",
+      "pricing": "gratis bzw. 10$ / Monat",
+      "link": "http://desygner.com"
+  },
+  {
+      "name": "HTMLPen",
+      "visualization": ["Utility"],
+      "output": ["HTML Code"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://htmlpen.com/"
+  },
+  {
+      "name": "Unsplash",
+      "visualization": ["Fotografie"],
+      "output": ["Lizenzfreie Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://unsplash.com/"
+  },
+  {
+      "name": "Negative Space",
+      "visualization": ["Fotografie"],
+      "output": ["Lizenzfreie Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://negativespace.co/"
+  },
+  {
+      "name": "LibreStock",
+      "visualization": ["Fotografie"],
+      "output": ["Lizenzfreie Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://librestock.com/"
+  },
+  {
+      "name": "reshot",
+      "visualization": ["Fotografie"],
+      "output": ["Lizenzfreie Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://www.reshot.com/"
+  },
+  {
+      "name": "StockSnap.io",
+      "visualization": ["Fotografie"],
+      "output": ["Lizenzfreie Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "gratis",
+      "link": "https://stocksnap.io/"
+  },
+  {
+      "name": "Adobe Stock",
+      "visualization": ["Fotografie"],
+      "output": ["Kostenpflichtige Fotos"],
+      "interaktiv": "Nein",
+      "pricing": "33 CHF pro Monat für 10 Bilder pro Monat",
+      "link": "https://stock.adobe.com"
+  }
+]

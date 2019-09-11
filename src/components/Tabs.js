@@ -106,7 +106,7 @@ class Tabs extends Component {
                 key={index}
                 onClick={this.onClick(tab)}
                 id={tab.id}
-                innerRef={tabElement => {
+                ref={tabElement => {
                   if (!this.state.tabsElements[tab.id]) {
                     this.setState((prevState, props) => {
                       const tabsElements = prevState.tabsElements;
