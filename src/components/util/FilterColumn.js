@@ -1,5 +1,5 @@
-import React, { Component } from "react"
-import { withTranslation } from "react-i18next"
+import React from "react"
+import { useTranslation } from "react-i18next"
 import styled from "styled-components"
 import LabledCheckbox from "./Checkbox";
 
@@ -11,35 +11,33 @@ const Header = styled.th`
   text-align: left;
 `
 
-class Column extends Component {
-  render() {
-    const { t } = this.props
-    const title = this.props.title
-    const items = this.props.items
-    return (
-        <Content>
-          <tbody>
-            <tr>
-              <Header>
-                { t(title)  }
-              </Header>
-            </tr>
-            {getCheckboxes(t, items)}
-          </tbody>
-        </Content>
-    )
-  }
+function Column (props) {
+  const { t } = useTranslation()
+  const title = props.title
+  const items = props.items
+  return (
+      <Content>
+        <tbody>
+          <tr>
+            <Header>
+              { t(title)  }
+            </Header>
+          </tr>
+          { getCheckboxes(t, items) }
+        </tbody>
+      </Content>
+  )
 }
 
 function getCheckboxes(t, items) {
-  const columns = [];
+  const columns = []
   items.forEach(name => columns.push(
-  <tr>
+  <tr key={ name }>
     <td>
-      <LabledCheckbox label={ t(name) }/>
+      <LabledCheckbox key={ name } label={ t(name) }/>
     </td>
-  </tr>));
-  return columns;
+  </tr>))
+  return columns
 }
 
-export default withTranslation()(Column)
+export default Column

@@ -1,4 +1,5 @@
-import React, { Component } from "react"
+import React from "react"
+import { graphql, useStaticQuery } from "gatsby"
 import styled from "styled-components"
 
 const Tile = styled.div`
@@ -12,34 +13,45 @@ const TileWrapper = styled.section`
   grid-gap: 1rem;
 `;
 
-class Grid extends Component {
-  render() {
-    const tools = this.props.data.edges
-    return (
-      <TileWrapper>
-        {tools.map((row, i) => (
-        <GridTile key={row.node.key} title={row.node.name} link={row.node.link}/>
-                )
-            )
+function Grid () {
+  const data = useStaticQuery(graphql`
+    query ToolsQuery{
+      allToolsJson {
+        edges {
+          node {
+            name
+            visualization
+            output
+            interaktiv
+            pricing
+            link
+          }
         }
-      </TileWrapper>
-    )
-  }
+      }
+    }  
+  `).allToolsJson
+  return (
+    <TileWrapper>
+      {data.edges.map(({ node }, i) => (
+      <GridTile key={ node.name } data={ node }/>
+              )
+          )
+      }
+    </TileWrapper>
+  )
 }
 
-// TODO translation?
-class GridTile extends Component {
-  render() {
-    return (
-      <Tile>
-        <h2>{this.props.title}</h2>
-        <a href= {this.props.link} target="_blank" rel="noopener noreferrer">CLICK</a>
-        <br/>
-        <p>{this.props.category}</p>
-        <p>{this.props.cost}</p>
-      </Tile>
-    )
-  }
+function GridTile (props) {
+  const data = props.data
+  return (
+    <Tile>
+      <h2>{ data.name }</h2>
+      <a href= { props.link } target="_blank" rel="noopener noreferrer">CLICK</a>
+      <br/>
+      <p>{ data.category }</p>
+      <p>{ props.pricing }</p>
+    </Tile>
+  )
 }
 
 export default Grid;

@@ -1,5 +1,5 @@
-import React, { Component } from "react"
-import { withTranslation } from "react-i18next"
+import React from "react"
+import { useTranslation } from "react-i18next"
 import styled from "styled-components"
 
 import LanguageSwitcher from "./util/LanguageSwitcher"
@@ -36,25 +36,24 @@ const Tag = styled.button`
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
  */
-class Header extends Component {
-    render() {
-        const { t } = this.props
-        return (
-          <div>
-            <TagLanguageWrapper>
-              <Tag>
-                {t("toolbox")}
-              </Tag>
-              <LanguageSwitcher/>
-            </TagLanguageWrapper>
-            <Title>
-              {t("title")}
-            </Title>
-            <Subtitle>
-              {t("subtitle")}
-            </Subtitle>
-          </div>
-        )
-    }
+function Header () {
+  const { t } = useTranslation()
+  return (
+    <div>
+      <TagLanguageWrapper>
+        <Tag>
+          { t("toolbox") }
+        </Tag>
+        <LanguageSwitcher/>
+      </TagLanguageWrapper>
+      <Title>
+        { t("title") }
+      </Title>
+      <Subtitle>
+        { t("subtitle") }
+      </Subtitle>
+    </div>
+  )
 }
-export default withTranslation()(Header)
+
+export default Header
