@@ -3,13 +3,9 @@
 
 html {
   font-family: 'Bitter','IBM Plex Sans', sans-serif;
-}
-
-html,body {
-    margin: 0;
-    padding: 0;
-    background-image: url(../images/background_fade.png);
-    background-color: #f3e4e5;
-    background-size: cover;
-    background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  background: url(../images/background_fade.png) no-repeat center center fixed;
+  background-color: #f3e4e5;
+  background-size: cover;
 }

@@ -1,10 +1,11 @@
-import React from "react"
+import React, { useState } from "react"
 import { graphql, useStaticQuery } from "gatsby"
 import { useTranslation } from "react-i18next"
 import styled from "styled-components"
 
 import Column from "./util/FilterColumn"
 import Tabs from "./util/Tabs"
+import Grid from "./Grid"
 
 const Title = styled.p`
   font-family: 'IBM Plex Sans';
@@ -24,7 +25,8 @@ const Content = styled.div`
 
 // TODO Translation doesn't work on Tab Headers!
 function Filter () {
-  const { t } = useTranslation()
+  const [filters, setFilters] = useState([]);
+  const { t } = useTranslation(); // TODO move static query to hooks folder and make own function
   const data = useStaticQuery(graphql`
     query FilterQuery{
       allFilterJson {
@@ -44,7 +46,17 @@ function Filter () {
       </Title>
       <Tabs activeTab={{id: "tab1"}}>
         <Tabs.Tab id="tab1" title={t("media")}>
-          <Content>{ getFilterColumns(data) }</Content>
+          <Content>{ getFilterColumns(data, text => { //TODO make in to own functions
+              let filtersCopy = [...filters];
+              filtersCopy.push(text)
+              setFilters(filtersCopy)
+            },
+          text => {
+            setFilters(filters.filter(fil => fil !== text))
+            })
+          }</Content>
+          <br/>
+          <Grid filter= { filters }/>
         </Tabs.Tab>
         <Tabs.Tab id="tab2" title={t("tools")}>
           <Content>WORK IN PROGRESS</Content>
@@ -54,12 +66,11 @@ function Filter () {
   )
 }
 
-function getFilterColumns(data) {
+function getFilterColumns(data, add, remove) {
   const columns = [];
-  console.log(JSON.stringify(data));
   
   data.edges.forEach(({node}) => 
-    columns.push(<Column key={ node.title } title={ node.title } items={ node.items }/>)
+    columns.push(<Column key={ node.title } title={ node.title } items={ node.items } add={ add } remove={ remove }/>)
   );
 
   return columns; 

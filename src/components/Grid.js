@@ -1,5 +1,6 @@
 import React from "react"
 import { graphql, useStaticQuery } from "gatsby"
+import * as JsSearch from "js-search"
 import styled from "styled-components"
 
 const Tile = styled.div`
@@ -13,8 +14,8 @@ const TileWrapper = styled.section`
   grid-gap: 1rem;
 `;
 
-function Grid () {
-  const data = useStaticQuery(graphql`
+function Grid (props) {
+  var data = useStaticQuery(graphql`
     query ToolsQuery{
       allToolsJson {
         edges {
@@ -30,9 +31,21 @@ function Grid () {
       }
     }  
   `).allToolsJson
+
+  var filter = props.filter
+  var result = data.edges.map(({ node }) => node)
+  if (filter.length > 0) {
+    const postIndex = new JsSearch.Search('name')
+    postIndex.addIndex(['visualization'])
+    postIndex.addIndex(['output'])
+    postIndex.addDocuments(result)
+    
+    result = postIndex.search(filter.join('&'))
+  }
+
   return (
     <TileWrapper>
-      {data.edges.map(({ node }, i) => (
+      {result.map((node, i) => (
       <GridTile key={ node.name } data={ node }/>
               )
           )

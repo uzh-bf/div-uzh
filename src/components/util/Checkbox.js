@@ -61,6 +61,11 @@ class LabledCheckbox extends Component {
 
     handleCheckboxChange = event => {
       this.setState({ checked: event.target.checked })
+      if (event.target.checked) {
+        this.props.add(this.props.label)
+      } else {
+        this.props.remove(this.props.label)
+      }
     }
 
     render() {

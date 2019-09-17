@@ -8,8 +8,8 @@ i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
-    lng: "en",
-    fallbackLng: "en",
+    lng: "de",
+    fallbackLng: "de",
     keySeparator: false, // we do not use keys in form messages.welcome
 
     interpolation: {

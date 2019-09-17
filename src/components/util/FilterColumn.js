@@ -23,18 +23,18 @@ function Column (props) {
               { t(title)  }
             </Header>
           </tr>
-          { getCheckboxes(t, items) }
+          { getCheckboxes(t, items, props.add, props.remove) }
         </tbody>
       </Content>
   )
 }
 
-function getCheckboxes(t, items) {
+function getCheckboxes(t, items, add, remove) {
   const columns = []
   items.forEach(name => columns.push(
   <tr key={ name }>
     <td>
-      <LabledCheckbox label={ t(name) }/>
+      <LabledCheckbox label={ t(name) } add={ add } remove={ remove }/>
     </td>
   </tr>))
   return columns
