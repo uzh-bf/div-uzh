@@ -5,8 +5,8 @@ import styled from "styled-components"
 import "../i18n"
 
 //components
-import PageHeader from "../components/PageHeader"
-import Filter from "../components/Filter"
+import PageHeader from "../components/header/PageHeader"
+import Filter from "../components/filter/Filter"
 
 const Wrapper = styled.div `
   padding: 3em;

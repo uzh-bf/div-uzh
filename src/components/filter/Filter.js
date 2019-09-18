@@ -1,11 +1,11 @@
 import React, { useState } from "react"
-import { graphql, useStaticQuery } from "gatsby"
 import { useTranslation } from "react-i18next"
 import styled from "styled-components"
+import { useFilterQuery } from "../../hooks/FilterHook"
 
-import Column from "./util/FilterColumn"
-import Tabs from "./util/Tabs"
-import Grid from "./Grid"
+import Column from "./FilterColumn"
+import Tabs from "./tabs/Tabs"
+import Grid from "../grid/Grid"
 
 const Title = styled.p`
   font-family: 'IBM Plex Sans';
@@ -26,19 +26,8 @@ const Content = styled.div`
 // TODO Translation doesn't work on Tab Headers!
 function Filter () {
   const [filters, setFilters] = useState([]);
-  const { t } = useTranslation(); // TODO move static query to hooks folder and make own function
-  const data = useStaticQuery(graphql`
-    query FilterQuery{
-      allFilterJson {
-        edges {
-          node {
-            title
-            items
-          }
-        }
-      }
-    }
-  `).allFilterJson
+  const { t } = useTranslation();
+  const data = useFilterQuery();
   return (
     <div>
       <Title>

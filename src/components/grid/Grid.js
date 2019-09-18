@@ -1,7 +1,7 @@
 import React from "react"
-import { graphql, useStaticQuery } from "gatsby"
 import * as JsSearch from "js-search"
 import styled from "styled-components"
+import { useToolsQuery } from "../../hooks/ToolsHook"
 
 const Tile = styled.div`
   padding: 1em;
@@ -15,23 +15,7 @@ const TileWrapper = styled.section`
 `;
 
 function Grid (props) {
-  var data = useStaticQuery(graphql`
-    query ToolsQuery{
-      allToolsJson {
-        edges {
-          node {
-            name
-            visualization
-            output
-            interaktiv
-            pricing
-            link
-          }
-        }
-      }
-    }  
-  `).allToolsJson
-
+  var data = useToolsQuery();
   var filter = props.filter
   var result = data.edges.map(({ node }) => node)
   if (filter.length > 0) {
