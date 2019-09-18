@@ -3,10 +3,7 @@ import * as JsSearch from "js-search"
 import styled from "styled-components"
 import { useToolsQuery } from "../../hooks/ToolsHook"
 
-const Tile = styled.div`
-  padding: 1em;
-  background-color: palevioletred;
-`;
+import GridTile from "./GridTile"
 
 const TileWrapper = styled.section`
   display: grid;
@@ -35,18 +32,6 @@ function Grid (props) {
           )
       }
     </TileWrapper>
-  )
-}
-
-function GridTile (props) {
-  const data = props.data
-  return (
-    <Tile>
-      <h2>{ data.name }</h2>
-      <a href= { data.link } target="_blank" rel="noopener noreferrer">CLICK</a>
-      <br/>
-      <p>{ data.output }</p>
-    </Tile>
   )
 }
 
