@@ -50,7 +50,7 @@ function ToolsPage () {
     <Layout>
       <Title>Titel / Name</Title>
       <Description>….………………….Kurzbeschrieb….………………….</Description>
-      <img src={ pic } alt="Image Filler" width="100%"/>
+      <img src={ pic } alt="Tool Screenshot" width="100%"/>
       <Wrapper>
         <DescriptionLong>
           <p>Beschreibung lang
