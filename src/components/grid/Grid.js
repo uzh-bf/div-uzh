@@ -27,12 +27,25 @@ function Grid (props) {
   return (
     <TileWrapper>
       {result.map((node, i) => (
-      <GridTile key={ node.name } data={ node }/>
+      <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
               )
           )
       }
     </TileWrapper>
   )
+}
+
+function hashCode(str) { // java String#hashCode
+  var hash = 0;
+  for (var i = 0; i < str.length; i++) {
+     hash = str.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  return hash;
+} 
+
+function calculateColor(i){
+  var colors = ["#DB8EBA", "#D57DA9", "#DC8BB6", "#8F507B", "#E69AC1"]
+  return colors[i % colors.length]
 }
 
 export default Grid;
