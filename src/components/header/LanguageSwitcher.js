@@ -3,21 +3,20 @@ import i18n from "../../i18n"
 import styled from "styled-components"
 
 const Language = styled.button`
-  margin: 0.5em 0.5em 0.5em 0; 
+  margin: 0.5em 0.5em 0.5em 0.5em; 
   padding: 0.3em;
-  border: 1px solid white;
+  border: none;
   border-radius: 3px;
   color: white;
   background: transparent;
 
   :hover {
     text-decoration:underline;
-    background-color:white;
-    color:black;
   }
 `;
 
 const Wrapper = styled.div`
+  color: white;
 `;
 
 /**
@@ -31,6 +30,7 @@ function LanguageSwitcher () {
   return (
     <Wrapper>
       <Language onClick={() => changeLanguage('de')}>de</Language>
+      |
       <Language onClick={() => changeLanguage('en')}>en</Language>
     </Wrapper>
   )

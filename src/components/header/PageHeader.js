@@ -31,6 +31,7 @@ const Tag = styled.button`
   border-radius: 3px;
   color: white;
   background: transparent;
+  pointer-events: none;
 `;
 
 /**
