@@ -7,3 +7,7 @@ exports.onPostBuild = () => {
     path.join(__dirname, "/public/locales")
   )
 }
+
+exports.onCreateNode = ({ node }) => {
+  console.log(node.internal.type) //TODO for every tool in the json create a page!
+}
