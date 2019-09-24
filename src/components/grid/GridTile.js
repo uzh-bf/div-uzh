@@ -35,7 +35,7 @@ const Link = styled.a`
 function GridTile (props) {
   const data = props.data
   return (
-    <Link href="./templates/tool" target="_blank" rel="noopener noreferrer">
+    <Link href="./tool" target="_blank" rel="noopener noreferrer">
       <Tile style={{ background: props.color }}>
         <h2>{ data.name }</h2>
         <CostTag>gratis</CostTag>

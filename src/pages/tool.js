@@ -1,7 +1,7 @@
 import React from "react"
 import styled from "styled-components"
 
-import pic from "../../images/dummy.png"
+import pic from "../images/dummy.png"
 
 const Title = styled.h1`
   text-align: center;
@@ -45,8 +45,9 @@ const Layout = styled.div`
   padding: 3em;
 `;
 
-function ToolsPage () {
+function Tools () {
   return (
+    <div>
     <Layout>
       <Title>Titel / Name</Title>
       <Description>….………………….Kurzbeschrieb….………………….</Description>
@@ -83,7 +84,8 @@ function ToolsPage () {
         </DetailSider>
       </Wrapper>
     </Layout>
+    </div>
   )
 }
 
-export default ToolsPage
+export default Tools
