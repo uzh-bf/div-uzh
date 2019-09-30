@@ -43,7 +43,6 @@ const Layout = styled.div`
 
 function Tools ({ data }) {
   var tool = data.allSitePage.edges[0].node.context;
-  var onClickLink = "location.href='" + tool.link + "'"
   return (
     <Layout>
       <PageHeader tag="Tool" title={ tool.name } text="….………………….Kurzbeschrieb….…………………."/>
