@@ -1,7 +1,7 @@
 import React from "react"
 import { useTranslation } from "react-i18next"
 import styled from "styled-components"
-import LabledCheckbox from "./Checkbox";
+import Checkbox from '@material-ui/core/Checkbox';
 
 const Content = styled.table`
 `
@@ -29,12 +29,20 @@ function Column (props) {
   )
 }
 
+const handleChange = (name, add, remove) => event => {
+  if (event.target.checked) {
+    add(name);
+  } else {
+    remove(name);
+  }
+};
+
 function getCheckboxes(t, items, add, remove) {
   const columns = []
   items.forEach(name => columns.push(
   <tr key={ name }>
     <td>
-      <LabledCheckbox label={ t(name) } add={ add } remove={ remove }/>
+      <label><Checkbox onChange={ handleChange(name, add, remove)}/>{ t(name) }</label>
     </td>
   </tr>))
   return columns

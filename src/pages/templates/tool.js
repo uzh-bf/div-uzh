@@ -4,7 +4,7 @@ import { graphql } from "gatsby";
 
 //components
 import PageHeader from "../../components/header/PageHeader"
-import pic from "../images/dummy.png"
+import pic from "../../images/dummy.png"
 
 // TODO use Button
 const LinkButton = styled.button`
