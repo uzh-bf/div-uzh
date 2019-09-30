@@ -15,7 +15,7 @@ const Wrapper = styled.div`
 function Index() {
   return (
     <Wrapper>
-      <PageHeader/> 
+      <PageHeader tag="toolbox" title="title" text="subtitle"/> 
       <Filter/> 
     </Wrapper>
   )

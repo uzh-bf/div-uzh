@@ -1,16 +1,12 @@
 import React from "react"
 import styled from "styled-components"
-import pic from "../images/dummy.png"
 import { graphql } from "gatsby";
 
-const Title = styled.h1`
-  text-align: center;
-`;
+//components
+import PageHeader from "../components/header/PageHeader"
+import pic from "../images/dummy.png"
 
-const Description = styled.h2`
-  text-align: center;
-`;
-
+// TODO use Button
 const LinkButton = styled.button`
   margin: 0.75em 0.75em 0.75em 0; 
   padding: 1em;
@@ -47,10 +43,10 @@ const Layout = styled.div`
 
 function Tools ({ data }) {
   var tool = data.allSitePage.edges[0].node.context;
+  var onClickLink = "location.href='" + tool.link + "'"
   return (
     <Layout>
-      <Title>{ tool.name }</Title>
-      <Description>….………………….Kurzbeschrieb….………………….</Description>
+      <PageHeader tag="Tool" title={ tool.name } text="….………………….Kurzbeschrieb….…………………."/>
       <img src={ pic } alt="Tool Screenshot" width="100%"/>
       <Wrapper>
         <DescriptionLong>
@@ -80,7 +76,7 @@ function Tools ({ data }) {
           <p>Interaktiver Output: Ja/Nein</p>
           <p>Datenstandort: CH/US/EU</p>
           <p>Lizenz: gratis/mit Erwähnung</p>
-          <LinkButton><b>Link zum Tool</b></LinkButton>
+          <a href={ tool.link }><b>Link zum Tool</b></a>
         </DetailSider>
       </Wrapper>
     </Layout>
@@ -96,6 +92,7 @@ export const query = graphql`
         node {
           context {
             name
+            link
           }
         }
       }

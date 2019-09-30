@@ -37,21 +37,21 @@ const Tag = styled.button`
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
  */
-function Header () {
+function Header (props) {
   const { t } = useTranslation()
   return (
     <div>
       <TagLanguageWrapper>
         <Tag>
-          { t("toolbox") }
+          { t(props.tag) }
         </Tag>
         <LanguageSwitcher/>
       </TagLanguageWrapper>
       <Title>
-        { t("title") }
+        { t(props.title) }
       </Title>
       <Subtitle>
-        { t("subtitle") }
+        { t(props.text) }
       </Subtitle>
     </div>
   )
