@@ -12,7 +12,7 @@ exports.onPostBuild = () => {
 
 exports.createPages = ({ actions }) => {
   const {createPage } = actions;
-  const template = path.resolve('./src/pages/tool.js')
+  const template = path.resolve('./src/pages/templates/tool.js')
   
   data.forEach(tool => {
     var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, ''); // TODO replace with centralized method from lib

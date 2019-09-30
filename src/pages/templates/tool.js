@@ -3,7 +3,7 @@ import styled from "styled-components"
 import { graphql } from "gatsby";
 
 //components
-import PageHeader from "../components/header/PageHeader"
+import PageHeader from "../../components/header/PageHeader"
 import pic from "../images/dummy.png"
 
 // TODO use Button
