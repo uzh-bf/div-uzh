@@ -1,5 +1,7 @@
 const fs = require("fs-extra")
 const path = require("path")
+const data = require("./src/data/tools.json")
+
 exports.onPostBuild = () => {
   console.log("Copying locales")
   fs.copySync(
@@ -8,6 +10,16 @@ exports.onPostBuild = () => {
   )
 }
 
-exports.onCreateNode = ({ node }) => {
-  console.log(node.internal.type) //TODO for every tool in the json create a page!
+exports.createPages = ({ actions }) => {
+  const {createPage } = actions;
+  const template = path.resolve('./src/pages/tool.js')
+  
+  data.forEach(tool => {
+    var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, ''); // TODO replace with centralized method from lib
+    createPage({
+      path,
+      component: template,
+      context: tool,
+    })    
+  });
 }

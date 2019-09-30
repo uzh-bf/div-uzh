@@ -11,6 +11,7 @@ const Language = styled.button`
   background: transparent;
 
   :hover {
+    font-weight:bold;
     text-decoration:underline;
   }
 `;

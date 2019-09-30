@@ -1,7 +1,7 @@
 import React from "react"
 import styled from "styled-components"
-
 import pic from "../images/dummy.png"
+import { graphql } from "gatsby";
 
 const Title = styled.h1`
   text-align: center;
@@ -45,11 +45,11 @@ const Layout = styled.div`
   padding: 3em;
 `;
 
-function Tools () {
+function Tools ({ data }) {
+  var tool = data.allSitePage.edges[0].node.context;
   return (
-    <div>
     <Layout>
-      <Title>Titel / Name</Title>
+      <Title>{ tool.name }</Title>
       <Description>….………………….Kurzbeschrieb….………………….</Description>
       <img src={ pic } alt="Tool Screenshot" width="100%"/>
       <Wrapper>
@@ -84,8 +84,21 @@ function Tools () {
         </DetailSider>
       </Wrapper>
     </Layout>
-    </div>
   )
 }
 
 export default Tools
+
+export const query = graphql`
+  query($path: String!) {
+    allSitePage(filter: { path: { eq: $path }}) {
+      edges {
+        node {
+          context {
+            name
+          }
+        }
+      }
+    }
+  }
+`
