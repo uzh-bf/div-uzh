@@ -3,23 +3,9 @@ import styled from "styled-components"
 import { graphql } from "gatsby";
 
 //components
+import Layout from "../../components/layout"
 import PageHeader from "../../components/header/PageHeader"
 import pic from "../../images/dummy.png"
-
-// TODO use Button
-const LinkButton = styled.button`
-  margin: 0.75em 0.75em 0.75em 0; 
-  padding: 1em;
-  border: 1px solid #C32F57;
-  border-radius: 8px;
-  background: #C32F57;
-  color: white;
-  font-size: 0.75em;
-
-  :hover {
-    text-decoration:underline;
-  }
-`;
 
 const DescriptionLong = styled.div`
 `;
@@ -35,10 +21,6 @@ const Wrapper = styled.div`
   grid-template-columns: minmax(200px, 2fr) minmax(200px, 1fr);
   grid-gap: 1rem;
   padding: 1em;
-`;
-
-const Layout = styled.div`
-  padding: 3em;
 `;
 
 function Tools ({ data }) {

@@ -1,56 +1,92 @@
 import React, { useState } from "react"
 import { useTranslation } from "react-i18next"
-import styled from "styled-components"
+import PropTypes from 'prop-types';
+import { makeStyles } from '@material-ui/core/styles';
 import { useFilterQuery } from "../../hooks/FilterHook"
 
+import AppBar from '@material-ui/core/AppBar';
+import Box from '@material-ui/core/Box';
+import Typography from '@material-ui/core/Typography';
 import Column from "./FilterColumn"
-import Tabs from "./tabs/Tabs"
+import Tabs from '@material-ui/core/Tabs';
+import Tab from '@material-ui/core/Tab';
 import Grid from "../grid/Grid"
 
-const Title = styled.p`
-  font-family: 'IBM Plex Sans';
-  font-size: 1em;
-  text-align: left;
-  color: white;
-  margin-bottom: 0.25em;
-`
+// TODO rework a little
+function TabPanel(props) {
+  const { children, value, index, ...other } = props;
 
-const Content = styled.div`
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  grid-gap: 1rem;
-  padding: 1em;
-  background-color: white;
-`
+  return (
+    <Typography
+      component="div"
+      role="tabpanel"
+      hidden={value !== index}
+      id={`full-width-tabpanel-${index}`}
+      aria-labelledby={`full-width-tab-${index}`}
+      {...other}
+    >
+      <Box>{children}</Box>
+    </Typography>
+  );
+}
 
-// TODO Translation doesn't work on Tab Headers!
+TabPanel.propTypes = {
+  children: PropTypes.node,
+  index: PropTypes.any.isRequired,
+  value: PropTypes.any.isRequired,
+};
+
+function a11yProps(index) {
+  return {
+    id: `simple-tab-${index}`,
+    'aria-controls': `simple-tabpanel-${index}`,
+  };
+}
+
+const useStyles = makeStyles(theme => ({
+  root: {
+    flexGrow: 1,
+    backgroundColor: "#f3e4e5",
+  },
+}));
+
 function Filter () {
+  const classes = useStyles();
   const [filters, setFilters] = useState([]);
+  const [value, setValue] = useState(0);
+
+  const handleChange = (event, newValue) => {
+    setValue(newValue);
+  };
+
   const { t } = useTranslation();
   const data = useFilterQuery();
   return (
     <div>
-      <Title>
-        {t("choose")}
-      </Title>
-      <Tabs activeTab={{id: "tab1"}}>
-        <Tabs.Tab id="tab1" title={t("media")}>
-          <Content>{ getFilterColumns(data, text => { //TODO make in to own functions
-              let filtersCopy = [...filters];
-              filtersCopy.push(text)
-              setFilters(filtersCopy)
-            },
+      <br/>
+      <AppBar position="static">
+        <Tabs value={value} variant="fullWidth" onChange={handleChange} textColor="secondary" aria-label="simple tabs example">
+          <Tab label={t("media")} {...a11yProps(0)}/>
+          <Tab label={t("tools")} {...a11yProps(1)}/>
+        </Tabs>
+      </AppBar>
+      <TabPanel value={value} index={0}>
+        <Box display="flex" className={classes.root} padding="1em">{
+          getFilterColumns(data, text => { //TODO make in to own functions
+            let filtersCopy = [...filters];
+            filtersCopy.push(text)
+            setFilters(filtersCopy)
+          },
           text => {
             setFilters(filters.filter(fil => fil !== text))
-            })
-          }</Content>
-          <br/>
-          <Grid filter= { filters }/>
-        </Tabs.Tab>
-        <Tabs.Tab id="tab2" title={t("tools")}>
-          <Content>WORK IN PROGRESS</Content>
-        </Tabs.Tab>
-      </Tabs>
+          })
+        }</Box>
+        <br/>
+        <Grid filter= { filters }/>
+      </TabPanel>
+      <TabPanel value={value} index={1}>
+        <Box className={classes.root} padding="1em">WORK IN PROGRESS</Box>
+      </TabPanel>
     </div>
   )
 }

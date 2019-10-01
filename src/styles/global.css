@@ -1,11 +1,6 @@
-@import url('https://fonts.googleapis.com/css?family=IBM+Plex+Sans');
-@import url('https://fonts.googleapis.com/css?family=Bitter');
+
 
 html {
-  font-family: 'Bitter','IBM Plex Sans', sans-serif;
-  margin: 0;
-  padding: 0;
   background: url(../images/background_fade.png) no-repeat center center fixed;
-  background-color: #f3e4e5;
   background-size: cover;
 }

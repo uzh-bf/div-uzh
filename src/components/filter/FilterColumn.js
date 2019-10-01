@@ -1,31 +1,22 @@
 import React from "react"
 import { useTranslation } from "react-i18next"
-import styled from "styled-components"
+
 import Checkbox from '@material-ui/core/Checkbox';
-
-const Content = styled.table`
-`
-
-const Header = styled.th`
-  padding-bottom:0.25em;
-  text-align: left;
-`
+import Typography from '@material-ui/core/Typography';
 
 function Column (props) {
   const { t } = useTranslation()
   const title = props.title
   const items = props.items
   return (
-      <Content>
+      <table>
         <tbody>
           <tr>
-            <Header>
-              { t(title)  }
-            </Header>
+            <Typography variant="h5">{ t(title) }</Typography>
           </tr>
           { getCheckboxes(t, items, props.add, props.remove) }
         </tbody>
-      </Content>
+      </table>
   )
 }
 
@@ -42,7 +33,7 @@ function getCheckboxes(t, items, add, remove) {
   items.forEach(name => columns.push(
   <tr key={ name }>
     <td>
-      <label><Checkbox onChange={ handleChange(name, add, remove)}/>{ t(name) }</label>
+      <Typography variant="caption"><Checkbox onChange={ handleChange(name, add, remove)}/>{ t(name) }</Typography>
     </td>
   </tr>))
   return columns

@@ -1,38 +1,10 @@
 import React from "react"
 import { useTranslation } from "react-i18next"
-import styled from "styled-components"
 
+import Box from '@material-ui/core/Box';
+import Typography from '@material-ui/core/Typography';
+import Chip from '@material-ui/core/Chip';
 import LanguageSwitcher from "./LanguageSwitcher"
-
-const Title = styled.h1`
-  margin-bottom:0.25em;
-  font-size: 2em;
-  text-align: left;
-  color: white;
-`;
-
-const Subtitle = styled.p`
-  margin-top:0em;
-  font-family: 'IBM Plex Sans';
-  font-size: 1em;
-  text-align: left top;
-  color: white;
-`;
-
-//https://stackoverflow.com/questions/10272605/align-two-inline-blocks-left-and-right-on-same-line
-const TagLanguageWrapper = styled.div`
-  display: flex;
-  justify-content: space-between;
-`;
-
-const Tag = styled.button`
-  padding: 0.4em;
-  border: 1px solid white;
-  border-radius: 3px;
-  color: white;
-  background: transparent;
-  pointer-events: none;
-`;
 
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
@@ -41,18 +13,18 @@ function Header (props) {
   const { t } = useTranslation()
   return (
     <div>
-      <TagLanguageWrapper>
-        <Tag>
-          { t(props.tag) }
-        </Tag>
+      <Box display="flex">
+        <Chip label={ t(props.tag) } variant="outlined" color="primary"/>
+        <Box flexGrow={1}/>
         <LanguageSwitcher/>
-      </TagLanguageWrapper>
-      <Title>
+      </Box>
+      <br/>
+      <Typography variant="h1" color="primary">
         { t(props.title) }
-      </Title>
-      <Subtitle>
+      </Typography>
+      <Typography variant="subtitle1" color="primary">
         { t(props.text) }
-      </Subtitle>
+      </Typography>
     </div>
   )
 }
