@@ -4,15 +4,11 @@ import PropTypes from 'prop-types';
 import { makeStyles } from '@material-ui/core/styles';
 import { useFilterQuery } from "../../hooks/FilterHook"
 
-import AppBar from '@material-ui/core/AppBar';
-import Box from '@material-ui/core/Box';
-import Typography from '@material-ui/core/Typography';
+import { Typography, AppBar, Box, Grid, Tab, Tabs }  from '@material-ui/core';
 import Column from "./FilterColumn"
-import Tabs from '@material-ui/core/Tabs';
-import Tab from '@material-ui/core/Tab';
-import Grid from "../grid/Grid"
+import ToolGrid from "../grid/Grid"
 
-// TODO rework a little
+// TODO rework a little, so it is mobile friendly
 function TabPanel(props) {
   const { children, value, index, ...other } = props;
 
@@ -71,18 +67,22 @@ function Filter () {
         </Tabs>
       </AppBar>
       <TabPanel value={value} index={0}>
-        <Box display="flex" className={classes.root} padding="1em">{
-          getFilterColumns(data, text => { //TODO make in to own functions
-            let filtersCopy = [...filters];
-            filtersCopy.push(text)
-            setFilters(filtersCopy)
-          },
-          text => {
-            setFilters(filters.filter(fil => fil !== text))
-          })
-        }</Box>
+        <Box className={classes.root} padding="1em">
+          <Grid container justifyAlignment="flex-start" mx="auto">
+            {
+              getFilterColumns(data, text => { //TODO make in to own functions
+                let filtersCopy = [...filters];
+                filtersCopy.push(text)
+                setFilters(filtersCopy)
+              },
+              text => {
+                setFilters(filters.filter(fil => fil !== text))
+              })
+            }
+          </Grid>
+        </Box>
         <br/>
-        <Grid filter= { filters }/>
+        <ToolGrid filter= { filters }/>
       </TabPanel>
       <TabPanel value={value} index={1}>
         <Box className={classes.root} padding="1em">WORK IN PROGRESS</Box>
@@ -95,7 +95,9 @@ function getFilterColumns(data, add, remove) {
   const columns = [];
   
   data.edges.forEach(({node}) => 
-    columns.push(<Column key={ node.title } title={ node.title } items={ node.items } add={ add } remove={ remove }/>)
+    columns.push(<Grid item xs="12" sm="3">
+                    <Column key={ node.title } title={ node.title } items={ node.items } add={ add } remove={ remove }/>
+                  </Grid>)
   );
 
   return columns; 

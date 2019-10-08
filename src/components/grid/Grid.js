@@ -17,8 +17,8 @@ function Grid (props) {
   var result = data.edges.map(({ node }) => node)
   if (filter.length > 0) {
     const postIndex = new JsSearch.Search('name')
-    postIndex.addIndex(['visualization'])
-    postIndex.addIndex(['output'])
+    postIndex.addIndex(['filterVisualization'])
+    postIndex.addIndex(['filterOutput'])
     postIndex.addDocuments(result)
     
     result = postIndex.search(filter.join('&'))

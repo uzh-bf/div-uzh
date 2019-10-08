@@ -22,6 +22,9 @@ const theme = createMuiTheme({
     h1: {
       fontSize: "3em"
     },
+    h2: {
+      fontSize: "2em"
+    },
     h5: {
       fontSize: "1em",
       paddingLeft: "0.35em"
@@ -31,7 +34,10 @@ const theme = createMuiTheme({
       fontSize: "1em"
     },
     caption: {
-      fontSize: "0.9em"
+      fontSize: "0.9em",
+    },
+    body1: {
+      fontSize: "0.9em",
     }
   },
   overrides: {
@@ -43,6 +49,12 @@ const theme = createMuiTheme({
     MuiCheckbox: {
       root: {
         padding: "0.1em",
+      }
+    },
+    MuiCard: {
+      root: {
+        padding: "1em", 
+        height: "12em"
       }
     }
   },

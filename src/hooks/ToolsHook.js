@@ -2,19 +2,17 @@ import { useStaticQuery, graphql } from "gatsby"
 export const useToolsQuery = () => {
   const data = useStaticQuery(graphql`
   query ToolsQuery{
-    allToolsJson {
+    allSingleToolJson {
       edges {
         node {
           name
-          visualization
-          output
-          interaktiv
-          pricing
+          filterVisualization
+          filterOutput
           link
         }
       }
     }
   }  
 `)
-  return data.allToolsJson
+  return data.allSingleToolJson
 }

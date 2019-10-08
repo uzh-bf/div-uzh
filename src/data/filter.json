@@ -1,10 +1,12 @@
 [
   {
     "title": "Visualisierungsform",
+    "toolRef": "filterVisualization",
     "items": ["Präsentation", "Animation", "Screen Recording", "Online Design Tools", "Utility", "Fotografie"]
   },
   {
     "title": "Output",
+    "toolRef": "filterOutput",
     "items": ["Präsentation", "Film", "HTML 5 Website", "Bild", "HTML Code", "Lizenzfreie Fotos", "Kostenpflichtige Fotos"]
   }
 ]

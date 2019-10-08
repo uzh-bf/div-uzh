@@ -1,6 +1,6 @@
 const fs = require("fs-extra")
 const path = require("path")
-const data = require("./src/data/tools.json")
+const data = require("./src/data/singleTool.json")
 
 exports.onPostBuild = () => {
   console.log("Copying locales")
@@ -12,7 +12,7 @@ exports.onPostBuild = () => {
 
 exports.createPages = ({ actions }) => {
   const {createPage } = actions;
-  const template = path.resolve('./src/pages/templates/tool.js')
+  const template = path.resolve('./src/templates/tool.js')
   
   data.forEach(tool => {
     var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, ''); // TODO replace with centralized method from lib
