@@ -95,7 +95,7 @@ function getFilterColumns(data, add, remove) {
   const columns = [];
   
   data.edges.forEach(({node}) => 
-    columns.push(<Grid item xs="12" sm="3">
+    columns.push(<Grid item xs="12" sm="2">
                     <Column key={ node.title } title={ node.title } items={ node.items } add={ add } remove={ remove }/>
                   </Grid>)
   );
