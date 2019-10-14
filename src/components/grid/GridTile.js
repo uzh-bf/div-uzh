@@ -3,10 +3,8 @@ import React from "react"
 import { Chip, Card, Typography } from '@material-ui/core';
 import { cleanupURL } from "../../lib/urlCleaner"
 
-//TODO replace with material UI Card
 //TODO fill Chip with proper data
 //TODO use Link for internal links
-//data.link
 function GridTile (props) {
   const data = props.data
   var link = "./" + cleanupURL(data.name);

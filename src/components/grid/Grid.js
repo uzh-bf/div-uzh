@@ -1,17 +1,11 @@
 import React from "react"
 import * as JsSearch from "js-search"
-import styled from "styled-components"
 import { useToolsQuery } from "../../hooks/ToolsHook"
+import { Grid } from '@material-ui/core';
 
 import GridTile from "./GridTile"
 
-const TileWrapper = styled.section`
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  grid-gap: 1rem;
-`;
-
-function Grid (props) {
+function GridClass (props) {
   var data = useToolsQuery();
   var filter = props.filter
   var result = data.edges.map(({ node }) => node)
@@ -25,13 +19,16 @@ function Grid (props) {
   }
 
   return (
-    <TileWrapper>
-      {result.map((node, i) => (
-      <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
-              )
-          )
+    <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+      {
+        result.map((node, i) => (
+        <Grid item xs="12" sm="2">
+          <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
+        </Grid>
+        )
+        )
       }
-    </TileWrapper>
+    </Grid>
   )
 }
 
@@ -48,4 +45,4 @@ function calculateColor(i){
   return colors[i % colors.length]
 }
 
-export default Grid;
+export default GridClass;
