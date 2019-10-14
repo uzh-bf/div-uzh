@@ -51,10 +51,9 @@ const theme = createMuiTheme({
         padding: "0.1em",
       }
     },
-    MuiCard: {
+    MuiCardContent: {
       root: {
-        padding: "1em", 
-        height: "12em"
+        height: "13em"
       }
     }
   },
