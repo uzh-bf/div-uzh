@@ -1,4 +1,5 @@
 import React from "react"
+import { Helmet } from "react-helmet"
 
 //internationalization
 import "../i18n"
@@ -11,6 +12,10 @@ import Filter from "../components/filter/Filter"
 function Index() {
   return (
     <Layout>
+      <Helmet>
+          <meta charSet="utf-8" />
+          <title>Digital Visualization</title>
+      </Helmet>
       <PageHeader tag="toolbox" title="title" text="subtitle"/> 
       <Filter/> 
     </Layout>

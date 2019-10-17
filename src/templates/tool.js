@@ -1,4 +1,5 @@
 import React from "react"
+import { Helmet } from "react-helmet"
 import { graphql } from "gatsby";
 
 //components
@@ -11,6 +12,10 @@ function Tools ({ data }) {
   var tool = data.allSitePage.edges[0].node.context;
   return (
     <Layout>
+      <Helmet>
+        <meta charSet="utf-8" />
+        <title>{ tool.name }</title>
+      </Helmet>
       <PageHeader tag="Tool" title={ tool.name } text={ tool.descShort }/>
       <Box padding="1em 0 0 0">
         <Divider/>
