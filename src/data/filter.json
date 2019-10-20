@@ -1,12 +1,25 @@
 [
   {
     "title": "Visualisierungsform",
-    "toolRef": "filterVisualization",
-    "items": ["Präsentation", "Animation", "Screen Recording", "Online Design Tools", "Utility", "Fotografie"]
+    "toolRef": "filtervisualization",
+    "items": [
+      "Grafik",
+      "Präsentation",
+      "Animation",
+      "Film / Erklärvideos",
+      "Wordle",
+      "Chart"
+    ]
   },
   {
     "title": "Output",
-    "toolRef": "filterOutput",
-    "items": ["Präsentation", "Film", "HTML 5 Website", "Bild", "HTML Code", "Lizenzfreie Fotos", "Kostenpflichtige Fotos"]
+    "toolRef": "filteroutput",
+    "items": [
+      "Bild",
+      "Video",
+      "PDF",
+      "PowerPoint",
+      "Website / iFrame to Emed" 
+    ]
   }
 ]

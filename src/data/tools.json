@@ -1,106 +1,430 @@
 [
-  {
-      "name": "Animaker",
-      "visualization": ["Präsentation", "Animation"],
-      "output": ["Präsentation", "Film"],
-      "interaktiv": "Nein",
-      "pricing": "0-39$ / Monat",
-      "link": "https://www.animaker.com/register/success"
-  },
-  {
-      "name": "Google Web Designer",
-      "visualization": ["Animation"],
-      "output": ["HTML 5 Website"],
-      "interaktiv": "Ja",
-      "pricing": "gratis",
-      "link": "https://webdesigner.withgoogle.com/"
-  },
-  {
-      "name": "Tumult Hype",
-      "visualization": ["Animation"],
-      "output": ["HTML 5 Website"],
-      "interaktiv": "Ja",
-      "pricing": "99$ (Mac online)",
-      "link": "https://tumult.com/hype/"
-  },
-  {
-      "name": "Atomi ActivePresenter",
-      "visualization": ["Screen Recording"],
-      "output": ["Film", "HTML 5 Website"],
-      "interaktiv": "Ja",
-      "pricing": "199",
-      "link": "https://atomisystems.com/activepresenter/"
-  },
-  {
-      "name": "Atomi Animate 2",
-      "visualization": ["Animation"],
-      "output": ["HTML 5 Website"],
-      "interaktiv": "Ja",
-      "pricing": "59",
-      "link": "https://atomisystems.com/saola-animate/"
-  },
-  {
-      "name": "Desygner",
-      "visualization": ["Online Design Tools"],
-      "output": ["Bild"],
-      "interaktiv": "Nein",
-      "pricing": "gratis bzw. 10$ / Monat",
-      "link": "http://desygner.com"
-  },
-  {
-      "name": "HTMLPen",
-      "visualization": ["Utility"],
-      "output": ["HTML Code"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://htmlpen.com/"
-  },
-  {
-      "name": "Unsplash",
-      "visualization": ["Fotografie"],
-      "output": ["Lizenzfreie Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://unsplash.com/"
-  },
-  {
-      "name": "Negative Space",
-      "visualization": ["Fotografie"],
-      "output": ["Lizenzfreie Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://negativespace.co/"
-  },
-  {
-      "name": "LibreStock",
-      "visualization": ["Fotografie"],
-      "output": ["Lizenzfreie Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://librestock.com/"
-  },
-  {
-      "name": "reshot",
-      "visualization": ["Fotografie"],
-      "output": ["Lizenzfreie Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://www.reshot.com/"
-  },
-  {
-      "name": "StockSnap.io",
-      "visualization": ["Fotografie"],
-      "output": ["Lizenzfreie Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "gratis",
-      "link": "https://stocksnap.io/"
-  },
-  {
-      "name": "Adobe Stock",
-      "visualization": ["Fotografie"],
-      "output": ["Kostenpflichtige Fotos"],
-      "interaktiv": "Nein",
-      "pricing": "33 CHF pro Monat für 10 Bilder pro Monat",
-      "link": "https://stock.adobe.com"
-  }
-]
+    {
+        "name": "Canva",
+        "descshort": "Canva ist ein modernes und einfaches Online-Designtool",
+        "desclong": "Canva richtet sich zum einen an Anfänger, die sich nicht in Photoshop und Co einarbeiten wollen. Aber auch für fortgeschrittene Gestalter kann Canva ein geeignetes Tool sein, um für einen bestimmten Zweck schnell etwas zu gestalten. Canva hat zwei grosse Vorteile: Zum einen gibt es unzählige Vorlagen für spezifische Zwecke. So gibt es vorgefertigte Designs für Facebook-Banner, Instagram-Stories, Präsentationen, Briefe und vieles mehr. Zum anderen bietet Canva die Möglichkeit, Plattform übergreifend zu arbeiten. Canva steht im Browser sowie auf iOS und Android OS zur Verfügung. Das Tool kann teilweise kostenlos genutzt werden. Für die vollständige Version inkl. einer grossen Auswahl an Bildern gibt es ab rund 10 USD pro Monat.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://www.canva.com/",
+        "filtervisualization": [
+            "Grafik",
+            "Präsentation"
+        ],
+        "filteroutput": [
+            "Bild",
+            "Video",
+            "PDF",
+            "PowerPoint",
+            "Website / iFrame to Emed"
+        ],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": [
+            "Online-Tool",
+            "Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Animaker",
+        "descshort": "Benutzerfreundliches Animationskreationsprogramm",
+        "desclong": "Animaker ist ein webbasiertes Animationserstellungprogramm, wo bereits nach wenig Übung qualitativ hochstehende visuelle Resultate erzielt werden können. Animaker punktet dabei durch sein übersichtlich und einfaches Handling. Das Programm bietet dabei neben einer grosser Palette an vorgefertigten Digrammen, Symbolen, Karten und Musik auch zahlreiche Tools und Funktionen für eine visuell ansprechende Animation. Die komplexität ist auf ein Minimum reduziert, was dem Nutzer ermöglicht schnell und effizient qualitative Animationen herzustellen und sie als Video zu downloaden. Neben einer limitierten Kostenlosen nutzung sind je nach Ausführung Abonnements von 12$, 19$ oder 39$ Monatlich erhältlich.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://www.animaker.com/",
+        "filtervisualization": [
+            "Animation",
+            "Film / Erklärvideos"
+        ],
+        "filteroutput": ["Video"],
+        "interactive": "Nein",
+        "complexity": "Mittel",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Hype 4",
+        "descshort": "Mac Applikation für Professionelle Animationserstellung",
+        "desclong": "Hype 4 ist eine App, welche nur für Mac konstruiert wurde aber gerade deshalb durch ein ideal auf IOS abgstimmtes Interface mit zahlreichen Funktionen punktet. Die App ist via Appstore in zwei Ausführungen downloadbar und somit auch Offline zu benutzen. Nach abgelaufenem Testabo kostet die Anwendung einmalige 48 CHF beziehungsweise 100 CHF für die profesionelle Ausführung. Aufgrund der zahlreichen Möglichkeiten welche mit den umfassenden Tools umsetzbar sind, ist eine fundierte Einarbeitung aber unabdingbar. Ein grosser Vorteil von Hype 4 ist aber, dass sämtliche kreationen durch einen Mausklick zu einem HTML5 konvertierbar sind und sich somit optimal für mögliche Webnutzungen eignet.",
+        "datalocation": ["Lokal"],
+        "licenceuni": "Nein",
+        "licence": "Einmalige Kosten",
+        "link": "https://tumult.com/hype/",
+        "filtervisualization": [
+            "Animation",
+            "Film / Erklärvideos"
+        ],
+        "filteroutput": [
+            "Video",
+            "Website / iFrame to Emed"
+        ],
+        "interactive": "Ja",
+        "complexity": "Mittel",
+        "software": ["Software / App"],
+        "plattform": ["Mac"],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Moovly",
+        "descshort": "Online-Anwendung zur einfachen Erstellung von Videos",
+        "desclong": "Moovly ist Eine Online-Anwendung welche es durch seine einfache Anwendung ermöglicht Videos zu erstellen. Dabei eignet sich Moovly neben klassischer filmbearbeitung insbesondere zur Erstellung von Erklärungsvideos. Das Programm ermöglicht es Videos, Bilder und Musik hochzuladen und durch Eine Datenbank mit unzähligen Objekten zu ergänzen um den gewünschten Informationsgehalt aufzuwerten. Durch vorgefertigte Vorlage ist es möglich bereits durch wenig Aufwand ein entsprechendes Resultat zu erreichen. Bereits die kostenlose Testversion ist extrem Leistungsstark, wobei neben der Pro Version ($24.92 pro Monat) bei Bedarf zusätzliche kostenpflichtige Abonnoments benutzerspezifisch erweitert werden können.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Ja",
+        "licence": "Freemium",
+        "link": "https://www.moovly.com/",
+        "filtervisualization": [
+            "Animation",
+            "Film / Erklärvideos"
+        ],
+        "filteroutput": ["Video"],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": ["Software / App"],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Power Point",
+        "descshort": "Branchenführende Präsentationssoftware",
+        "desclong": "Powerpoint ist die wohl bekannteste und üblichste software zur Erstellung von Präsentationen. Doch sehr oft bleiben hinter dem benutzerfreundlichen Interface zahlreiche Funktionen verborgen. So ist es mit den zahlreichen Tools und Funktionen möglich interaktive Inhalte zu gestalten und die Präsentation als Video zu konvertieren. Gerade aufgrund des Netzwerkeffektes findet man Online zahlreiches weiteres Wissen, welche es ermöglicht auch die der öffentlichkeit unbekannten Tiefen des Microsoftproduktes kennenzulernen. Ebenfalls gibt es bereits zahlreiche Anbieter von Präsentationsvorlagen, welche es zu ihrem Beruf gemacht haben die Möglichkeiten von Powerpoint der Öffentlichkeit gratis oder auch kostenpflichtig zugänglich zu machen. Die Software ist Standardmässig im Microsoft Office gebündelt und kompletiert somit die Standardprodukte Word, Excel und One Note.",
+        "datalocation": ["Lokal"],
+        "licenceuni": "Ja",
+        "licence": "Abo",
+        "link": "https://products.office.com/de-ch/powerpoint",
+        "filtervisualization": ["Präsentation"],
+        "filteroutput": ["PowerPoint"],
+        "interactive": "Ja",
+        "complexity": "Tief",
+        "software": ["Software / App"],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Prezi",
+        "descshort": "Software für interaktive Präsentationen",
+        "desclong": "Prezi ist ein Präsentationssoftware, welche längst nicht mehr nur auf die klassischen Zoomanimationen beschränkt ist. Durch zahlreiche Funktionen ermöglicht Prezi eine grosse Palette an Präsentationsmöglichkeiten und ist durch die interaktive Komponente ein veritabler Ersatz für eine klassische Powerpointpräsentation. Besonders die typische nicht-lineare Präsentation ermöglicht es dem Zuhörer durch geschickte Anordnung das Big-Picture nicht zu verlieren. Jedoch braucht genau dieses Geschick einen Lernprozess, damit auch der gewünschte Effekt erzielt wird. Klassische lineare Präsentationen sind aber auch mit Prezi möglich wobei die Anwendung sich von anderen Präsentationssoftwares nur wenig unterscheidet. Prezi ist grundsätzlich Eine Webapplikation, stellt aber dem User ab dem Plus-Tarif für monatliche 19 $ eine Desktopapp zur Verfügung. Neben dem kostenlosen Abonnoment gibt es auch weitere Angebote ab 7$ pro Monat.",
+        "datalocation": [
+            "Lokal",
+            "Ausland"
+        ],
+        "licenceuni": "Ja",
+        "link": "https://prezi.com/",
+        "filtervisualization": ["Präsentation"],
+        "filteroutput": ["PowerPoint"],
+        "interactive": "Ja",
+        "complexity": "Mittel",
+        "software": [
+            "Online-Tool",
+            "Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Powtoon",
+        "descshort": "Präsentationen, Videos und Grafiken schnell und einfach erstellbar.",
+        "desclong": "Powtoon vereint die Erstellung von Präsentationen, Videos und Grafiken. Dabei überzeugt die Onlinesoftware durch ihre einfachheit und ihre spielerische Art den Nutzer zum gewünschtem Ergebnis zu führen. Powtoon lebt von seiner grossen Auswahl an Schriftarten, Animationen, Bilder, Musik und vielen weiteren Vorlagen. Bereits nach wenig Übung erreicht man mit der benutzerfreundlichen Anwendung professionelle Ergebnisse, welche durch wenige Klicks auf den sozialen Netzwerken veröffentlicht werden können oder als Download bezogen werden können. Durch den integrierten Livechat ist es auch möglich bei anstehenden Problemen den Kundenservice direkt zu kontaktieren. Die Grundfunktionen sind kostenlos, für differenziertere Resultate ist aber schnell ein Abonnoment notwendig, welches bereits ab 16 $ pro Monat erhältlich ist.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Ja",
+        "licence": "Freemium",
+        "link": "https://www.powtoon.com/index/",
+        "filtervisualization": [
+            "Animation",
+            "Film / Erklärvideos",
+            "Präsentation"
+        ],
+        "filteroutput": [
+            "Video",
+            "PowerPoint"
+        ],
+        "interactive": "Ja",
+        "complexity": "Tief",
+        "software": ["Online-Tool"],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Haiku Deck",
+        "descshort": "minimalistische, schnelle Präsentationen in kurzer Zeit",
+        "desclong": "Haiku Deck ist ein Webbasierter Präsentationskreator. Durch vorgefertigte Layouts ist es möglich in wenigen Klicks eine Folie für eine Präsentation herzustellen. Textfelder können bezüglich ihrer Position einfach angepasst werden und die Freiräume mit Bilder aus einer lizenzfreien Datenbank gefüllt werden. Ebenfalls ist es möglich Video und Musik in die Präsentation einzufügen weshalb schnell ein Resultat erzielt werden kann. So einfach es klingt, so einfach stösst Haiku Deck aber auch an seine Grenzen. Bis auf die Grundfunktionen bleiben dem Nutzer aber kaum kreative Freiräume. Insbesondere die Gratisversion gibt dem Nutzer kaum möglichkeiten. Für wenige zusätzliche Funktionen ist aber auch der Preis für $ 9.99 pro Monat relative hoch.",
+        "datalocation": [
+            "Lokal",
+            "Ausland"
+        ],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://www.haikudeck.com/",
+        "filtervisualization": ["Präsentation"],
+        "filteroutput": ["PowerPoint"],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": [
+            "Online-Tool",
+            "Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Biteable",
+        "descshort": "Simple Animationsherstellung in kurzer Zeit",
+        "desclong": "Biteable ermöglicht es Personen, welche wenig Kentnisse in Animationsherstellung haben in kurzer Zeit ein beachtliches Resultat zu erzielen. Biteable führt den Nutzer übersichtlich zum gewünschten Ziel, indem aus einer grossen Menge von Vorlagen mithilfe eines Suchfilters ausgewählt werden kann. Nachdem ein passendes Thema gefunden wurde, kann der Nutzer die einzelnen Folien nach den eigenen Bedürfnissen einfach anpassen. Zuerst wird der User aufgefordert die vorhandenen Vorlagen zu selektionieren um danach die Textfelder anzupassen. In weiteren Schritten kann die Farbe angepasst werden und eine Hintergrundmusik eingefügt werden. Die Animation kann anschliessend Heruntergeladen werden und schon hat man ein beachtliches Resultat. Die einfache handhabung setzt aber auch der eigenen Kreativität grenzen. Es kann nur aus der vorgefertigten Vorlage selektioniert werden. Für einen grösseren Umfang ist ein Upgrade notwendig, wobei eine monatliche Gebühr von $ 20 pro Monat anfällt.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://biteable.com/",
+        "filtervisualization": [
+            "Animation",
+            "Film / Erklärvideos"
+        ],
+        "filteroutput": ["Video"],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "wordclouds",
+        "descshort": "Kostenlose Webapplikation zur Erstellung von Wordle's",
+        "desclong": "Wordclouds ist eine Kostenlose Webapplikation, welche es ermöglicht klassische Wordle's zu erstellen. Durch die einfache Bedienung ist es möglich in kuzer Zeit ein Wordle nach individuellen Wünschen herzustellen. Durch individuell zu vergebenden Gewichten ist es möglich einzelne Wörter nach Wunsch hervorzuheben. weiter verfügt die Applikation über alle üblichen Funktionen, wobei besonders die vielseitigen Downloadmöglichkeiten hervorzuheben sind. Für ausgefallenere individuellere Wordle's stösst aber auch Wordclouds an seine Grenzen.",
+        "datalocation": ["Lokal"],
+        "licenceuni": "Nein",
+        "licence": "Gratis",
+        "link": "https:",
+        "filtervisualization": ["Wordle"],
+        "filteroutput": [
+            "Bild",
+            "PDF",
+            "Website / iFrame to Emed"
+        ],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "wordcloud",
+        "descshort": "Einfaches kreieren von Wordle's",
+        "desclong": "Wordcloud ist der Premiumanbieter unter den Wordleapplikationen. Grundsätzlich unterscheiden sich die Funktionen nur wenig im Vergleich zu anderen Gratisanbietern, aber durch den zusätzlichen Erwerb einer Prolizenz für monatliche 7 $, ist der kreativen Kreation von Wordles keine Grenzen gesetzt. Das Endprodukt ist in ausgewählten Formaten Downloadbar insebsondere dem SVG format.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://wordcloud.pro/en",
+        "filtervisualization": ["Wordle"],
+        "filteroutput": [
+            "Bild",
+            "PDF",
+            "Website / iFrame to Emed"
+        ],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "wordle",
+        "descshort": "Erstellung von Wordle's anhand von Texten",
+        "desclong": "Wordle ist eine Applikation welche es ermöglicht anhand Texten Wordle's herzustellen. Im Vergleich zu anderen Programmen generiert Wordle anhand eines Textes das Endprodukt. Durch die Eingabe eines analysiert Wordle die einzelnen Wörter und generiert daraus je nach Häufigkeit der einzelnen Wörter ein Wordle. Die Applikation kann sowohl Webbasiert als auch als Download verwendet werden.",
+        "datalocation": ["Lokal"],
+        "licenceuni": "Nein",
+        "licence": "Gratis",
+        "link": "http://www.wordle.net/",
+        "filtervisualization": ["Wordle"],
+        "filteroutput": [
+            "Bild",
+            "PDF",
+            "Website / iFrame to Emed"
+        ],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": [
+            "Online-Tool",
+            "Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Infogram",
+        "descshort": "Webapplikation zur Herstellung von verschiedensten Grafiken\n",
+        "desclong":"Der ursprüngliche Fokus von Infogram, lag wie es der Name bereits erraten lässt, bei der Herstellung von Grafiken. Doch mit dem stetigen Ausbau der Produktpalette ist Infogram mittlerweile zu einem Kreativzentrum der extraklasse gereift. Neben der klassischen Herstellung der Infografiken, ist es mittlerweile auch möglich Dokumente, Präsentationsslides, Dashboards aber auch Posts für die sozialen Netzwerke zu erstellen. Zusätzlich zu diesen Funktionen ist grosse Auswahl an sehr modernen und innovativen Vorlagen erhältlich. Die eigentliche Funktionsweise bei der Herstellung von Projekten unterscheidet sich aber nur wenig von anderen vergleichbaren Produkten. Die Kostenlose Testversion führt den Nutzer schnell an die Grenzen. Deshalb werden für die vollumfängliche Nutzung unterschiedliche Pakete angeboten, welche bei einem monatlichen Wert von 19 $ Startet.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Ja",
+        "licence": "Freemium",
+        "link": "https://infogram.com/",
+        "filtervisualization": [
+            "Chart",
+            "Grafik",
+            "Präsentation"
+        ],
+        "charttype": [
+            "Column",
+            "Line",
+            "Pie",
+            "Bar",
+            "Area",
+            "Scater",
+            "Treemap",
+            "Histogram",
+            "Box + Whisker",
+            "Gantt",
+            "Multiple Axes",
+            "Bubble",
+            "Pictorial"
+        ],
+        "filteroutput": [
+            "Bild",
+            "PDF"
+        ],
+        "interactive": "Nein",
+        "complexity": "Mittel",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Gliffy",
+        "descshort": "Gliffy ist ein Onlineprogramm, welches dir ermöglicht schnell zu einer visuell ansprechenden Grafik zu gelangen.",
+        "desclong": "Bezüglich benutzerfreundlicher Handhabung ist gliffy unglaublich stark. Das einfache, schnellverständliche Interface ermöglicht es in kurzer Zeit zu einem visuell sehr ansprechenden Resultat zu gelangen. Dabei fokussiert sich gliffy nicht auf klassische Diagramme sondern stellt verschiedenste Tools zur Herstellung von UML Diagrammen, Netzwerkdiagrammen, Venn Diagrammen und vielen weiteren zur Verfügung. Gerade für detailliertere datenorientierte Realisationen stösst Gliffy jedoch an seine Grenzen da der Fokus auf der Visualisierung von Prozessen beruht. Die kostenlose Version ermöglicht dem Nutzer die Onlinesoftware grob kennenzulernen, für den vollumfänglichen Gebrauch ist eine monatlich zu bezahlende Gebühr von $ 7.99 erforderlich. Ebenfalls bietet Gliffy Team- und Unternehmenslösungen an welche bereits ab monatlichen $ 4.99 pro Mitarbeiter erhältlich sind.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://www.gliffy.com",
+        "filtervisualization": ["Chart"],
+        "charttype": [
+            "Mindmaps",
+            "Flow",
+            "Organisation",
+            "Process",
+            "Venn",
+            "Network"
+        ],
+        "filteroutput": ["Bild"],
+        "interactive": "Nein",
+        "complexity": "Tief",
+        "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Creately",
+        "descshort": "MISSING",
+        "desclong": "Creately gliedert sich in die Reihe von zahlreichen anderen Webbasierten Diagrammherstellungstools ein. Dabei fokussiert sich die Onlineapplikation auf die Herstellung von Diagrammtypen, welche für die Visualisierung von Unternehmensprozessen ideal geeignet sind. So werden beispielsweise die Diagrammtypen in die Geschäftsbereiche Marketing, Operations, Strategy, IT & Networking, HR, Education und Product eingeteilt. Vorlagen ermöglichen es dadurch in kurzer Zeit einfach und spielerisch zu einem ansprechenden Ergebnis zu gelangen. Creately kann sowohl als Webapplikation als auch als installierte Version verwendet werden. Für die Webapplikation kann kostenlos eine beschränkte Anzahl an Diagrammen hergestellt werden weshalb für die vollumfängliche Nutzung monatliche $ 5 zu bezahlen sind. Als Desktopapp ist eine einmalige Gebühr von $ 75 zu entrichten. Für Unternehmenslösungen bietet Creately ebenfalls zahlreiche Angebote, deren Preis sich je nach Anzahl Nutzer anpasst.",
+        "datalocation": [
+            "Lokal",
+            "Ausland"
+        ],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://creately.com",
+        "filtervisualization": ["Chart"],
+        "charttype": [
+            "Mindmaps",
+            "Flow",
+            "Organisation",
+            "Process",
+            "Venn",
+            "Network"
+        ],
+        "filteroutput": ["Bild"],
+        "interactive": "Nein",
+        "complexity": "Mittel",
+        "software": [
+            "Online-Tool",
+            " Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
+        "pricing": "!!!gratis!!!"
+    },
+    {
+        "name": "Lucidchart",
+        "descshort": "Lucidchart ist eine Online-Anwendung zur einfachen und profesionellen Diagrammherstellung",
+        "desclong": "Lucidchart ermöglicht durch seine webbasierte Anwendung eine grosse Palette an Visualisierungsmöglichkeiten. Wie sie sich selbst auf ihrer Homepage bewirbt reichen die Anwendungsmöglichkeiten der Diagramme von System-Design, bis hin zu Brainstorming und Projektmanagement. Die benutzerfreundliche Anwendung ermöglicht es einfach und schnell zu einem beachtlichem Resultat zu gelangen. Bereits ab monatlichen $ 4.95 können die Vorzüge der uneingeschränkten Lucidchart Nutzung genutzt werden, während die Gratisversion den Nutzer in seinen Möglichkeiten einschränkt. Ebenfalls offeriert Lucidchart Unternehmenslösungen.",
+        "datalocation": ["Ausland"],
+        "licenceuni": "Nein",
+        "licence": "Freemium",
+        "link": "https://www.lucidchart.com",
+        "filtervisualization": ["Chart"],
+        "charttype": [
+            "Mindmaps",
+            "Flow",
+            "Organisation",
+            "Process",
+            "Venn",
+            "Network"
+        ],
+        "filteroutput": ["Bild"],
+        "interactive": "Nein",
+        "complexity": "Mittel",
+        "software": [
+            "Online-Tool",
+            "Software / App"
+        ],
+        "plattform": [
+            "Mac",
+            "Windows",
+            "iOS",
+            "Android"
+        ],
+        "pricing": "!!!gratis!!!"
+    }
+  ]

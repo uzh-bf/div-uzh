@@ -1,6 +1,6 @@
 const fs = require("fs-extra")
 const path = require("path")
-const data = require("./src/data/singleTool.json")
+const data = require("./src/data/tools.json")
 
 exports.onPostBuild = () => {
   console.log("Copying locales")
@@ -11,7 +11,7 @@ exports.onPostBuild = () => {
 }
 
 exports.createPages = ({ actions }) => {
-  const {createPage } = actions;
+  const { createPage } = actions;
   const template = path.resolve('./src/templates/tool.js')
   
   data.forEach(tool => {

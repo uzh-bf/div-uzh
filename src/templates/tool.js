@@ -16,25 +16,25 @@ function Tools ({ data }) {
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>
       </Helmet>
-      <PageHeader tag="Tool" title={ tool.name } text={ tool.descShort }/>
+      <PageHeader tag="Tool" title={ tool.name } text={ tool.descshort }/>
       <Box padding="1em 0 0 0">
         <Divider/>
         <Box padding="1em 0 1em 0">
           <Grid container justifyAlignment="flex-start" mx="auto">
             <Grid item xs="12" sm="3">
               <Typography variant="body1"><b>Komplexität: </b>{ tool.complexity }</Typography>
-              <Typography variant="body1"><b>Platform: </b> { tool.platform }</Typography>
+              <Typography variant="body1"><b>Platform: </b> { tool.plattform }</Typography>
             </Grid>
             <Grid item xs="12" sm="3">
               <Typography variant="body1"><b>Kosten: </b>{ tool.pricing }</Typography>
               <Typography variant="body1"><b>Interaktiver Output: </b>{ tool.interactive }</Typography>
             </Grid>
             <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Hochschullizenz: </b>{ tool.licenceUni }</Typography>
-              <Typography variant="body1"><b>Datenstandort: </b> { tool.dataLocation }</Typography>
+              <Typography variant="body1"><b>Hochschullizenz: </b>{ tool.licenceuni }</Typography>
+              <Typography variant="body1"><b>Datenstandort: </b> { tool.datalocation }</Typography>
             </Grid>
             <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Softwaretyp: </b>{ tool.softwaretype }</Typography>
+              <Typography variant="body1"><b>Softwaretyp: </b>{ tool.software }</Typography>
               <Typography variant="body1"><b>Lizenz: </b>{ tool.licence }</Typography>
             </Grid>
           </Grid>
@@ -43,7 +43,7 @@ function Tools ({ data }) {
         <Box padding="1em 0 1em 0">
           <Grid container justifyAlignment="center" mx="auto">
             <Grid item xs="12" sm="8">
-              <Typography variant="body1">{ tool.descLong }</Typography>
+              <Typography variant="body1">{ tool.desclong }</Typography>
             </Grid>
             <Grid item xs="12" sm="4">
               <Box padding="0 0 0 1em">
@@ -67,15 +67,15 @@ export const query = graphql`
         node {
           context {
             name
-            descShort
-            descLong
+            descshort
+            desclong
             complexity
-            softwaretype
-            platform
+            software
+            plattform
             pricing
             interactive
-            dataLocation
-            licenceUni
+            datalocation
+            licenceuni
             licence
             link
           }
