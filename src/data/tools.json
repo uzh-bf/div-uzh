@@ -167,6 +167,10 @@
         "interactive": "Ja",
         "complexity": "Tief",
         "software": ["Online-Tool"],
+        "plattform": [
+            "Mac",
+            "Windows"
+        ],
         "pricing": "!!!gratis!!!"
     },
     {
