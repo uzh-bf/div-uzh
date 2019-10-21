@@ -23,7 +23,7 @@ function Tools ({ data }) {
           <Grid container justifyAlignment="flex-start" mx="auto">
             <Grid item xs="12" sm="3">
               <Typography variant="body1"><b>Komplexität: </b>{ tool.complexity }</Typography>
-              <Typography variant="body1"><b>Platform: </b> { tool.plattform }</Typography>
+              <Typography variant="body1"><b>Platform: </b> { tool.plattform.join(", ") }</Typography>
             </Grid>
             <Grid item xs="12" sm="3">
               <Typography variant="body1"><b>Kosten: </b>{ tool.pricing }</Typography>
@@ -31,10 +31,10 @@ function Tools ({ data }) {
             </Grid>
             <Grid item xs="12" sm="3">
               <Typography variant="body1"><b>Hochschullizenz: </b>{ tool.licenceuni }</Typography>
-              <Typography variant="body1"><b>Datenstandort: </b> { tool.datalocation }</Typography>
+              <Typography variant="body1"><b>Datenstandort: </b> { tool.datalocation.join(", ") }</Typography>
             </Grid>
             <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Softwaretyp: </b>{ tool.software }</Typography>
+              <Typography variant="body1"><b>Softwaretyp: </b>{ tool.software.join(", ") }</Typography>
               <Typography variant="body1"><b>Lizenz: </b>{ tool.licence }</Typography>
             </Grid>
           </Grid>
