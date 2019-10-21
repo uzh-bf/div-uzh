@@ -14,6 +14,7 @@ function GridTile (props) {
         <CardActionArea>
           <CardContent>
             <Typography variant="h2" color="primary">{ data.name }</Typography>
+            <br/>
             <Chip label="gratis" variant="outlined" color="primary" position="absoulte" right="0" left="0"/>
           </CardContent>
         </CardActionArea>
