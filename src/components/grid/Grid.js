@@ -7,16 +7,7 @@ import GridTile from "./GridTile"
 
 function GridClass (props) {
   var data = useToolsQuery();
-  var filter = props.filter
-  var result = data.edges.map(({ node }) => node)
-  if (filter.length > 0) {
-    const postIndex = new JsSearch.Search('name')
-    postIndex.addIndex(['filtervisualization'])
-    postIndex.addIndex(['filteroutput'])
-    postIndex.addDocuments(result)
-    
-    result = postIndex.search(filter.join('&'))
-  }
+  var result = findData(props.filter, data)
 
   return (
     <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
@@ -32,7 +23,20 @@ function GridClass (props) {
   )
 }
 
-function hashCode(str) { // java String#hashCode
+function findData(filter, data) {
+  var result = data.edges.map(({ node }) => node)
+  if (filter.length > 0) {
+    const postIndex = new JsSearch.Search('name')
+    postIndex.addIndex(['filtervisualization'])
+    postIndex.addIndex(['filteroutput'])
+    postIndex.addDocuments(result)
+    
+    result = postIndex.search(filter.join('&'))
+  }
+  return result
+}
+
+function hashCode(str) {
   var hash = 0;
   for (var i = 0; i < str.length; i++) {
      hash = str.charCodeAt(i) + ((hash << 34) - hash);
