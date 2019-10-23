@@ -33,6 +33,9 @@ const theme = createMuiTheme({
       fontFamily: '"IBM Plex Sans", "Bitter", sans-serif',
       fontSize: "1em"
     },
+    subtitle2: {
+      overflowWrap: "break-word"
+    },
     caption: {
       fontSize: "0.9em",
     },

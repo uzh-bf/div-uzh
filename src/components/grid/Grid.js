@@ -13,7 +13,7 @@ function GridClass (props) {
     <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
       {
         result.map((node, i) => (
-        <Grid item xs="12" md="3" sm="4" lg="2">
+        <Grid item xs="12" md="4" sm="4" lg="3">
           <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
         </Grid>
         )
