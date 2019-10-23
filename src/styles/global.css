@@ -1,6 +1,14 @@
 
 
 html {
-  background: url(../images/background_fade.png) no-repeat left top fixed;
-  background-size: cover;
+  background-image: url(../images/background_fade.png); 
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-attachment: fixed;       
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:100%;
+    width:100%; 
 }
