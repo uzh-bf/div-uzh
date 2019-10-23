@@ -29,30 +29,14 @@ function Tools ({ data }) {
           <Grid item xs="12" sm="12" md="7" lg="7">
             <Card style={{ background:"#DC8BB6"}}><CardContent>
             <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Komplexität: </b>{ tool.complexity }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Platform: </b> { tool.plattform.join(", ") }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Kosten: </b>{ tool.pricing }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Interaktiver Output: </b>{ tool.interactive }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Hochschullizenz: </b>{ tool.licenceuni }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Datenstandort: </b> { tool.datalocation.join(", ") }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Softwaretyp: </b>{ tool.software.join(", ") }</Typography>
-              </Grid>
-              <Grid item xs="12" sm="6">
-                <Typography variant="body1" color="primary"><b>Lizenz: </b>{ tool.licence }</Typography>
-              </Grid>
+              { createDetail("Komplexität", tool.complexity) }
+              { createDetail("Platform", tool.plattform.join(", ")) }
+              { createDetail("Kosten", tool.pricing) }
+              { createDetail("Interaktiver Output", tool.interactive) }
+              { createDetail("Hochschullizenz", tool.licenceuni) }
+              { createDetail("Datenstandort", tool.datalocation.join(", ")) }
+              { createDetail("Softwaretyp", tool.software.join(", ")) }
+              { createDetail("Lizenz", tool.licence) }
             </Grid>
             </CardContent></Card>
             <Box marginTop="8px">
@@ -63,6 +47,21 @@ function Tools ({ data }) {
           </Grid>
         </Grid>
     </Layout>
+  )
+}
+
+function createDetail(name, value) {
+  return (
+    <Grid item xs="12" sm="12" md="6">
+      <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+        <Grid item xs="6" sm="6">
+          <Typography variant="body1" color="primary"><b>{ name }: </b></Typography>
+        </Grid>
+        <Grid item xs="6" sm="6">
+          <Typography variant="body1" color="primary">{ value }</Typography>
+        </Grid>
+      </Grid>
+    </Grid>
   )
 }
 
