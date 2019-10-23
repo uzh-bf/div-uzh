@@ -25,6 +25,7 @@ function Header (props) {
       <Typography variant="subtitle1" color="primary">
         { t(props.text) }
       </Typography>
+      <br/>
     </div>
   )
 }

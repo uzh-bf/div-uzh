@@ -6,7 +6,7 @@ import { graphql } from "gatsby";
 import Layout from "../components/layout"
 import PageHeader from "../components/header/PageHeader"
 import pic from "../images/dummy.png"
-import { Typography, Grid, Divider, Box, Button } from "@material-ui/core";
+import { Typography, Grid, Box, Button, Card, CardContent } from "@material-ui/core";
 
 function Tools ({ data }) {
   var tool = data.allSitePage.edges[0].node.context;
@@ -17,43 +17,51 @@ function Tools ({ data }) {
         <title>{ tool.name }</title>
       </Helmet>
       <PageHeader tag="Tool" title={ tool.name } text={ tool.descshort }/>
-      <Box padding="1em 0 0 0">
-        <Divider/>
-        <Box padding="1em 0 1em 0">
-          <Grid container justifyAlignment="flex-start" mx="auto">
-            <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Komplexität: </b>{ tool.complexity }</Typography>
-              <Typography variant="body1"><b>Platform: </b> { tool.plattform.join(", ") }</Typography>
-            </Grid>
-            <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Kosten: </b>{ tool.pricing }</Typography>
-              <Typography variant="body1"><b>Interaktiver Output: </b>{ tool.interactive }</Typography>
-            </Grid>
-            <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Hochschullizenz: </b>{ tool.licenceuni }</Typography>
-              <Typography variant="body1"><b>Datenstandort: </b> { tool.datalocation.join(", ") }</Typography>
-            </Grid>
-            <Grid item xs="12" sm="3">
-              <Typography variant="body1"><b>Softwaretyp: </b>{ tool.software.join(", ") }</Typography>
-              <Typography variant="body1"><b>Lizenz: </b>{ tool.licence }</Typography>
-            </Grid>
-          </Grid>
-        </Box>
-        <Divider/>
-        <Box padding="1em 0 1em 0">
-          <Grid container justifyAlignment="center" mx="auto">
-            <Grid item xs="12" sm="8">
-              <Typography variant="body1">{ tool.desclong }</Typography>
-            </Grid>
-            <Grid item xs="12" sm="4">
-              <Box padding="0 0 0 1em">
-                <img src={ pic } alt="Tool Screenshot" width="100%"/>
-                <Button href={ tool.link } color="secondary" fullWidth="true" variant="contained">Link zum Tool</Button>
+      <Grid container justifyAlignment="center" mx="auto" spacing="1">
+          <Grid item xs="12" sm="5">
+            <Card style={{ background:"#E69AC1"}}><CardContent>
+              <Button href={ tool.link } color="secondary" fullWidth="true" variant="contained">Link</Button>
+              <Box marginTop="8px">
+                <img src={ pic } alt="Tool Screenshot" width="100%"/>                
               </Box>
-            </Grid>
+            </CardContent></Card>
           </Grid>
-        </Box>
-      </Box>
+          <Grid item xs="12" sm="7">
+            <Card style={{ background:"#DC8BB6"}}><CardContent>
+            <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Komplexität: </b>{ tool.complexity }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Platform: </b> { tool.plattform.join(", ") }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Kosten: </b>{ tool.pricing }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Interaktiver Output: </b>{ tool.interactive }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Hochschullizenz: </b>{ tool.licenceuni }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Datenstandort: </b> { tool.datalocation.join(", ") }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Softwaretyp: </b>{ tool.software.join(", ") }</Typography>
+              </Grid>
+              <Grid item xs="12" sm="6">
+                <Typography variant="body1" color="primary"><b>Lizenz: </b>{ tool.licence }</Typography>
+              </Grid>
+            </Grid>
+            </CardContent></Card>
+            <Box marginTop="8px">
+              <Card style={{ background:"#8F507B"}}><CardContent>
+                <Typography variant="body1" color="primary">{ tool.desclong }</Typography>
+              </CardContent></Card>
+            </Box>
+          </Grid>
+        </Grid>
     </Layout>
   )
 }

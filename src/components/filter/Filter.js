@@ -58,8 +58,7 @@ function Filter () {
   const { t } = useTranslation();
   const data = useFilterQuery();
   return (
-    <div>
-      <br/>
+    <Box>
       <AppBar position="static">
         <Tabs value={value} variant="fullWidth" onChange={handleChange} textColor="secondary" aria-label="simple tabs example">
           <Tab label={t("media")} {...a11yProps(0)}/>
@@ -67,7 +66,7 @@ function Filter () {
         </Tabs>
       </AppBar>
       <TabPanel value={value} index={0}>
-        <Box className={classes.root} padding="1em">
+        <Box className={classes.root} padding="1em" marginBottom="1em">
           <Grid container justifyAlignment="flex-start" mx="auto">
             {
               getFilterColumns(data, text => { //TODO make in to own functions
@@ -81,13 +80,12 @@ function Filter () {
             }
           </Grid>
         </Box>
-        <br/>
         <ToolGrid filter= { filters }/>
       </TabPanel>
       <TabPanel value={value} index={1}>
         <Box className={classes.root} padding="1em">WORK IN PROGRESS</Box>
       </TabPanel>
-    </div>
+    </Box>
   )
 }
 

@@ -18,19 +18,21 @@ const theme = createMuiTheme({
     }
   },
   typography: {
-    fontFamily: '"Bitter", "IBM Plex Sans", sans-serif',
+    fontFamily: '"IBM Plex Sans", "Bitter", sans-serif',
     h1: {
+      fontFamily: '"Bitter", sans-serif',
       fontSize: "3em"
     },
     h2: {
+      fontFamily: '"Bitter", sans-serif',
       fontSize: "2em"
     },
     h5: {
+      fontFamily: '"Bitter", sans-serif',
       fontSize: "1em",
       paddingLeft: "0.35em"
     },
     subtitle1: {
-      fontFamily: '"IBM Plex Sans", "Bitter", sans-serif',
       fontSize: "1em"
     },
     subtitle2: {
@@ -52,11 +54,6 @@ const theme = createMuiTheme({
     MuiCheckbox: {
       root: {
         padding: "0.1em",
-      }
-    },
-    MuiCardContent: {
-      root: {
-        height: "11em"
       }
     }
   },
