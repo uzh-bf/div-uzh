@@ -1,5 +1,6 @@
 
 
 html {
-  background: url(../images/background_fade.png) no-repeat top left fixed;
+  background: url(../images/background_fade.png) no-repeat center center fixed;
+  background-size: auto;
 }
