@@ -62,7 +62,7 @@ const theme = createMuiTheme({
 function Layout({children}) {
   return (
     <ThemeProvider theme={theme}>
-      <Box className="app-wrapper" margin='auto' width={{ xs: '95%', sm: '80%', md: '80%', lg: '70em' }}>
+      <Box className="app-wrapper" margin='auto' width={{ xs:'95%', sm:'80%', md:'80%', lg:'70em' }}>
         {children}
       </Box>
     </ThemeProvider>

@@ -6,6 +6,7 @@ export const useFilterQuery = () => {
       edges {
         node {
           title
+          toolRef
           items
         }
       }

@@ -6,9 +6,9 @@ export const useToolsQuery = () => {
       edges {
         node {
           name
+          descshort
           filtervisualization
           filteroutput
-          link
         }
       }
     }
