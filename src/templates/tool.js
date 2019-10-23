@@ -18,7 +18,7 @@ function Tools ({ data }) {
       </Helmet>
       <PageHeader tag="Tool" title={ tool.name } text={ tool.descshort }/>
       <Grid container justifyAlignment="center" mx="auto" spacing="1">
-          <Grid item xs="12" sm="5">
+          <Grid item xs="12" sm="12" md="5" lg="5">
             <Card style={{ background:"#E69AC1"}}><CardContent>
               <Button href={ tool.link } color="secondary" fullWidth="true" variant="contained">Link</Button>
               <Box marginTop="8px">
@@ -26,7 +26,7 @@ function Tools ({ data }) {
               </Box>
             </CardContent></Card>
           </Grid>
-          <Grid item xs="12" sm="7">
+          <Grid item xs="12" sm="12" md="7" lg="7">
             <Card style={{ background:"#DC8BB6"}}><CardContent>
             <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
               <Grid item xs="12" sm="6">
