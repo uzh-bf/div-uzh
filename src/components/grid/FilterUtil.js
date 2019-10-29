@@ -1,5 +1,6 @@
 import React from "react"
 
+//TODO use!
 export function filterData(filter, data) {
   var data = data.edges.map(({ node }) => node)
   var result = []

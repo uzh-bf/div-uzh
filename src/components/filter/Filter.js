@@ -8,7 +8,6 @@ import { Typography, AppBar, Box, Grid, Tab, Tabs }  from '@material-ui/core';
 import Column from "./FilterColumn"
 import ToolGrid from "../grid/Grid"
 
-// TODO rework a little, so it is mobile friendly
 function TabPanel(props) {
   const { children, value, index, ...other } = props;
 
@@ -48,7 +47,8 @@ const useStyles = makeStyles(theme => ({
 
 function Filter () {
   const classes = useStyles();
-  const [filters, setFilters] = useState([]);
+  const [mediaFilter, setMediaFilter] = useState([]);
+  const [toolsFilter, setToolsFilter] = useState([]);
   const [value, setValue] = useState(0);
 
   const handleChange = (event, newValue) => {
@@ -70,20 +70,34 @@ function Filter () {
           <Grid container justifyAlignment="flex-start" mx="auto">
             {
               getFilterColumns(data, text => { //TODO make in to own functions
-                let filtersCopy = [...filters];
-                filtersCopy.push(text)
-                setFilters(filtersCopy)
+                let filterCopy = [...mediaFilter];
+                filterCopy.push(text)
+                setMediaFilter(filterCopy)
               },
               text => {
-                setFilters(filters.filter(fil => fil !== text))
+                setMediaFilter(mediaFilter.filter(fil => fil !== text))
               })
             }
           </Grid>
         </Box>
-        <ToolGrid filter= { filters }/>
+        <ToolGrid filter= { mediaFilter }/>
       </TabPanel>
       <TabPanel value={value} index={1}>
-        <Box className={classes.root} padding="1em">WORK IN PROGRESS</Box>
+        <Box className={classes.root} padding="1em" marginBottom="1em">
+          <Grid container justifyAlignment="flex-start" mx="auto">
+            {
+              getFilterColumns(data, text => { //TODO make in to own functions
+                let filterCopy = [...toolsFilter];
+                filterCopy.push(text)
+                setToolsFilter(filterCopy)
+              },
+              text => {
+                setToolsFilter(toolsFilter.filter(fil => fil !== text))
+              })
+            }
+          </Grid>
+        </Box>
+        <ToolGrid filter= { toolsFilter }/>
       </TabPanel>
     </Box>
   )
