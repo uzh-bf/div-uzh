@@ -1,6 +1,7 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby";
+import { useTranslation } from "react-i18next"
 
 //components
 import Layout from "../components/layout"
@@ -9,6 +10,7 @@ import pic from "../images/dummy.png"
 import { Typography, Grid, Box, Button, Card, CardContent } from "@material-ui/core";
 
 function Tools ({ data }) {
+  var { t } = useTranslation();
   var tool = data.allSitePage.edges[0].node.context;
   return (
     <Layout>
@@ -16,7 +18,7 @@ function Tools ({ data }) {
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>
       </Helmet>
-      <PageHeader tag="Tool" title={ tool.name } text={ tool.descshort }/>
+      <PageHeader tag={ t("tool") } title={ tool.name } text={ t(tool.descshort) }/>
       <Grid container justifyAlignment="center" mx="auto" spacing="1">
           <Grid item xs="12" sm="12" md="5" lg="5">
             <Card style={{ background:"#E69AC1"}}><CardContent>
@@ -29,19 +31,19 @@ function Tools ({ data }) {
           <Grid item xs="12" sm="12" md="7" lg="7">
             <Card style={{ background:"#DC8BB6"}}><CardContent>
             <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
-              { createDetail("Komplexität", tool.complexity) }
-              { createDetail("Platform", tool.plattform.join(", ")) }
-              { createDetail("Kosten", tool.pricing) }
-              { createDetail("Interaktiver Output", tool.interactive) }
-              { createDetail("Hochschullizenz", tool.licenceuni) }
-              { createDetail("Datenstandort", tool.datalocation.join(", ")) }
-              { createDetail("Softwaretyp", tool.software.join(", ")) }
-              { createDetail("Lizenz", tool.licence) }
+              { createDetail("Komplexität", t(tool.complexity)) }
+              { createDetail("Platform", t(tool.plattform.join(", "))) }
+              { createDetail("Kosten", t(tool.pricing)) }
+              { createDetail("Interaktiver Output", t(tool.interactive)) }
+              { createDetail("Hochschullizenz", t(tool.licenceuni)) }
+              { createDetail("Datenstandort", t(tool.datalocation.join(", "))) }
+              { createDetail("Softwaretyp", t(tool.software.join(", "))) }
+              { createDetail("Lizenz", t(tool.licence)) }
             </Grid>
             </CardContent></Card>
             <Box marginTop="8px">
               <Card style={{ background:"#8F507B"}}><CardContent>
-                <Typography variant="body1" color="primary">{ tool.desclong }</Typography>
+                <Typography variant="body1" color="primary">{ t(tool.desclong) }</Typography>
               </CardContent></Card>
             </Box>
           </Grid>
