@@ -1,26 +1,33 @@
 import React from "react"
 import * as JsSearch from "js-search"
 import { useToolsQuery } from "../../hooks/ToolsHook"
-import { Grid } from '@material-ui/core';
+import { Box, Grid, Typography } from '@material-ui/core';
 
 import GridTile from "./GridTile"
 
 function GridClass (props) {
   var data = useToolsQuery();
   var result = findData(props.filter, data)
-
-  return (
-    <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
-      {
-        result.map((node, i) => (
-        <Grid item xs="12" sm="6" md="4" lg="3">
-          <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
-        </Grid>
-        )
-        )
-      }
-    </Grid>
-  )
+  if (result.length > 0) {
+    return (
+      <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+        {
+          result.map((node, i) => (
+          <Grid item xs="12" sm="6" md="4" lg="3">
+            <GridTile key={ node.name } data={ node } color={ calculateColor(hashCode(node.name)) }/>
+          </Grid>
+          )
+          )
+        }
+      </Grid>
+    )
+  } else {
+    return (
+      <Box textAlign="center">
+        <Typography variant="subtitle1" color="primary">Keine Daten mit dem aktuellen Filter vorhanden</Typography>
+      </Box>
+    )
+  } 
 }
 
 function findData(filter, data) {
