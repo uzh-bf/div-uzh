@@ -31,14 +31,14 @@ function Tools ({ data }) {
           <Grid item xs="12" sm="12" md="7" lg="7">
             <Card style={{ background:"#DC8BB6"}}><CardContent>
             <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
-              { createDetail("Komplexität", t(tool.complexity)) }
-              { createDetail("Platform", t(tool.plattform.join(", "))) }
-              { createDetail("Kosten", t(tool.pricing)) }
-              { createDetail("Interaktiver Output", t(tool.interactive)) }
-              { createDetail("Hochschullizenz", t(tool.licenceuni)) }
-              { createDetail("Datenstandort", t(tool.datalocation.join(", "))) }
-              { createDetail("Softwaretyp", t(tool.software.join(", "))) }
-              { createDetail("Lizenz", t(tool.licence)) }
+              { createDetail(t("complexity"), t(tool.complexity)) }
+              { createDetail(t("platform"), t(tool.plattform.join(", "))) }
+              { createDetail(t("pricing"), t(tool.pricing)) }
+              { createDetail(t("interactive"), t(tool.interactive)) }
+              { createDetail(t("unilicense"), t(tool.licenceuni)) }
+              { createDetail(t("datalocation"), t(tool.datalocation.join(", "))) }
+              { createDetail(t("softwaretype"), t(tool.software.join(", "))) }
+              { createDetail(t("license"), t(tool.licence)) }
             </Grid>
             </CardContent></Card>
             <Box marginTop="8px">

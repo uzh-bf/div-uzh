@@ -6,5 +6,13 @@
     "media": "Media",
     "tools": "Tools",
     "tool": "Tool",
+    "complexity": "Complexity",
+    "platform": "Platform",
+    "pricing": "Pricing",
+    "interactive": "Interactive Output",
+    "unilicense": "Academic License",
+    "datalocation": "Datalocation",
+    "softwaretype": "Softwaretype",
+    "license": "License",
     "Mittel": "Middle"
 }

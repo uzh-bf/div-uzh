@@ -6,5 +6,13 @@
     "media": "Medien",
     "tools": "Werkzeuge",
     "tool": "Werkzeug",
+    "complexity": "Komplexität",
+    "platform": "Platform",
+    "pricing": "Kosten",
+    "interactive": "Interaktiver Output",
+    "unilicense": "Hochschullizenz",
+    "datalocation": "Datenstandort",
+    "softwaretype": "Softwaretyp",
+    "license": "Lizenz",
     "Mittel": "Mittel"
 }
