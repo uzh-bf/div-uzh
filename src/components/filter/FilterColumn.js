@@ -8,6 +8,8 @@ function Column (props) {
   const { t } = useTranslation()
   const title = props.title
   const items = props.items
+
+  // TODO change to Grid instead of table
   return (
       <table>
         <tbody>
@@ -20,22 +22,15 @@ function Column (props) {
   )
 }
 
-const handleChange = (name, add, remove) => event => {
-  if (event.target.checked) {
-    add(name);
-  } else {
-    remove(name);
-  }
-};
-
 function getCheckboxes(t, items, add, remove) {
   const columns = []
   items.forEach(name => columns.push(
-  <tr key={ name }>
-    <td>
-      <Typography variant="caption"><Checkbox onChange={ handleChange(name, add, remove)}/>{ t(name) }</Typography>
-    </td>
-  </tr>))
+    <tr key={ name }>
+      <td>
+        <Typography variant="caption"><Checkbox onChange={ (e) => e.target.checked ? add(name) : remove(name) }/>{ t(name) }</Typography>
+      </td>
+    </tr>)
+  )
   return columns
 }
 

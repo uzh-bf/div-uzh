@@ -15,7 +15,8 @@ exports.createPages = ({ actions }) => {
   const template = path.resolve('./src/templates/tool.js')
   
   data.forEach(tool => {
-    var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, ''); // TODO replace with centralized method from lib
+    // gatsby-node.js can not use ES6 because node doesn't yet support it. This logic is taken from src/lib/urlCleaner
+    var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, ''); 
     createPage({
       path,
       component: template,
