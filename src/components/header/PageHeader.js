@@ -14,17 +14,18 @@ function Header (props) {
   return (
     <div>
       <Box display="flex">
-        <Chip label={ t(props.tag) } variant="outlined" color="primary"/>
+        <Chip style={{ borderRadius:"8px" }} label={ t(props.tag) } variant="outlined" color="primary"/>
         <Box flexGrow={1}/>
         <LanguageSwitcher/>
       </Box>
-      <br/>
       <Typography variant="h1" color="primary">
         { t(props.title) }
       </Typography>
+      <br/>
       <Typography variant="subtitle1" color="primary">
         { t(props.text) }
       </Typography>
+      <br/>
       <br/>
     </div>
   )

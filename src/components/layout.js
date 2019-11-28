@@ -21,7 +21,8 @@ const theme = createMuiTheme({
     fontFamily: '"IBM Plex Sans", "Bitter", sans-serif',
     h1: {
       fontFamily: '"Bitter", sans-serif',
-      fontSize: "3em"
+      fontSize: "3em",
+      fontWeight: "fontWeightBold"
     },
     h2: {
       fontFamily: '"Bitter", sans-serif',
@@ -33,7 +34,7 @@ const theme = createMuiTheme({
       paddingLeft: "0.35em"
     },
     subtitle1: {
-      fontSize: "1em"
+      fontSize: "1em",
     },
     subtitle2: {
       overflowWrap: "break-word"
@@ -48,7 +49,7 @@ const theme = createMuiTheme({
   overrides: {
     MuiTabs: {
       root: {
-        backgroundColor: "#f3e4e5"
+        backgroundColor: "white",
       },
     },
     MuiCheckbox: {
@@ -62,7 +63,7 @@ const theme = createMuiTheme({
 function Layout({children}) {
   return (
     <ThemeProvider theme={theme}>
-      <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'70em' }}>
+      <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
         {children}
       </Box>
     </ThemeProvider>

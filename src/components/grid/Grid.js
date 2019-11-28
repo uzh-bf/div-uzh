@@ -5,12 +5,12 @@ import { Box, Grid, Typography } from '@material-ui/core';
 
 import GridTile from "./GridTile"
 
-function GridClass (props) {
+function TileGrid (props) {
   var data = useToolsQuery();
   var result = findData(props.filter, data)
   if (result.length > 0) {
     return (
-      <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+      <Grid container justifyAlignment="flex-start" mx="auto">
         {
           result.map((node) => (
           <Grid item xs="12" sm="6" md="4" lg="3">
@@ -56,4 +56,4 @@ function calculateColor(i){
   return colors[i % (colors.length)]
 }
 
-export default GridClass;
+export default TileGrid;

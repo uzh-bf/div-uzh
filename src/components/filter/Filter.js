@@ -5,13 +5,13 @@ import { useFilterQuery } from "../../hooks/FilterHook"
 
 import { AppBar, Box, Grid, Tab, Tabs }  from '@material-ui/core';
 import Column from "./FilterColumn"
-import ToolGrid from "../grid/Grid"
+import TileGrid from "../grid/Grid"
 import TabPanel from "./TabPanel"
 
 const useStyles = makeStyles(theme => ({
   root: {
     flexGrow: 1,
-    backgroundColor: "#f3e4e5",
+    backgroundColor: 'white'
   },
 }));
 
@@ -26,18 +26,18 @@ function Filter () {
   return (
     <Box>
       <AppBar position="static">
-        <Tabs value={value} variant="fullWidth" onChange={(e, nV) => {setValue(nV)}} textColor="secondary" aria-label="simple tabs example">
+        <Tabs value={value} variant="fullWidth" onChange={(e, nV) => {setValue(nV)}} textColor="secondary">
           <Tab label={t("media")} id="simple-tab-0" aria-controls="simple-tabpanel-0"/>
           <Tab label={t("tools")} id="simple-tab-1" aria-controls="simple-tabpanel-1"/>
         </Tabs>
       </AppBar>
       <TabPanel value={value} index={0}>
         { buildFilterBox(classes, data, mediaFilter, (f) => setMediaFilter(f)) } 
-        <ToolGrid filter= { mediaFilter }/>
+        <TileGrid filter= { mediaFilter }/>
       </TabPanel>
       <TabPanel value={value} index={1}>
         { buildFilterBox(classes, data, toolsFilter, (f) => setToolsFilter(f)) } 
-        <ToolGrid filter= { toolsFilter }/>
+        <TileGrid filter= { toolsFilter }/>
       </TabPanel>
     </Box>
   )
