@@ -6,17 +6,15 @@ import "../i18n"
 
 //components
 import Layout from "../components/layout"
-import PageHeader from "../components/header/PageHeader"
 import Filter from "../components/filter/Filter"
 
 function Index() {
   return (
-    <Layout>
+    <Layout background="transparent">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Digital Visualization</title>
       </Helmet>
-      <PageHeader tag="toolbox" title="title" text="subtitle"/> 
       <Filter/> 
     </Layout>
   )

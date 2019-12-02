@@ -1,6 +1,8 @@
-import "../styles/fonts.css"
+import "../styles/fonts.css";
 
 import React from 'react';
+import PageHeader from "./header/PageHeader";
+import Footer from "./footer/Footer";
 import { ThemeProvider } from '@material-ui/styles';
 import { createMuiTheme } from '@material-ui/core/styles';
 
@@ -60,11 +62,20 @@ const theme = createMuiTheme({
   },
 });
 
-function Layout({children}) {
+function Layout({children, background}) {
   return (
     <ThemeProvider theme={theme}>
-      <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
-        {children}
+      <Box margin='auto' marginTop='20px' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
+        <PageHeader tag="toolbox" title="title" text="subtitle"/> 
+      </Box>
+      <Box width="1" style={{background:background}}>
+        <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
+          {children}
+        </Box>
+      </Box>
+      <br/>
+      <Box width="1" style={{background:"white"}}>
+        <Footer/>
       </Box>
     </ThemeProvider>
   );

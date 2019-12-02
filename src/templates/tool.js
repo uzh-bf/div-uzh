@@ -5,7 +5,6 @@ import { useTranslation } from "react-i18next"
 
 //components
 import Layout from "../components/layout"
-import PageHeader from "../components/header/PageHeader"
 import pic from "../images/dummy.png"
 import { Typography, Grid, Box, Button, Card, CardContent } from "@material-ui/core";
 
@@ -13,24 +12,23 @@ function Tools ({ data }) {
   var { t } = useTranslation();
   var tool = data.allSitePage.edges[0].node.context;
   return (
-    <Layout>
+    <Layout background="white">
       <Helmet>
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>
       </Helmet>
-      <PageHeader tag={ t("tool") } title={ tool.name } text={ t(tool.descshort) }/>
-      <Grid container justifyAlignment="center" mx="auto" spacing="1">
-          <Grid item xs="12" sm="12" md="5" lg="5">
-            <Card style={{ background:"#E69AC1"}}><CardContent>
-              <Button href={ tool.link } color="secondary" fullWidth="true" variant="contained">Link</Button>
-              <Box marginTop="8px">
-                <img src={ pic } alt="Tool Screenshot" width="100%"/>                
-              </Box>
-            </CardContent></Card>
+      <Box style={{ background:"white", width:"90%", height:"90%" }}>
+        BACK
+        <Grid container justifyAlignment="center" mx="auto" spacing="3">
+          <Grid item xs="0" sm="0" md="2" lg="2">
+            <Box style={{ background:"black", width:"100%", paddingTop:"100%", position:"relative" }}></Box>
           </Grid>
-          <Grid item xs="12" sm="12" md="7" lg="7">
-            <Card style={{ background:"#DC8BB6"}}><CardContent>
-            <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
+          <Grid item xs="12" sm="12" md="10" lg="10">
+            <Button href={ tool.link } color="secondary" fullWidth="true" variant="contained">Link</Button>
+            { tool.name } <br/>
+            { t(tool.descshort) }
+          </Grid>
+          <Grid item xs="12" sm="12" md="2" lg="2">
               { createDetail(t("complexity"), t(tool.complexity)) }
               { createDetail(t("platform"), t(tool.plattform.join(", "))) }
               { createDetail(t("pricing"), t(tool.pricing)) }
@@ -39,31 +37,28 @@ function Tools ({ data }) {
               { createDetail(t("datalocation"), t(tool.datalocation.join(", "))) }
               { createDetail(t("softwaretype"), t(tool.software.join(", "))) }
               { createDetail(t("license"), t(tool.licence)) }
-            </Grid>
-            </CardContent></Card>
+          </Grid>
+          <Grid item xs="12" sm="12" md="10" lg="10">
+            <Box>
+              <Typography variant="body1">{ t(tool.desclong) }</Typography>
+            </Box>
             <Box marginTop="8px">
-              <Card style={{ background:"#8F507B"}}><CardContent>
-                <Typography variant="body1" color="primary">{ t(tool.desclong) }</Typography>
-              </CardContent></Card>
+              <img src={ pic } alt="Tool Screenshot" width="100%"/>                
             </Box>
           </Grid>
         </Grid>
+      </Box>
     </Layout>
   )
 }
 
 function createDetail(name, value) {
   return (
-    <Grid item xs="12" sm="12" md="6">
-      <Grid container justifyAlignment="flex-start" mx="auto" spacing="1">
-        <Grid item xs="6" sm="6">
-          <Typography variant="body1" color="primary"><b>{ name }: </b></Typography>
-        </Grid>
-        <Grid item xs="6" sm="6">
-          <Typography variant="body1" color="primary">{ value }</Typography>
-        </Grid>
-      </Grid>
-    </Grid>
+    <Box align="right">
+      <Typography variant="body1"><b>{ name }</b></Typography>
+      <Typography variant="body1">{ value }</Typography>
+      <br/>
+    </Box>
   )
 }
 

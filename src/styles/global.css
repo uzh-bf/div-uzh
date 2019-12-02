@@ -3,3 +3,8 @@
 html {
   background: url(../images/background_fade.png) no-repeat 0% 50% fixed;
 }
+
+body, html{
+  margin:0;
+  padding:0;
+}

@@ -10,7 +10,7 @@ function GridTile (props) {
   const data = props.data
   var link = "./" + cleanupURL(data.name);
   return (
-    <a href={ link } target="_blank" rel="noopener noreferrer" style={{ textDecoration:"none" }}>
+    <a href={ link } target="_blank" style={{ textDecoration:"none" }}>
       <Box style={{ background:props.color, width:"100%", paddingTop:"100%", position:"relative" }}>
         <CardActionArea style={{ position:"absolute", top:0, left:0, bottom:0, right:0 }}>
           <CardContent>
