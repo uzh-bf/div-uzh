@@ -2,7 +2,7 @@ import "../styles/fonts.css";
 
 import React from 'react';
 import PageHeader from "./header/PageHeader";
-import Footer from "./footer/Footer";
+import PageFooter from "./footer/PageFooter";
 import { ThemeProvider } from '@material-ui/styles';
 import { createMuiTheme } from '@material-ui/core/styles';
 
@@ -76,7 +76,7 @@ function Layout({children, background}) {
       <br/>
       <Box width="1" style={{background:"white"}}>
         <Box margin='auto' marginTop='20px' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
-          <Footer/>
+          <PageFooter/>
         </Box>
       </Box>
     </ThemeProvider>

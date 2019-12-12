@@ -6,11 +6,11 @@ import swissuni_logo from "../../images/swissuni.jpg"
 import Box from '@material-ui/core/Box';
 import Typography from '@material-ui/core/Typography';
 import { Grid } from "@material-ui/core";
-
+//TODO add to translation
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
  */
-function Footer (props) {
+function PageFooter (props) {
   const { t } = useTranslation()
   return (
     <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="center" justify="center">
@@ -36,4 +36,4 @@ function Footer (props) {
   )
 }
 
-export default Footer
+export default PageFooter
