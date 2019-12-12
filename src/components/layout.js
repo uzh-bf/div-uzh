@@ -75,7 +75,9 @@ function Layout({children, background}) {
       </Box>
       <br/>
       <Box width="1" style={{background:"white"}}>
-        <Footer/>
+        <Box margin='auto' marginTop='20px' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
+          <Footer/>
+        </Box>
       </Box>
     </ThemeProvider>
   );

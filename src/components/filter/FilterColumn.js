@@ -9,7 +9,6 @@ function Column (props) {
   const title = props.title
   const items = props.items
 
-  // TODO change to Grid instead of table
   return (
       <table>
         <tbody>
