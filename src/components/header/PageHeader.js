@@ -17,19 +17,18 @@ function Header (props) {
         <Box flexGrow={1}/>
         <LanguageSwitcher/>
       </Box>
+      <Box display="flex" align="bottom">
       <Typography variant="h1" color="primary">{ t(props.title) }</Typography>
-      <br/>
-      <Box display="flex">
-        <Typography variant="subtitle1" color="primary">{ t(props.text) }</Typography>
         <Box flexGrow={1}/>
           <Box display="flex">
-            <Box marginRight="5px"><Link to="/"><Typography variant="subtitle1" color="primary">Werkzeuge</Typography></Link></Box>
-            <Box marginRight="5px"><Link to="/lunchtalks"><Typography variant="subtitle1" color="primary">Lunchtalks</Typography></Link></Box>
-            <Box marginRight="5px"><Link to="/pilot"><Typography variant="subtitle1" color="primary">Pilot</Typography></Link></Box>
-            <Box marginRight="5px"><Link to="/about"><Typography variant="subtitle1" color="primary">Über div</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Werkzeuge</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/lunchtalks" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Lunchtalks</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/about" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Über div</Typography></Link></Box>
           </Box>
-        </Box>
       </Box>
+      <br/>
+      <Typography variant="subtitle1" color="primary">{ t(props.text) }</Typography>
+    </Box>
   )
 }
 

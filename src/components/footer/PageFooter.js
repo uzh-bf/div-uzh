@@ -28,7 +28,6 @@ function PageFooter (props) {
         <Typography><b>Der Aufbau</b></Typography>
         <Link to="/"><Typography>Werzeugkasten</Typography></Link>
         <Link to="/lunchtalks"><Typography>Lunchtalks</Typography></Link>
-        <Link to="/pilot"><Typography>Pilot</Typography></Link>
         <Link to="/about"><Typography>Über div</Typography></Link>
       </Grid>
     </Grid>
