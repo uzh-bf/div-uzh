@@ -14,7 +14,7 @@ function Tools ({ data }) {
   var { t } = useTranslation();
   var tool = data.allSitePage.edges[0].node.context;
   return (
-    <Layout background="white">
+    <Layout background="white" tag="tool">
       <Helmet>
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>

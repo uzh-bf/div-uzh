@@ -21,9 +21,9 @@ function Header (props) {
       <Link to="/" style={{ textDecoration:"none" }}><Typography variant="h1" color="primary">{ t(props.title) }</Typography></Link>
         <Box flexGrow="1"/>
           <Box display="flex">
-            <Box marginRight="5px"><Link to="/" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Werkzeuge</Typography></Link></Box>
-            <Box marginRight="5px"><Link to="/lunchtalks" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Lunchtalks</Typography></Link></Box>
-            <Box marginRight="5px"><Link to="/about" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Über div</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">{ t("toolbox") }</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/lunchtalks" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">{ t("lunchtalks") }</Typography></Link></Box>
+            <Box marginRight="5px"><Link to="/about" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">{ t("about") }</Typography></Link></Box>
           </Box>
       </Box>
       <br/>
