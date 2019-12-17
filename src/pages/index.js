@@ -10,7 +10,7 @@ import Filter from "../components/filter/Filter"
 
 function Index() {
   return (
-    <Layout background="transparent">
+    <Layout background="transparent" tag="toolbox">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Digital Visualization</title>

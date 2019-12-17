@@ -4,7 +4,13 @@ html {
   background: url(../images/background_fade.png) no-repeat 0% 50% fixed;
 }
 
-body, html{
+body, html, #___gatsby{
   margin:0;
   padding:0;
+  height:100%;
+  width:100%;
+}
+
+div[role="group"][tabindex] {
+  height: 100%;
 }

@@ -62,21 +62,22 @@ const theme = createMuiTheme({
   },
 });
 
-function Layout({children, background}) {
+function Layout({children, background, tag}) {
   return (
-    <ThemeProvider theme={theme}>
-      <Box margin='auto' marginTop='20px' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
-        <PageHeader tag="toolbox" title="title" text="subtitle"/> 
-      </Box>
-      <Box width="1" style={{background:background}}>
-        <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
-          {children}
+    <ThemeProvider theme={theme} height="100%">
+      <Box style={{display:"flex", flexDirection:"column", minHeight:"100%", height:"100%", width:"1"}}>
+        <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
+          <PageHeader tag={tag} title="title" text="subtitle"/> 
         </Box>
-      </Box>
-      <br/>
-      <Box width="1" style={{background:"white"}}>
-        <Box margin='auto' marginTop='20px' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
-          <PageFooter/>
+        <Box style={{background:background, width:"1", flexGrow:"1", height:"100%"}} >
+          <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }} marginTop="20px" marginBottom="20px">
+            {children}
+          </Box>
+        </Box>
+        <Box style={{background:"white", width:"1", marginTop:"20px"}}>
+          <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
+            <PageFooter/>
+          </Box>
         </Box>
       </Box>
     </ThemeProvider>

@@ -11,15 +11,15 @@ import LanguageSwitcher from "./LanguageSwitcher"
 function Header (props) {
   const { t } = useTranslation()
   return (
-    <Box marginBottom="6%">
+    <Box marginBottom="4%" marginTop='20px'>
       <Box display="flex">
         <Chip style={{ borderRadius:"8px" }} label={ t(props.tag) } variant="outlined" color="primary"/>
         <Box flexGrow={1}/>
         <LanguageSwitcher/>
       </Box>
       <Box display="flex" align="bottom">
-      <Typography variant="h1" color="primary">{ t(props.title) }</Typography>
-        <Box flexGrow={1}/>
+      <Link to="/" style={{ textDecoration:"none" }}><Typography variant="h1" color="primary">{ t(props.title) }</Typography></Link>
+        <Box flexGrow="1"/>
           <Box display="flex">
             <Box marginRight="5px"><Link to="/" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Werkzeuge</Typography></Link></Box>
             <Box marginRight="5px"><Link to="/lunchtalks" style={{ textDecoration:"none" }}><Typography variant="subtitle1" color="primary">Lunchtalks</Typography></Link></Box>

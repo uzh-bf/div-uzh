@@ -12,7 +12,7 @@ import { Typography, Box } from "@material-ui/core";
 
 function Index() {
   return (
-    <Layout background="white">
+    <Layout background="white" tag="lunchtalks">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Lunchtalks</title>

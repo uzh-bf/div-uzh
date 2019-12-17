@@ -12,7 +12,7 @@ import { Typography, Grid, Box } from "@material-ui/core";
 
 function Index() {
   return (
-    <Layout background="white">
+    <Layout background="white" tag="about">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Über div</title>
