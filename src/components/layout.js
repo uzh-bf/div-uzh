@@ -69,12 +69,12 @@ function Layout({children, background, tag}) {
         <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
           <PageHeader tag={tag} title="title" text="subtitle"/> 
         </Box>
-        <Box style={{background:background, width:"1", flexGrow:"1", height:"100%"}} >
+        <Box style={{background:background, width:"1", flexGrow:"2", flexBasis:"auto"}} >
           <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }} marginTop="20px" marginBottom="20px">
             {children}
           </Box>
         </Box>
-        <Box style={{background:"white", width:"1", marginTop:"20px"}}>
+        <Box style={{background:"white", width:"1"}}>
           <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
             <PageFooter/>
           </Box>
