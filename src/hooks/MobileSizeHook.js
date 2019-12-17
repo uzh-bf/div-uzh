@@ -12,7 +12,7 @@ export const useMobileSizeCheck = () => {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-  if (windowWidth <= 1024) {
+  if (windowWidth <= 959) {
     return true;
   }
   return false;
@@ -23,6 +23,6 @@ function getWindowWidth() {
     const { innerWidth: width } = window;
     return width;
   } else {
-    return 1025;
+    return 959; // breakpoint for mobile (px)
   }
 }
