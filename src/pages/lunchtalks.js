@@ -20,13 +20,11 @@ function Index() {
           <meta charSet="utf-8" />
           <title>Lunchtalks</title>
       </Helmet>
-      <Box> 
-        <Header squareColor="red" title="Lunchtalks" subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
-        <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-        <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-        <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-        <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-      </Box>
+      <Header title="Lunchtalks" subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
+      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
+      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
+      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
+      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
     </Layout>
   )
 }

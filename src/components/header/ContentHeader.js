@@ -1,6 +1,6 @@
 import React from "react"
 import { useTranslation } from "react-i18next"
-import { Typography, Grid, Box, Button } from "@material-ui/core";
+import { Typography, Grid, Box } from "@material-ui/core";
 import { pickColor } from "../../lib/colorPicker"
 
 function Header(props) {

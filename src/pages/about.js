@@ -17,11 +17,11 @@ function Index() {
           <meta charSet="utf-8" />
           <title>Über div</title>
       </Helmet>
-      <Box style={{ width:"90%", height:"90%" }}>
-        <Header squareColor="green" title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
-        <ContentRow desc={ createProjectDesc() } content={ createProjectContent() }/>
-        <ContentRow desc={ createTCDesc() } content={ createTCContent() }/>
-      </Box>
+      <Header title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
+      <ContentRow desc={ createProjectDesc() } content={ createProjectContent() }/>
+      <ContentRow desc={ createBuildingblocksDesc() } content={ createBuildingblocksContent() }/>
+      <ContentRow desc={ createTCDesc() } content={ createTCContent() }/>
+      <ContentRow desc={ createTeamDesc() } content={ createTeamContent() }/>
     </Layout>
   )
 }
@@ -43,9 +43,48 @@ function createProjectContent() {
   )
 }
 
+function createBuildingblocksDesc() {
+  return (
+    <Typography variant="body1"><b>Die drei Bausteine</b></Typography>
+  )
+}
+
+function createBuildingblocksContent() {
+  return (
+    <Grid container justifyAlignment="flex-start" spacing="3">
+      <Grid item xs="12" sm="4" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Lunchtalks zum Thema Digitale Visualisierung</b>
+          <br/>
+          <br/>
+          Sind Sie interessiert am Thema Digitale Visualisierung? Dann besuchen Sie einen oder mehrere Lunchtalks im Oktober 2019. Ausgewählte Experten aus der Praxis sowie aus dem Hochschulumfeld zeigen Ihnen, wie Sie Visualisierungen mit einfachen Mitteln in der Lehre (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzen können. Die Videos finden Sie hier:
+          <br/>
+          > Link
+        </Typography>
+      </Grid>
+      <Grid item xs="12" sm="4" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Durchführung einer Pilot-Vorlesung</b>
+          <br/>
+          <br/>
+          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie eigenen Nachforschungen gewonnen wurde, auf die Unterlagen bzw. den Online-Kurs einer Finance-Vorlesung angewendet. Die Durchführung dieser Vorlesung findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von unseren Erfahrungen und zeigen Best-Practice-Beispiele.
+        </Typography> 
+      </Grid>
+      <Grid item xs="12" sm="4" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Werkzeugkasten mit nützlichen Tools und Medien</b>
+          <br/>
+          <br/>
+          Dozierende haben häufig eine Vorstellung, was Sie visualisieren möchten bzw. welche Visualisierungsform (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der geplante Werkzeug­kasten soll hier Abhilfe schaffen. Zu jeder Visualisierungsform sollen geeignete Tools vorgestellt werden. 
+        </Typography>  
+      </Grid>
+    </Grid>
+  )
+}
+
 function createTCDesc() {
   return (
-    <Typography variant="body1"><b>Teching Center</b></Typography>
+    <Typography variant="body1"><b>Teaching Center</b></Typography>
   )
 }
 
@@ -63,6 +102,61 @@ function createTCContent() {
       <br/>
       Das Projektteam besteht aus folgenden Personen:
     </Typography>
+  )
+}
+
+function createTeamDesc() {
+  return (
+    <Typography variant="body1"><b>Das Team</b></Typography>
+  )
+}
+
+function createTeamContent() {
+  return (
+    <Grid container justifyAlignment="flex-start" spacing="3">
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Alexander F. Wagner</b>
+          <br/>
+          Prof. Dr.
+        </Typography>
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Patrick Meyer</b>
+          <br/>
+          Projektleitung (Phase I und II)
+        </Typography> 
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Mirko Reichlin</b>
+          <br/>
+          Projektleitung (Phase I)
+        </Typography>  
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Lisa Liechti</b>
+          <br/>
+          Projektleitung (Phase II)
+        </Typography>
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Dimitri Kohler</b>
+          <br/>
+          Entwickler
+        </Typography> 
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Julian Müller</b>
+          <br/>
+          Projektmitarbeiter
+        </Typography>  
+      </Grid>
+    </Grid>
   )
 }
 

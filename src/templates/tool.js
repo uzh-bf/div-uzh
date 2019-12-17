@@ -19,10 +19,8 @@ function Tools ({ data }) {
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>
       </Helmet>
-      <Box style={{ width:"90%", height:"90%" }}>
-        <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
-        <ContentRow desc={ createDescription(tool, t) } content={ createContent(tool, t) }/>
-      </Box>
+      <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
+      <ContentRow desc={ createDescription(tool, t) } content={ createContent(tool, t) }/>
     </Layout>
   )
 }
