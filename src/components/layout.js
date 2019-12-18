@@ -65,11 +65,11 @@ const theme = createMuiTheme({
 function Layout({children, background, tag}) {
   return (
     <ThemeProvider theme={theme}>
-      <Box style={{display:"flex", flexDirection:"column", minHeight:"100%", width:"1"}}>
+      <Box style={{display:"flex", flexDirection:"column", minHeight:"100%", height:"100%", width:"1"}}>
         <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
           <PageHeader tag={tag} title="title" text="subtitle"/> 
         </Box>
-        <Box style={{background:background, width:"1", flexGrow:"2", flexBasis:"auto"}} >
+        <Box style={{background:background, width:"1", flexGrow:"1"}} >
           <Box className="app-wrapper" margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }} marginTop="20px" marginBottom="20px">
             {children}
           </Box>
