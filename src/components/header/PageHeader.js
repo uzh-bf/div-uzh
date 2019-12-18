@@ -21,7 +21,7 @@ function Header (props) {
       <Box display="flex" align="bottom">
       <Link to="/" style={{ textDecoration:"none" }}><Typography variant="h1" color="primary">{ t(props.title) }</Typography></Link>
       <Box flexGrow="1"/>
-          
+          <ResponsiveMenu/>
       </Box>
       <br/>
       <Typography variant="subtitle1" color="primary">{ t(props.text) }</Typography>
