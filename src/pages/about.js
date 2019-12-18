@@ -8,7 +8,7 @@ import "../i18n"
 import Layout from "../components/layout"
 import Header from "../components/header/ContentHeader"
 import ContentRow from "../components/ContentRow"
-import { Typography, Grid, Box } from "@material-ui/core";
+import { Typography, Grid } from "@material-ui/core";
 
 function Index() {
   return (

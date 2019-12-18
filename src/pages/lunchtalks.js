@@ -8,7 +8,7 @@ import "../i18n"
 import Layout from "../components/layout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import { Typography, Box, Grid } from "@material-ui/core";
+import { Typography, Grid } from "@material-ui/core";
 
 //images
 import braem from "../images/marina_braem.jpg"
