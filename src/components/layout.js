@@ -65,7 +65,7 @@ const theme = createMuiTheme({
 function Layout({children, background, tag}) {
   return (
     <ThemeProvider theme={theme} height="100%">
-      <Box style={{display:"flex", flexDirection:"column", minHeight:"100%", height:"100%", width:"1"}}>
+      <Box style={{display:"flex", flexDirection:"column", minHeight:"100%", width:"1"}}>
         <Box margin='auto' width={{ xs:'95%', md:'80%', sm:'80%', lg:'1280px' }}>
           <PageHeader tag={tag} title="title" text="subtitle"/> 
         </Box>
