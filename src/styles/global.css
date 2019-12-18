@@ -1,7 +1,7 @@
 
 
 html {
-  background: url(../images/background_fade.png) no-repeat 0% 50% fixed;
+  background: url(../images/background_fade.png) no-repeat fixed;
 }
 
 body, html, #___gatsby{
