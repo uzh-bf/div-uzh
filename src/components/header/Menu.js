@@ -6,7 +6,35 @@ import { useMobileSizeCheck } from "../../hooks/MobileSizeHook";
 import MenuIcon from '@material-ui/icons/Menu';
 import { Box, Typography, Button, Menu, MenuItem } from '@material-ui/core';
 
-function ResponsiveMenu(props) {
+function DesktopMenu(props) {
+  const { t } = useTranslation();
+  const isMobile = useMobileSizeCheck();
+
+  if (!isMobile) {
+    return (
+      <Box display="flex">
+        { createMenuItemsDesktop(getLinkItems(), t) }
+      </Box>
+    );
+  } else {
+    return "";
+  }
+
+  function createMenuItemsDesktop(linkItems, t) {
+    return linkItems.map(item => (
+        <Box marginRight="5px">
+          <Link to={ item.link } style={{ textDecoration:"none" }}>
+            <Typography variant="subtitle1" color="primary">{ t(item.key) }</Typography>
+          </Link>
+        </Box>
+      )
+    );
+  }
+
+}
+
+
+function MobileMenu(props) {
   const { t } = useTranslation();
   const isMobile = useMobileSizeCheck();
   const [anchorEl, setAnchorEl] = React.useState(null);
@@ -18,21 +46,6 @@ function ResponsiveMenu(props) {
   const handleClose = () => {
     setAnchorEl(null);
   };
-
-  const linkItems = [ 
-    {
-      key:"toolbox",
-      link:"/"
-    },
-    {
-      key:"lunchtalks",
-      link:"/lunchtalks"
-    },
-    {
-      key:"about",
-      link:"/about"
-    } 
-  ];
 
   if (isMobile) {
     return (
@@ -47,27 +60,12 @@ function ResponsiveMenu(props) {
           open={Boolean(anchorEl)}
           onClose={handleClose}
         >
-          { createMenuItemsMobile(linkItems, t) }
+          { createMenuItemsMobile(getLinkItems(), t) }
         </Menu>
     </div>
     )
   } else {
-    return (
-      <Box display="flex">
-        { createMenuItemsDesktop(linkItems, t) }
-      </Box>
-    );
-  }
-
-  function createMenuItemsDesktop(linkItems, t) {
-    return linkItems.map(item => (
-        <Box marginRight="5px">
-          <Link to={ item.link } style={{ textDecoration:"none" }}>
-            <Typography variant="subtitle1" color="primary">{ t(item.key) }</Typography>
-          </Link>
-        </Box>
-      )
-    );
+    return "";
   }
 
   function createMenuItemsMobile(linkItems, t) {
@@ -80,7 +78,23 @@ function ResponsiveMenu(props) {
       )
     );
   }
-
 }
 
-export default ResponsiveMenu
+function getLinkItems() {
+  return [ 
+    {
+      key:"toolbox",
+      link:"/"
+    },
+    {
+      key:"lunchtalks",
+      link:"/lunchtalks"
+    },
+    {
+      key:"about",
+      link:"/about"
+    } 
+  ];
+}
+
+export { MobileMenu, DesktopMenu }
