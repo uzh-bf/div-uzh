@@ -1,3 +1,4 @@
+global.XMLHttpRequest = require("xmlhttprequest").XMLHttpRequest;
 const fs = require("fs-extra")
 const path = require("path")
 const data = require("./src/data/tools.json")

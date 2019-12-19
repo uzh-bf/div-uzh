@@ -5,18 +5,18 @@ import { Helmet } from "react-helmet"
 import "../i18n"
 
 //components
-import Layout from "../components/layout"
+import DefaultLayout from "../components/DefaultLayout"
 import Filter from "../components/filter/Filter"
 
 function Index() {
   return (
-    <Layout background="transparent" tag="toolbox">
+    <DefaultLayout background="transparent" tag="toolbox">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Digital Visualization</title>
       </Helmet>
       <Filter/> 
-    </Layout>
+    </DefaultLayout>
   )
 }
 

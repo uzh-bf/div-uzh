@@ -5,14 +5,14 @@ import { Helmet } from "react-helmet"
 import "../i18n"
 
 //components
-import Layout from "../components/layout"
+import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
 import ContentRow from "../components/ContentRow"
 import { Typography, Grid } from "@material-ui/core";
 
-function Index() {
+function About() {
   return (
-    <Layout background="white" tag="about">
+    <DefaultLayout background="white" tag="about">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Über div</title>
@@ -22,7 +22,7 @@ function Index() {
       <ContentRow desc={ createBuildingblocksDesc() } content={ createBuildingblocksContent() }/>
       <ContentRow desc={ createTCDesc() } content={ createTCContent() }/>
       <ContentRow desc={ createTeamDesc() } content={ createTeamContent() }/>
-    </Layout>
+    </DefaultLayout>
   )
 }
 
@@ -160,4 +160,4 @@ function createTeamContent() {
   )
 }
 
-export default Index
+export default About

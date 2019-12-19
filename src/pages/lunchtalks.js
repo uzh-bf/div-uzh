@@ -5,7 +5,7 @@ import { Helmet } from "react-helmet"
 import "../i18n"
 
 //components
-import Layout from "../components/layout"
+import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Typography, Grid } from "@material-ui/core";
@@ -13,9 +13,9 @@ import { Typography, Grid } from "@material-ui/core";
 //images
 import braem from "../images/marina_braem.jpg"
 
-function Index() {
+function Lunchtalks() {
   return (
-    <Layout background="white" tag="lunchtalks">
+    <DefaultLayout background="white" tag="lunchtalks">
       <Helmet>
           <meta charSet="utf-8" />
           <title>Lunchtalks</title>
@@ -25,7 +25,7 @@ function Index() {
       <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
       <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
       <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-    </Layout>
+    </DefaultLayout>
   )
 }
 
@@ -63,4 +63,4 @@ function createTalk1Content() {
   )
 }
 
-export default Index
+export default Lunchtalks

@@ -4,7 +4,7 @@ import { graphql } from "gatsby";
 import { useTranslation } from "react-i18next"
 
 //components
-import Layout from "../components/layout"
+import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import pic from "../images/dummy.png"
@@ -14,14 +14,14 @@ function Tools ({ data }) {
   var { t } = useTranslation();
   var tool = data.allSitePage.edges[0].node.context;
   return (
-    <Layout background="white" tag="tool">
+    <DefaultLayout background="white" tag="tool">
       <Helmet>
         <meta charSet="utf-8" />
         <title>{ tool.name }</title>
       </Helmet>
       <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
       <ContentRow desc={ createDescription(tool, t) } content={ createContent(tool, t) }/>
-    </Layout>
+    </DefaultLayout>
   )
 }
 
