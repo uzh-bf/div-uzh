@@ -1,7 +1,9 @@
 
 
 html {
-  background: url(../images/background_fade.png) no-repeat fixed;
+  background: url(../images/background_fade.png) no-repeat;
+  background-size: cover;
+  background-color: #f5e1e3;
 }
 
 body, html, #___gatsby{
