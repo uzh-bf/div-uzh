@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Visualisierungsform",
+    "ref": "visualization",
+    "items": [
+      "3D-Modell",
+      "Animation",
+      "Chart",
+      "Film / Erkl\u00e4rvideos",
+      "Grafik",
+      "Map",
+      "Pr\u00e4sentation",
+      "Screen-Recording",
+      "Wordle"
+    ]
+  },
+  {
+    "title": "Output",
+    "ref": "output",
+    "items": [
+      "Bild",
+      "Code",
+      "PDF",
+      "PowerPoint",
+      "Video",
+      "Website / iFrame to Emed"
+    ]
+  },
+  {
+    "title": "Softwaretyp",
+    "ref": "software",
+    "items": [
+      "Code-basiert",
+      "Online-Tool",
+      "Software / App"
+    ]
+  },
+  {
+    "title": "Plattform",
+    "ref": "plattform",
+    "items": [
+      "Android",
+      "Mac",
+      "Windows",
+      "iOS"
+    ]
+  }
+]

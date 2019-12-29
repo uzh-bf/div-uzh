@@ -3,17 +3,18 @@ import { graphql, useStaticQuery } from "gatsby"
 export const useMediaQuery = () => {
   const data = useStaticQuery(graphql`
   query MediaQuery{
-    allToolsJson {
+    allMediaJson {
       edges {
         node {
           name
           descshort
-          visualization
-          output
+          mediatype
+          style
+          licence
         }
       }
     }
   }  
 `)
-  return data.allToolsJson
+  return data.allMediaJson
 }

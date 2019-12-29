@@ -1,13 +1,11 @@
 import React from "react"
 import * as JsSearch from "js-search"
-import { useToolsQuery } from "../../hooks/ToolsHook"
 import { Box, Grid, Typography } from "@material-ui/core"
 
 import GridTile from "./GridTile"
 
 function TileGrid (props) {
-  var data = useToolsQuery();
-  var result = findData(props.filter, data)
+  var result = findData(props.filter, props.data, props.filterSettings)
   if (result.length > 0) {
     return (
       <Grid container justifyAlignment="flex-start" mx="auto">
@@ -30,12 +28,11 @@ function TileGrid (props) {
   } 
 }
 
-function findData(filter, data) {
+function findData(filter, data, filterSettings) {
   var result = data.edges.map(({ node }) => node)
   if (filter.length > 0) {
     const postIndex = new JsSearch.Search("name")
-    postIndex.addIndex(["visualization"])
-    postIndex.addIndex(["output"])
+    filterSettings.edges.forEach(({ node }) => postIndex.addIndex([node.ref]))
     postIndex.addDocuments(result)
 
     result = postIndex.search(filter.join("&"))

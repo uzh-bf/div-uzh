@@ -8,8 +8,11 @@ export const useToolsQuery = () => {
         node {
           name
           descshort
+          datalocation
           visualization
           output
+          software
+          plattform
         }
       }
     }

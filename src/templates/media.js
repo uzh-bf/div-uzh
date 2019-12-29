@@ -28,10 +28,10 @@ function createDescription(media) {
   return (
     <div>
       {createDetail("Medientyp", media.mediatype.join(", "))}
-      {createDetail("Stil", media.style)}
+      {createDetail("Stil", media.style.join(", "))}
       {createDetail("Auswahl", media.selection)}
       {createDetail("Kosten", media.pricing)}
-      {createDetail("Lizenz", media.licence)}
+      {createDetail("Lizenz", media.licence.join(", "))}
     </div>
   )
 }
@@ -70,11 +70,11 @@ export const query = graphql`
             name
             descshort
             desclong
+            licence
             pricing
             style
             selection
             mediatype
-            licence
             link
           }
         }

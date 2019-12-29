@@ -1,6 +1,9 @@
 import React, { useState } from "react"
 import { makeStyles } from "@material-ui/core/styles"
-import { useFilterQuery } from "../../hooks/FilterHook"
+import { useMediaFilterQuery } from "../../hooks/MediaFilterHook"
+import { useToolsFilterQuery } from "../../hooks/ToolsFilterHook"
+import { useToolsQuery } from "../../hooks/ToolsHook"
+import { useMediaQuery } from "../../hooks/MediaHook"
 
 import { AppBar, Box, Grid, Tab, Tabs } from "@material-ui/core"
 import Column from "./FilterColumn"
@@ -10,17 +13,18 @@ import TabPanel from "./TabPanel"
 const useStyles = makeStyles(theme => ({
   root: {
     flexGrow: 1,
-    backgroundColor: 'white'
+    backgroundColor: "white",
   },
 }));
 
 function Filter () {
-  const [mediaFilter, setMediaFilter] = useState([]);
-  const [toolsFilter, setToolsFilter] = useState([]);
-  const [value, setValue] = useState(0);
-  const classes = useStyles();
-  const data = useFilterQuery();
+  const [mediaFilter, setMediaFilter] = useState([])
+  const [toolsFilter, setToolsFilter] = useState([])
+  const [value, setValue] = useState(0)
+  const classes = useStyles()
 
+  var mediaFilterSettings = useMediaFilterQuery()
+  var toolsFilterSettings = useToolsFilterQuery()
   return (
     <>
       <AppBar position="static">
@@ -32,12 +36,12 @@ function Filter () {
         </Tabs>
       </AppBar>
       <TabPanel value={value} index={0}>
-        { buildFilterBox(classes, data, mediaFilter, (f) => setMediaFilter(f)) } 
-        <TileGrid filter= { mediaFilter }/>
+        {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => setMediaFilter(f))}
+        <TileGrid filter={mediaFilter} data={useMediaQuery()} filterSettings={mediaFilterSettings}/>
       </TabPanel>
       <TabPanel value={value} index={1}>
-        { buildFilterBox(classes, data, toolsFilter, (f) => setToolsFilter(f)) } 
-        <TileGrid filter= { toolsFilter }/>
+        {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => setToolsFilter(f))}
+        <TileGrid filter={toolsFilter} data={useToolsQuery()} filterSettings={toolsFilterSettings}/>
       </TabPanel>
     </>
   )
