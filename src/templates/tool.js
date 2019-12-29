@@ -79,7 +79,6 @@ export const query = graphql`
             interactive
             datalocation
             licenceuni
-            licence
             link
           }
         }

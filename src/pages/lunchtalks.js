@@ -57,7 +57,6 @@ function createTalk1Content() {
         </Typography>
       </Grid>
     </Grid>
-    
   )
 }
 

@@ -5,8 +5,17 @@ import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 import MenuIcon from "@material-ui/icons/Menu"
 import { Box, Button, Menu, MenuItem, Typography } from "@material-ui/core"
 
-function DesktopMenu() {
+function PageMenu() {
   const isMobile = useMobileSizeCheck()
+  const [anchorEl, setAnchorEl] = React.useState(null)
+
+  const handleClick = event => {
+    setAnchorEl(event.currentTarget)
+  }
+
+  const handleClose = () => {
+    setAnchorEl(null)
+  }
 
   if (!isMobile) {
     return (
@@ -15,36 +24,6 @@ function DesktopMenu() {
       </Box>
     )
   } else {
-    return ""
-  }
-
-  function createMenuItemsDesktop(linkItems) {
-    return linkItems.map(item => (
-        <Box marginRight="5px">
-          <Link to={item.link} style={{ textDecoration: "none" }}>
-            <Typography variant="subtitle1" color="primary">{item.key}</Typography>
-          </Link>
-        </Box>
-      ),
-    )
-  }
-
-}
-
-
-function MobileMenu(props) {
-  const isMobile = useMobileSizeCheck();
-  const [anchorEl, setAnchorEl] = React.useState(null);
-
-  const handleClick = event => {
-    setAnchorEl(event.currentTarget);
-  };
-
-  const handleClose = () => {
-    setAnchorEl(null);
-  };
-
-  if (isMobile) {
     return (
       <div>
         <Button aria-controls="simple-menu" aria-haspopup="true" onClick={handleClick}>
@@ -59,10 +38,19 @@ function MobileMenu(props) {
         >
           {createMenuItemsMobile(getLinkItems())}
         </Menu>
-    </div>
+      </div>
     )
-  } else {
-    return "";
+  }
+
+  function createMenuItemsDesktop(linkItems) {
+    return linkItems.map(item => (
+        <Box marginRight="5px">
+          <Link to={item.link} style={{ textDecoration: "none" }}>
+            <Typography variant="subtitle1" color="primary">{item.key}</Typography>
+          </Link>
+        </Box>
+      ),
+    )
   }
 
   function createMenuItemsMobile(linkItems) {
@@ -80,7 +68,7 @@ function MobileMenu(props) {
 function getLinkItems() {
   return [
     {
-      key: "Werkzeugkaster",
+      key: "Werkzeugkasten",
       link: "/",
     },
     {
@@ -94,4 +82,4 @@ function getLinkItems() {
   ];
 }
 
-export { MobileMenu, DesktopMenu }
+export default PageMenu

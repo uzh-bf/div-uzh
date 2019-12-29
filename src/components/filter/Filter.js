@@ -22,7 +22,7 @@ function Filter () {
   const data = useFilterQuery();
 
   return (
-    <Box>
+    <>
       <AppBar position="static">
         <Tabs value={value} variant="fullWidth" onChange={(e, nV) => {
           setValue(nV)
@@ -39,7 +39,7 @@ function Filter () {
         { buildFilterBox(classes, data, toolsFilter, (f) => setToolsFilter(f)) } 
         <TileGrid filter= { toolsFilter }/>
       </TabPanel>
-    </Box>
+    </>
   )
 }
 

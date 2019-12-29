@@ -1,7 +1,7 @@
 import React from "react"
 import { Link } from "gatsby"
 import { Box, Chip, Typography } from "@material-ui/core"
-import { DesktopMenu, MobileMenu } from "./Menu"
+import PageMenu from "./Menu"
 
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
@@ -12,14 +12,10 @@ function Header(props) {
       <Box display="flex">
         <Chip style={{ borderRadius: "8px" }} label={props.tag} variant="outlined" color="primary"/>
         <Box flexGrow={1}/>
-        <DesktopMenu/>
-        <MobileMenu/>
+        <PageMenu/>
       </Box>
-      <Box display="flex" align="bottom">
-        <Link to="/" style={{ textDecoration: "none" }}><Typography variant="h1"
-                                                                    color="primary">{props.title}</Typography></Link>
-        <Box flexGrow="1"/>
-      </Box>
+      <Link to="/" style={{ textDecoration: "none" }}><Typography variant="h1"
+                                                                  color="primary">{props.title}</Typography></Link>
       <br/>
       <Typography variant="subtitle1" color="primary">{props.text}</Typography>
     </Box>

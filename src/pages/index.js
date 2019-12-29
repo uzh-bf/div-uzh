@@ -1,8 +1,9 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 //components
-import DefaultLayout from "../components/DefaultLayout"
 import Filter from "../components/filter/Filter"
+import DefaultLayout from "../components/DefaultLayout"
+
 
 function Index() {
   return (
@@ -11,7 +12,7 @@ function Index() {
         <meta charSet="utf-8"/>
         <title>Digital Visualization</title>
       </Helmet>
-      <DefaultLayout background="transparent" tag="Toolbox">
+      <DefaultLayout background="transparent" tag="Werkzeugkasten">
         <Filter/>
       </DefaultLayout>
     </>
