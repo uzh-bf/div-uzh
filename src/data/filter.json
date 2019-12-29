@@ -1,7 +1,7 @@
 [
   {
     "title": "Visualisierungsform",
-    "toolRef": "filtervisualization",
+    "toolRef": "visualization",
     "items": [
       "Grafik",
       "Präsentation",
@@ -13,13 +13,13 @@
   },
   {
     "title": "Output",
-    "toolRef": "filteroutput",
+    "toolRef": "output",
     "items": [
       "Bild",
       "Video",
       "PDF",
       "PowerPoint",
-      "Website / iFrame to Emed" 
+      "Website / iFrame to Emed"
     ]
   }
 ]

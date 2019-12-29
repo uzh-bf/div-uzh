@@ -1,9 +1,8 @@
 import React, { useState } from "react"
-import { useTranslation } from "react-i18next"
-import { makeStyles } from '@material-ui/core/styles';
+import { makeStyles } from "@material-ui/core/styles"
 import { useFilterQuery } from "../../hooks/FilterHook"
 
-import { AppBar, Box, Grid, Tab, Tabs }  from '@material-ui/core';
+import { AppBar, Box, Grid, Tab, Tabs } from "@material-ui/core"
 import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import TabPanel from "./TabPanel"
@@ -20,15 +19,16 @@ function Filter () {
   const [toolsFilter, setToolsFilter] = useState([]);
   const [value, setValue] = useState(0);
   const classes = useStyles();
-  const { t } = useTranslation();
   const data = useFilterQuery();
 
   return (
     <Box>
       <AppBar position="static">
-        <Tabs value={value} variant="fullWidth" onChange={(e, nV) => {setValue(nV)}} textColor="secondary">
-          <Tab label={t("media")} id="simple-tab-0" aria-controls="simple-tabpanel-0"/>
-          <Tab label={t("tools")} id="simple-tab-1" aria-controls="simple-tabpanel-1"/>
+        <Tabs value={value} variant="fullWidth" onChange={(e, nV) => {
+          setValue(nV)
+        }} textColor="secondary">
+          <Tab label={"Medien"} id="simple-tab-0" aria-controls="simple-tabpanel-0"/>
+          <Tab label={"Werkzeuge"} id="simple-tab-1" aria-controls="simple-tabpanel-1"/>
         </Tabs>
       </AppBar>
       <TabPanel value={value} index={0}>

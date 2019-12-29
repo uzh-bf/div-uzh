@@ -1,34 +1,33 @@
 import React from "react"
-import { useTranslation } from "react-i18next"
+import Checkbox from "@material-ui/core/Checkbox"
+import Typography from "@material-ui/core/Typography"
 
-import Checkbox from '@material-ui/core/Checkbox';
-import Typography from '@material-ui/core/Typography';
-
-function Column (props) {
-  const { t } = useTranslation()
+function Column(props) {
   const title = props.title
   const items = props.items
-
   return (
-      <table>
-        <tbody>
-          <tr>
-            <Typography variant="h5">{ t(title) }</Typography>
-          </tr>
-          { getCheckboxes(t, items, props.add, props.remove) }
+    <table>
+      <tbody>
+      <tr>
+        <Typography variant="h5">{title}</Typography>
+      </tr>
+      {getCheckboxes(items, props.add, props.remove)}
         </tbody>
       </table>
   )
 }
 
-function getCheckboxes(t, items, add, remove) {
+function getCheckboxes(items, add, remove) {
   const columns = []
-  items.forEach(name => columns.push(
-    <tr key={ name }>
-      <td>
-        <Typography variant="caption"><Checkbox onChange={ (e) => e.target.checked ? add(name) : remove(name) }/>{ t(name) }</Typography>
-      </td>
-    </tr>)
+  items.forEach(name => {
+      columns.push(
+        <tr key={name}>
+          <td>
+            <Typography variant="caption"><Checkbox onChange={(e) => e.target.checked ? add(name) : remove(name)}/>{name}
+            </Typography>
+          </td>
+        </tr>)
+    },
   )
   return columns
 }

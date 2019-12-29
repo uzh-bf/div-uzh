@@ -1,31 +1,29 @@
 import React from "react"
 import { Helmet } from "react-helmet"
-
-//internationalization
-import "../i18n"
-
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import { Typography, Grid } from "@material-ui/core";
-
+import { Grid, Typography } from "@material-ui/core"
 //images
 import braem from "../images/marina_braem.jpg"
 
 function Lunchtalks() {
   return (
-    <DefaultLayout background="white" tag="lunchtalks">
+    <>
       <Helmet>
-          <meta charSet="utf-8" />
-          <title>Lunchtalks</title>
+        <meta charSet="utf-8"/>
+        <title>Lunchtalks</title>
       </Helmet>
-      <Header title="Lunchtalks" subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
-      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-      <ContentRow desc={ createTalk1Desc() } content={ createTalk1Content() }/>
-    </DefaultLayout>
+      <DefaultLayout background="white" tag="Lunchtalks">
+        <Header title="Lunchtalks"
+                subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
+        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
+        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
+        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
+        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
+      </DefaultLayout>
+    </>
   )
 }
 

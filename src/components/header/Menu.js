@@ -1,41 +1,38 @@
 import React from "react"
 import { Link } from "gatsby"
-import { useTranslation } from "react-i18next"
-import { useMobileSizeCheck } from "../../hooks/MobileSizeHook";
+import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 
-import MenuIcon from '@material-ui/icons/Menu';
-import { Box, Typography, Button, Menu, MenuItem } from '@material-ui/core';
+import MenuIcon from "@material-ui/icons/Menu"
+import { Box, Button, Menu, MenuItem, Typography } from "@material-ui/core"
 
-function DesktopMenu(props) {
-  const { t } = useTranslation();
-  const isMobile = useMobileSizeCheck();
+function DesktopMenu() {
+  const isMobile = useMobileSizeCheck()
 
   if (!isMobile) {
     return (
       <Box display="flex">
-        { createMenuItemsDesktop(getLinkItems(), t) }
+        {createMenuItemsDesktop(getLinkItems())}
       </Box>
-    );
+    )
   } else {
-    return "";
+    return ""
   }
 
-  function createMenuItemsDesktop(linkItems, t) {
+  function createMenuItemsDesktop(linkItems) {
     return linkItems.map(item => (
         <Box marginRight="5px">
-          <Link to={ item.link } style={{ textDecoration:"none" }}>
-            <Typography variant="subtitle1" color="primary">{ t(item.key) }</Typography>
+          <Link to={item.link} style={{ textDecoration: "none" }}>
+            <Typography variant="subtitle1" color="primary">{item.key}</Typography>
           </Link>
         </Box>
-      )
-    );
+      ),
+    )
   }
 
 }
 
 
 function MobileMenu(props) {
-  const { t } = useTranslation();
   const isMobile = useMobileSizeCheck();
   const [anchorEl, setAnchorEl] = React.useState(null);
 
@@ -60,7 +57,7 @@ function MobileMenu(props) {
           open={Boolean(anchorEl)}
           onClose={handleClose}
         >
-          { createMenuItemsMobile(getLinkItems(), t) }
+          {createMenuItemsMobile(getLinkItems())}
         </Menu>
     </div>
     )
@@ -68,32 +65,32 @@ function MobileMenu(props) {
     return "";
   }
 
-  function createMenuItemsMobile(linkItems, t) {
+  function createMenuItemsMobile(linkItems) {
     return linkItems.map(item => (
         <MenuItem onClick={handleClose}>
-          <Link to={ item.link } style={{ textDecoration:"none" }}>
-            <Typography variant="subtitle1">{ t(item.key) }</Typography>
+          <Link to={item.link} style={{ textDecoration: "none" }}>
+            <Typography variant="subtitle1">{item.key}</Typography>
           </Link>
         </MenuItem>
-      )
-    );
+      ),
+    )
   }
 }
 
 function getLinkItems() {
-  return [ 
+  return [
     {
-      key:"toolbox",
-      link:"/"
+      key: "Werkzeugkaster",
+      link: "/",
     },
     {
-      key:"lunchtalks",
-      link:"/lunchtalks"
+      key: "Lunchtalks",
+      link: "/lunchtalks",
     },
     {
-      key:"about",
-      link:"/about"
-    } 
+      key: "Über div",
+      link: "/about",
+    },
   ];
 }
 

@@ -1,13 +1,11 @@
 import React from "react"
-import { useTranslation } from "react-i18next"
 //import { Link } from "gatsby"
-import { Box, Typography, CardContent, CardActionArea } from '@material-ui/core';
+import { Box, CardActionArea, CardContent, Typography } from "@material-ui/core"
 import { cleanupURL } from "../../lib/urlCleaner"
 import { pickColor } from "../../lib/colorPicker"
 
 //TODO use Link for internal links
 function GridTile (props) {
-  const { t } = useTranslation()
   const data = props.data
   var link = "./" + cleanupURL(data.name);
   return (
@@ -17,7 +15,7 @@ function GridTile (props) {
           <CardContent>
             <Typography variant="h2" color="primary">{ data.name }</Typography>
             <br/>
-            <Typography variant="subtitle2" color="primary">{ t(data.descshort) }</Typography>
+            <Typography variant="subtitle2" color="primary">{data.descshort}</Typography>
           </CardContent>
         </CardActionArea>
       </Box>

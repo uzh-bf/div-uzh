@@ -1,28 +1,26 @@
 import React from "react"
 import { Helmet } from "react-helmet"
-
-//internationalization
-import "../i18n"
-
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
 import ContentRow from "../components/ContentRow"
-import { Typography, Grid } from "@material-ui/core";
+import { Grid, Typography } from "@material-ui/core"
 
 function About() {
   return (
-    <DefaultLayout background="white" tag="about">
+    <>
       <Helmet>
-          <meta charSet="utf-8" />
-          <title>Über div</title>
+        <meta charSet="utf-8"/>
+        <title>Über div</title>
       </Helmet>
-      <Header title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
-      <ContentRow desc={ createProjectDesc() } content={ createProjectContent() }/>
-      <ContentRow desc={ createBuildingblocksDesc() } content={ createBuildingblocksContent() }/>
-      <ContentRow desc={ createTCDesc() } content={ createTCContent() }/>
-      <ContentRow desc={ createTeamDesc() } content={ createTeamContent() }/>
-    </DefaultLayout>
+      <DefaultLayout background="white" tag="Über div">
+        <Header title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
+        <ContentRow desc={createProjectDesc()} content={createProjectContent()}/>
+        <ContentRow desc={createBuildingblocksDesc()} content={createBuildingblocksContent()}/>
+        <ContentRow desc={createTCDesc()} content={createTCContent()}/>
+        <ContentRow desc={createTeamDesc()} content={createTeamContent()}/>
+      </DefaultLayout>
+    </>
   )
 }
 

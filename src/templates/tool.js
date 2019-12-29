@@ -1,53 +1,51 @@
 import React from "react"
 import { Helmet } from "react-helmet"
-import { graphql } from "gatsby";
-import { useTranslation } from "react-i18next"
-
+import { graphql } from "gatsby"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import pic from "../images/dummy.png"
-import { Typography, Box } from "@material-ui/core";
+import { Box, Typography } from "@material-ui/core"
 
 function Tools ({ data }) {
-  var { t } = useTranslation();
   var tool = data.allSitePage.edges[0].node.context;
   return (
-    <DefaultLayout background="white" tag="tool">
+    <>
       <Helmet>
-        <meta charSet="utf-8" />
-        <title>{ tool.name }</title>
+        <meta charSet="utf-8"/>
+        <title>{tool.name}</title>
       </Helmet>
-      <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
-      <ContentRow desc={ createDescription(tool, t) } content={ createContent(tool, t) }/>
-    </DefaultLayout>
+      <DefaultLayout background="white" tag="Werkzeug">
+        <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
+        <ContentRow desc={createDescription(tool)} content={createContent(tool)}/>
+      </DefaultLayout>
+    </>
   )
 }
 
-function createDescription(tool, t) {
+function createDescription(tool) {
   return (
     <div>
-      { createDetail(t("complexity"), t(tool.complexity)) }
-      { createDetail(t("platform"), t(tool.plattform.join(", "))) }
-      { createDetail(t("pricing"), t(tool.pricing)) }
-      { createDetail(t("interactive"), t(tool.interactive)) }
-      { createDetail(t("unilicense"), t(tool.licenceuni)) }
-      { createDetail(t("datalocation"), t(tool.datalocation.join(", "))) }
-      { createDetail(t("softwaretype"), t(tool.software.join(", "))) }
-      { createDetail(t("license"), t(tool.licence)) }
+      {createDetail("Komplexität", tool.complexity)}
+      {createDetail("Platform", tool.plattform.join(", "))}
+      {createDetail("Kosten", tool.pricing)}
+      {createDetail("Interaktiver Output", tool.interactive)}
+      {createDetail("Hochschullizenz", tool.licenceuni)}
+      {createDetail("Datenstandort", tool.datalocation.join(", "))}
+      {createDetail("Softwaretyp", tool.software.join(", "))}
     </div>
   )
 }
 
-function createContent(tool, t) {
+function createContent(tool) {
   return (
     <div>
       <Box>
-        <Typography variant="body1">{ t(tool.desclong) }</Typography>
+        <Typography variant="body1">{tool.desclong}</Typography>
       </Box>
       <Box marginTop="8px">
-        <img src={ pic } alt="Tool Screenshot" width="100%"/>                
+        <img src={pic} alt="Tool Screenshot" width="100%"/>
       </Box>
     </div>
   )

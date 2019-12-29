@@ -1,4 +1,5 @@
-import { useStaticQuery, graphql } from "gatsby"
+import { graphql, useStaticQuery } from "gatsby"
+
 export const useToolsQuery = () => {
   const data = useStaticQuery(graphql`
   query ToolsQuery{
@@ -7,8 +8,8 @@ export const useToolsQuery = () => {
         node {
           name
           descshort
-          filtervisualization
-          filteroutput
+          visualization
+          output
         }
       }
     }
