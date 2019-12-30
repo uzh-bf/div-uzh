@@ -57,8 +57,14 @@ const theme = createMuiTheme({
     MuiCheckbox: {
       root: {
         padding: "0.1em",
-      }
-    }
+      },
+    },
+    MuiMenuItem: {
+      root: {
+        color: "#ffffff",
+        fontSize: "1em",
+      },
+    },
   },
 });
 
