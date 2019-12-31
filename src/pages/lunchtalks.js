@@ -6,7 +6,7 @@ import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Grid, Typography } from "@material-ui/core"
 //images
-import braem from "../images/marina_braem.jpg"
+import braem from "../images/lunchtalks/marina_braem.jpg"
 
 function Lunchtalks() {
   return (

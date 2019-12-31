@@ -1,8 +1,8 @@
 import React from "react"
 import { Link } from "gatsby"
 
-import uzh_logo from "../../images/uzh.jpg"
-import swissuni_logo from "../../images/swissuni.jpg"
+import uzh_logo from "../../images/footer/uzh.jpg"
+import swissuni_logo from "../../images/footer/swissuni.jpg"
 import { Box, Grid, Typography } from "@material-ui/core"
 
 /**

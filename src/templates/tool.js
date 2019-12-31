@@ -5,7 +5,7 @@ import { graphql } from "gatsby"
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import pic from "../images/dummy.png"
+import pic from "../images/tools/animaker.png"
 import { Box, Typography } from "@material-ui/core"
 
 function Tools ({ data }) {
