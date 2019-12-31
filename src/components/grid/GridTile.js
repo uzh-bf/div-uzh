@@ -1,6 +1,6 @@
 import React from "react"
 import { Link } from "gatsby"
-import { Box, CardActionArea, CardContent, Typography } from "@material-ui/core"
+import { Box, CardActionArea, Chip, Typography } from "@material-ui/core"
 import { cleanupURL } from "../../lib/urlCleaner"
 import { pickColor } from "../../lib/colorPicker"
 
@@ -11,15 +11,23 @@ function GridTile (props) {
     <Link to={link} style={{ textDecoration: "none" }}>
       <Box style={{ background: pickColor(data.name), width: "100%", paddingTop: "100%", position: "relative" }}>
         <CardActionArea style={{ position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }}>
-          <CardContent>
+          <Box height="100%" padding="16px 16px 16px 16px">
             <Typography variant="h2" color="primary">{data.name}</Typography>
             <br/>
             <Typography variant="subtitle2" color="primary">{data.descshort}</Typography>
-          </CardContent>
+            <br/>
+            {props.chips.map(chip => (
+              <Chip style={{ borderRadius: "8px", marginRight: "8px", marginBottom: "8px" }} label={chip}
+                    variant="outlined" color="primary"/>))}
+          </Box>
         </CardActionArea>
       </Box>
     </Link>
   )
+}
+
+function createChips(chips) {
+
 }
 
 export default GridTile

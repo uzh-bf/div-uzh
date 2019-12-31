@@ -37,11 +37,12 @@ function Filter () {
       </AppBar>
       <TabPanel value={value} index={0}>
         {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => setMediaFilter(f))}
-        <TileGrid filter={mediaFilter} data={useMediaQuery()} filterSettings={mediaFilterSettings}/>
+        <TileGrid filter={mediaFilter} data={useMediaQuery()} filterSettings={mediaFilterSettings} chipKey="mediatype"/>
       </TabPanel>
       <TabPanel value={value} index={1}>
         {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => setToolsFilter(f))}
-        <TileGrid filter={toolsFilter} data={useToolsQuery()} filterSettings={toolsFilterSettings}/>
+        <TileGrid filter={toolsFilter} data={useToolsQuery()} filterSettings={toolsFilterSettings}
+                  chipKey="visualization"/>
       </TabPanel>
     </>
   )

@@ -5,14 +5,14 @@ import { Box, Grid, Typography } from "@material-ui/core"
 import GridTile from "./GridTile"
 
 function TileGrid (props) {
-  var result = findData(props.filter, props.data, props.filterSettings)
+  let result = findData(props.filter, props.data, props.filterSettings)
   if (result.length > 0) {
     return (
       <Grid container justifyAlignment="flex-start" mx="auto">
         {
           result.map((node) => (
           <Grid item xs="12" sm="6" md="4" lg="3">
-            <GridTile key={ node.name } data={ node }/>
+            <GridTile key={node.name} data={node} chips={node[props.chipKey]}/>
           </Grid>
           )
           )
