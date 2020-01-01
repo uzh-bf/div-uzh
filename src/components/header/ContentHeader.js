@@ -8,7 +8,7 @@ function Header(props) {
     <Box marginBottom="4%">
       <Grid container mx="auto" spacing="3" alignItems="flex-end" justify="bottom">
         <Grid item xs="0" sm="0" md="3" lg="3">
-          <a href={props.link} target="_blank"><Box style={{
+          <a href={props.link} target="_blank" rel="noopener noreferrer"><Box style={{
             background: pickColor(props.title),
             width: "100%",
             paddingTop: "100%",
@@ -27,7 +27,8 @@ function Header(props) {
 
 function generateLink(link) {
   if (link) {
-    return (<Typography variant="subtitle1"><a href={link} target="_blank">&gt; Link</a></Typography>)
+    return (<Typography variant="subtitle1"><a href={link} target="_blank"
+                                               rel="noopener noreferrer">&gt; Link</a></Typography>)
   }
   return ""
 }
