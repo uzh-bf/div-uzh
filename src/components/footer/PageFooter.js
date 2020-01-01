@@ -10,7 +10,7 @@ import { Box, Grid, Typography } from "@material-ui/core"
  */
 function PageFooter() {
   return (
-    <Box paddingTop='20px' paddingBottom="20px">
+    <Box paddingTop="80px" paddingBottom="80px">
       <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="flex-start" justify="center">
         <Grid item xs="12" sm="6" md="3" lg="3">
           <Typography><b>Die Partner</b></Typography>
