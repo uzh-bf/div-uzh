@@ -8,16 +8,17 @@ import { Box, Grid, Typography } from "@material-ui/core"
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
  */
-function PageFooter(props) {
+function PageFooter() {
   return (
     <Box paddingTop='20px' paddingBottom="20px">
-      <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="center" justify="center">
+      <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="flex-start" justify="center">
         <Grid item xs="12" sm="6" md="3" lg="3">
           <Typography><b>Die Partner</b></Typography>
-          <a href="https://www.uzh.ch"><img src={ uzh_logo } alt="UZH Logo" width="60%" maxHeight="100%"/></a>
+          <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="60%"/></a>
         </Grid>
         <Grid item xs="12" sm="6" md="3" lg="3">
-        <a href="https://www.swissuniversities.ch"><img src={ swissuni_logo } alt="Swissuniversities" width="60%" maxHeight="100%"/></a>
+          <Typography><b>&nbsp;</b></Typography>
+          <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities" width="60%"/></a>
         </Grid>
         <Grid item xs="12" sm="6" md="3" lg="3">
           <Typography><b>Das Projekt</b></Typography>
