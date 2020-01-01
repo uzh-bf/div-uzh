@@ -30,7 +30,7 @@ with open("tools.json", 'r') as f:
     item["software"] = item.pop("softwareTypBitteWhlen").split(", ")
     item["plattform"] = item.pop("plattformBitteWhlen").split(", ")
     item["pricing"] = item.pop("kostenBitteWhlen")
-    item["screenshot"] = item.pop("screenshots").lower()
+    item["screenshot"] = item.pop("screenshots").lower().replace(" ", "_") + ".png"
 
     toolVis.extend(item["visualization"])
     toolOut.extend(item["output"])
@@ -92,7 +92,7 @@ with open("media.json", 'r') as f:
     item["software"] = []
     item["plattform"] = []
     item["pricing"] = item.pop("preis")
-    item["screenshot"] = item.pop("screenshot").lower()
+    item["screenshot"] = "./" + item.pop("screenshot").lower().replace(" ", "_") + ".png"
 
     mediaTyp.extend(item["mediatype"])
     mediaSty.extend(item["style"])

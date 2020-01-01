@@ -1,6 +1,6 @@
 const path = require("path")
-const dataTools = require("./src/data/tools.json")
-const dataMedia = require("./src/data/media.json")
+const dataTools = require("./src/data/tools/tools.json")
+const dataMedia = require("./src/data/media/media.json")
 
 exports.createPages = ({ actions }) => {
   const { createPage } = actions

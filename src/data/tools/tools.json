@@ -36,7 +36,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "canva"
+    "screenshot": "./canva.png"
   },
   {
     "name": "Animaker",
@@ -68,7 +68,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "animaker"
+    "screenshot": "./animaker.png"
   },
   {
     "name": "Hype 4",
@@ -100,7 +100,7 @@
       "Mac"
     ],
     "pricing": "Einmalige Kosten",
-    "screenshot": "hype 4"
+    "screenshot": "./hype_4.png"
   },
   {
     "name": "Moovly",
@@ -134,7 +134,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "moovly"
+    "screenshot": "./moovly.png"
   },
   {
     "name": "PowerPoint",
@@ -168,7 +168,7 @@
       "Android"
     ],
     "pricing": "Abo",
-    "screenshot": "powerpoint"
+    "screenshot": "./powerpoint.png"
   },
   {
     "name": "Prezi",
@@ -203,7 +203,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "prezi"
+    "screenshot": "./prezi.png"
   },
   {
     "name": "Powtoon",
@@ -237,7 +237,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "powtoon"
+    "screenshot": "./powtoon.png"
   },
   {
     "name": "Haiku Deck",
@@ -272,7 +272,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "haiku deck"
+    "screenshot": "./haiku_deck.png"
   },
   {
     "name": "Biteable",
@@ -304,7 +304,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "biteable"
+    "screenshot": "./biteable.png"
   },
   {
     "name": "Wordclouds",
@@ -339,7 +339,7 @@
       "Android"
     ],
     "pricing": "Gratis",
-    "screenshot": "wordclouds"
+    "screenshot": "./wordclouds.png"
   },
   {
     "name": "Wordcloud",
@@ -374,7 +374,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "wordcloud"
+    "screenshot": "./wordcloud.png"
   },
   {
     "name": "Wordle",
@@ -408,7 +408,7 @@
       "Windows"
     ],
     "pricing": "Gratis",
-    "screenshot": "wordle"
+    "screenshot": "./wordle.png"
   },
   {
     "name": "Infogram",
@@ -442,7 +442,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "infogram"
+    "screenshot": "./infogram.png"
   },
   {
     "name": "Gliffy",
@@ -473,7 +473,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "gliffy"
+    "screenshot": "./gliffy.png"
   },
   {
     "name": "Creately",
@@ -506,7 +506,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "creately"
+    "screenshot": "./creately.png"
   },
   {
     "name": "Lucidchart",
@@ -540,7 +540,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "lucidchart"
+    "screenshot": "./lucidchart.png"
   },
   {
     "name": "SmartDraw",
@@ -575,7 +575,7 @@
       "Windows"
     ],
     "pricing": "Abo",
-    "screenshot": "smartdraw"
+    "screenshot": "./smartdraw.png"
   },
   {
     "name": "RAW Graphs",
@@ -607,7 +607,7 @@
       "Windows"
     ],
     "pricing": "Gratis",
-    "screenshot": "raw graphs"
+    "screenshot": "./raw_graphs.png"
   },
   {
     "name": "Camtasia Studio",
@@ -638,7 +638,7 @@
       "Windows"
     ],
     "pricing": "Einmalige Kosten",
-    "screenshot": "camtasia studio"
+    "screenshot": "./camtasia_studio.png"
   },
   {
     "name": "Apple Keynote",
@@ -669,7 +669,7 @@
       "iOS"
     ],
     "pricing": "Gratis",
-    "screenshot": "apple keynote"
+    "screenshot": "./apple_keynote.png"
   },
   {
     "name": "Google Slides",
@@ -704,7 +704,7 @@
       "Android"
     ],
     "pricing": "Gratis",
-    "screenshot": "google slides"
+    "screenshot": "./google_slides.png"
   },
   {
     "name": "Stop Motion Studio",
@@ -737,7 +737,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "stop motion studio"
+    "screenshot": "./stop_motion_studio.png"
   },
   {
     "name": "Thinglink",
@@ -771,7 +771,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "thinglink"
+    "screenshot": "./thinglink.png"
   },
   {
     "name": "Desygner",
@@ -807,7 +807,7 @@
       "Android"
     ],
     "pricing": "Freemium",
-    "screenshot": "desygner"
+    "screenshot": "./desygner.png"
   },
   {
     "name": "Venngage",
@@ -841,7 +841,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "venngage"
+    "screenshot": "./venngage.png"
   },
   {
     "name": "Easel",
@@ -873,7 +873,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "easel"
+    "screenshot": "./easel.png"
   },
   {
     "name": "Plotly",
@@ -908,7 +908,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "plotly"
+    "screenshot": "./plotly.png"
   },
   {
     "name": "Flourish",
@@ -946,7 +946,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "flourish"
+    "screenshot": "./flourish.png"
   },
   {
     "name": "D3",
@@ -977,7 +977,7 @@
       "Windows"
     ],
     "pricing": "Gratis",
-    "screenshot": "d3"
+    "screenshot": "./d3.png"
   },
   {
     "name": "Datamatic",
@@ -1013,7 +1013,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "datamatic"
+    "screenshot": "./datamatic.png"
   },
   {
     "name": "RAW Shorts",
@@ -1046,7 +1046,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "raw shorts"
+    "screenshot": "./raw_shorts.png"
   },
   {
     "name": "Sparkol VideoScribe",
@@ -1078,7 +1078,7 @@
       "Windows"
     ],
     "pricing": "Abo",
-    "screenshot": "sparkol videoscribe"
+    "screenshot": "./sparkol_videoscribe.png"
   },
   {
     "name": "Slides",
@@ -1111,7 +1111,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "slides"
+    "screenshot": "./slides.png"
   },
   {
     "name": "SlideShare",
@@ -1145,7 +1145,7 @@
       "Android"
     ],
     "pricing": "Gratis",
-    "screenshot": "slideshare"
+    "screenshot": "./slideshare.png"
   },
   {
     "name": "Slide Quest",
@@ -1176,7 +1176,7 @@
       "Windows"
     ],
     "pricing": "Abo, Einmalige Kosten",
-    "screenshot": "slide quest"
+    "screenshot": "./slide_quest.png"
   },
   {
     "name": "Visme",
@@ -1212,7 +1212,7 @@
       "Windows"
     ],
     "pricing": "Freemium",
-    "screenshot": "visme"
+    "screenshot": "./visme.png"
   },
   {
     "name": "Ceros",
@@ -1252,7 +1252,7 @@
       "Windows"
     ],
     "pricing": "Abo",
-    "screenshot": "ceros"
+    "screenshot": "./ceros.png"
   },
   {
     "name": "Atomi ActivePresenter",
@@ -1290,6 +1290,6 @@
       "Windows"
     ],
     "pricing": "Gratis, Einmalige Kosten",
-    "screenshot": "atomi activepresenter"
+    "screenshot": "./atomi_activepresenter.png"
   }
 ]

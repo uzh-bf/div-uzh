@@ -1,15 +1,17 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby"
+import Img from "gatsby-image"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import pic from "../images/tools/animaker.png"
 import { Box, Typography } from "@material-ui/core"
 
-function Tools({ data }) {
-  var media = data.allSitePage.edges[0].node.context
+function Media({ data }) {
+  let media = data.allSitePage.edges[0].node.context
+  let { node } = data.screenshot.edges.find(({ node }) => node.name === media.name)
+
   return (
     <>
       <Helmet>
@@ -18,7 +20,7 @@ function Tools({ data }) {
       </Helmet>
       <DefaultLayout background="white" tag="Media">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
-        <ContentRow desc={createDescription(media)} content={createContent(media)}/>
+        <ContentRow desc={createDescription(media)} content={createContent(media, node)}/>
       </DefaultLayout>
     </>
   )
@@ -36,14 +38,14 @@ function createDescription(media) {
   )
 }
 
-function createContent(media) {
+function createContent(media, { screenshot }) {
   return (
     <div>
       <Box>
         <Typography variant="body1">{media.desclong}</Typography>
       </Box>
       <Box marginTop="8px">
-        <img src={pic} alt="Tool Screenshot" width="100%"/>
+        <Img fluid={screenshot.childImageSharp.fluid}/>
       </Box>
     </div>
   )
@@ -59,7 +61,7 @@ function createDetail(name, value) {
   )
 }
 
-export default Tools
+export default Media
 
 export const query = graphql`
   query($path: String!) {
@@ -76,6 +78,20 @@ export const query = graphql`
             selection
             mediatype
             link
+          }
+        }
+      }
+    }
+    screenshot: allMediaJson {
+      edges {
+        node {
+          name
+          screenshot {
+            childImageSharp {
+              fluid {
+                ...GatsbyImageSharpFluid
+              }
+            }
           }
         }
       }

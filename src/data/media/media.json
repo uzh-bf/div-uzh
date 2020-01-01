@@ -23,7 +23,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Alle Bilder gratis",
-    "screenshot": "unsplash"
+    "screenshot": "./unsplash.png"
   },
   {
     "name": "Photocase",
@@ -49,7 +49,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Ca. 20 Euro pro Bild",
-    "screenshot": "photocase"
+    "screenshot": "./photocase.png"
   },
   {
     "name": "Google Fonts",
@@ -75,7 +75,7 @@
     "software": [],
     "plattform": [],
     "pricing": "kostenlos",
-    "screenshot": "google fonts"
+    "screenshot": "./google_fonts.png"
   },
   {
     "name": "Adobe Fonts",
@@ -101,7 +101,7 @@
     "software": [],
     "plattform": [],
     "pricing": "In Adobe Creative Cloud Abo inbegriffen",
-    "screenshot": "adobe fonts"
+    "screenshot": "./adobe_fonts.png"
   },
   {
     "name": "Pixabay",
@@ -129,7 +129,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Alle Bilder/Videos Gratis",
-    "screenshot": "pixabay"
+    "screenshot": "./pixabay.png"
   },
   {
     "name": "Shutterstock",
@@ -157,7 +157,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Individuell",
-    "screenshot": "shutterstock"
+    "screenshot": "./shutterstock.png"
   },
   {
     "name": "Pexels",
@@ -184,7 +184,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Kostenlos",
-    "screenshot": "pexels"
+    "screenshot": "./pexels.png"
   },
   {
     "name": "Adobe Stock",
@@ -212,7 +212,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab 33 CHF pro Monat",
-    "screenshot": "adobe stock"
+    "screenshot": "./adobe_stock.png"
   },
   {
     "name": "Artlist",
@@ -238,7 +238,7 @@
     "software": [],
     "plattform": [],
     "pricing": "16.60 $ pro Monat",
-    "screenshot": "artlist"
+    "screenshot": "./artlist.png"
   },
   {
     "name": "Artgrid",
@@ -264,7 +264,7 @@
     "software": [],
     "plattform": [],
     "pricing": "25 $ pro Monat",
-    "screenshot": "artgrid"
+    "screenshot": "./artgrid.png"
   },
   {
     "name": "Soundstripe",
@@ -290,7 +290,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab $11.25",
-    "screenshot": "soundstripe"
+    "screenshot": "./soundstripe.png"
   },
   {
     "name": "Tripe Scoop Music",
@@ -316,7 +316,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab $ 16.59 pro Monat",
-    "screenshot": "tripe scoop music"
+    "screenshot": "./tripe_scoop_music.png"
   },
   {
     "name": "Musicbed",
@@ -342,7 +342,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab $ 9 pro Monat",
-    "screenshot": "musicbed"
+    "screenshot": "./musicbed.png"
   },
   {
     "name": "Soundsnap ",
@@ -368,7 +368,7 @@
     "software": [],
     "plattform": [],
     "pricing": "$17",
-    "screenshot": "soundsnap "
+    "screenshot": "./soundsnap.png"
   },
   {
     "name": "Coverr",
@@ -394,7 +394,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "coverr"
+    "screenshot": "./coverr.png"
   },
   {
     "name": "Music Vine",
@@ -420,7 +420,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab $ 19.99",
-    "screenshot": "music vine"
+    "screenshot": "./music_vine.png"
   },
   {
     "name": "Marmoset",
@@ -446,7 +446,7 @@
     "software": [],
     "plattform": [],
     "pricing": "ab $ 29 pro Titel",
-    "screenshot": "marmoset"
+    "screenshot": "./marmoset.png"
   },
   {
     "name": "Dafont",
@@ -472,7 +472,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "dafont"
+    "screenshot": "./dafont.png"
   },
   {
     "name": "Fonts",
@@ -499,7 +499,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Individuell",
-    "screenshot": "fonts"
+    "screenshot": "./fonts.png"
   },
   {
     "name": "Streamline",
@@ -526,7 +526,7 @@
     "software": [],
     "plattform": [],
     "pricing": "$ 0 bis $ 274 pro Jahr",
-    "screenshot": "streamline"
+    "screenshot": "./streamline.png"
   },
   {
     "name": "Befonts",
@@ -552,7 +552,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "befonts"
+    "screenshot": "./befonts.png"
   },
   {
     "name": "Rawpixel",
@@ -580,7 +580,7 @@
     "software": [],
     "plattform": [],
     "pricing": "von $ 0 bis $ 1000",
-    "screenshot": "rawpixel"
+    "screenshot": "./rawpixel.png"
   },
   {
     "name": "LibreStock",
@@ -607,7 +607,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "librestock"
+    "screenshot": "./librestock.png"
   },
   {
     "name": "Reshot",
@@ -633,7 +633,7 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "reshot"
+    "screenshot": "./reshot.png"
   },
   {
     "name": "Stocksnap",
@@ -659,6 +659,6 @@
     "software": [],
     "plattform": [],
     "pricing": "Gratis",
-    "screenshot": "stocksnap"
+    "screenshot": "./stocksnap.png"
   }
 ]

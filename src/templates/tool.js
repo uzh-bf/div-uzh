@@ -1,15 +1,17 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby"
+import Img from "gatsby-image"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import pic from "../images/tools/animaker.png"
 import { Box, Typography } from "@material-ui/core"
 
 function Tools ({ data }) {
-  var tool = data.allSitePage.edges[0].node.context;
+  let tool = data.allSitePage.edges[0].node.context
+  let { node } = data.screenshot.edges.find(({ node }) => node.name === tool.name)
+
   return (
     <>
       <Helmet>
@@ -18,7 +20,7 @@ function Tools ({ data }) {
       </Helmet>
       <DefaultLayout background="white" tag="Werkzeug">
         <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
-        <ContentRow desc={createDescription(tool)} content={createContent(tool)}/>
+        <ContentRow desc={createDescription(tool)} content={createContent(tool, node)}/>
       </DefaultLayout>
     </>
   )
@@ -38,14 +40,14 @@ function createDescription(tool) {
   )
 }
 
-function createContent(tool) {
+function createContent(tool, { screenshot }) {
   return (
     <div>
       <Box>
         <Typography variant="body1">{tool.desclong}</Typography>
       </Box>
       <Box marginTop="8px">
-        <img src={pic} alt="Tool Screenshot" width="100%"/>
+        <Img fluid={screenshot.childImageSharp.fluid}/>
       </Box>
     </div>
   )
@@ -84,5 +86,19 @@ export const query = graphql`
         }
       }
     }
-  }
+    screenshot: allToolsJson {
+      edges {
+        node {
+          name
+          screenshot {
+            childImageSharp {
+              fluid {
+                ...GatsbyImageSharpFluid
+              }
+            }
+          }
+        }
+      }
+    }
+  }  
 `

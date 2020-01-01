@@ -26,8 +26,4 @@ function GridTile (props) {
   )
 }
 
-function createChips(chips) {
-
-}
-
 export default GridTile
