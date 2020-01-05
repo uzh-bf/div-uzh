@@ -14,10 +14,11 @@ function Header(props) {
         <Box flexGrow={1}/>
         <PageMenu/>
       </Box>
-      <Link to="/" style={{ textDecoration: "none" }}><Typography variant="h1"
-                                                                  color="primary">{props.title}</Typography></Link>
+      <Link to="/" style={{ textDecoration: "none" }}>
+        <Typography variant="h1" color="primary">Digitale Visualisierung</Typography>
+      </Link>
       <br/>
-      <Typography variant="subtitle1" color="primary">{props.text}</Typography>
+      <Typography variant="subtitle1" color="primary">Tools und Medien für die Lehre</Typography>
     </Box>
   )
 }

@@ -3,18 +3,18 @@ import { Link } from "gatsby"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 
 import MenuIcon from "@material-ui/icons/Menu"
-import { Box, Button, Menu, MenuItem, Typography } from "@material-ui/core"
+import { Box, Button, Drawer, MenuItem, Typography } from "@material-ui/core"
 
 function PageMenu() {
   const isMobile = useMobileSizeCheck()
-  const [anchorEl, setAnchorEl] = React.useState(null)
+  const [open, setOpen] = React.useState(false)
 
-  const handleClick = event => {
-    setAnchorEl(event.currentTarget)
-  }
+  const toggleDrawer = (open) => event => {
+    if (event.type === "keydown" && (event.key === "Tab" || event.key === "Shift")) {
+      return
+    }
 
-  const handleClose = () => {
-    setAnchorEl(null)
+    setOpen(open)
   }
 
   if (!isMobile) {
@@ -26,27 +26,22 @@ function PageMenu() {
   } else {
     return (
       <div>
-        <Button aria-controls="simple-menu" aria-haspopup="true" onClick={handleClick}>
+        <Button onClick={toggleDrawer(true)}>
           <MenuIcon color="primary"/>
         </Button>
-        <Menu
-          id="simple-menu"
-          anchorEl={anchorEl}
-          keepMounted
-          open={Boolean(anchorEl)}
-          onClose={handleClose}
-        >
+        <Drawer anchor="right" open={open} onClose={toggleDrawer(false)}>
           {createMenuItemsMobile(getLinkItems())}
-        </Menu>
+        </Drawer>
       </div>
     )
   }
 
   function createMenuItemsDesktop(linkItems) {
     return linkItems.map(item => (
-        <Box marginRight="5px">
-            <MenuItem component={Link} to={item.link} activeStyle={{ boxShadow: "0 1px 0 0 white" }}
-                      color="primary">{item.key}</MenuItem>
+        <Box marginRight="20px">
+          <MenuItem component={Link} to={item.link} activeStyle={{ boxShadow: "0 1px 0 0 white" }}>
+            <Typography color="primary">{item.key}</Typography>
+          </MenuItem>
         </Box>
       ),
     )
@@ -54,11 +49,12 @@ function PageMenu() {
 
   function createMenuItemsMobile(linkItems) {
     return linkItems.map(item => (
-        <MenuItem onClick={handleClose}>
-          <Link to={item.link} style={{ textDecoration: "none" }} activeStyle={{ textDecorator: "underline" }}>
-            <Typography variant="subtitle1">{item.key}</Typography>
-          </Link>
-        </MenuItem>
+        <Box margin="15px">
+          <MenuItem onClick={toggleDrawer(false)} component={Link} to={item.link}
+                    activeStyle={{ boxShadow: "0 1px 0 0 black" }}>
+            {item.key}
+          </MenuItem>
+        </Box>
       ),
     )
   }

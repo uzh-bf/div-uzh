@@ -27,8 +27,11 @@ function Header(props) {
 
 function generateLink(link) {
   if (link) {
-    return (<Typography variant="subtitle1"><a href={link} target="_blank"
-                                               rel="noopener noreferrer">&gt; Link</a></Typography>)
+    return (
+      <Typography variant="subtitle1">
+        <a href={link} target="_blank" rel="noopener noreferrer">&gt; Link</a>
+      </Typography>
+    )
   }
   return ""
 }

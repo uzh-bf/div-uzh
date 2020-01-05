@@ -13,10 +13,12 @@ const theme = createMuiTheme({
   backgroundColor: "#f3e4e5",
   palette: {
     primary: {
-      main: "#ffffff",
+      main: "#fff",
+      contrastText: "#000",
     },
     secondary: {
       main: "#87103f",
+      contrastText: "#fff",
     }
   },
   typography: {
@@ -61,7 +63,6 @@ const theme = createMuiTheme({
     },
     MuiMenuItem: {
       root: {
-        color: "#ffffff",
         fontSize: "1em",
       },
     },
@@ -74,9 +75,9 @@ function DefaultLayout({children, background, tag}) {
       <ThemeProvider theme={theme}>
         <Box flexDirection="column" display="flex" height="100%">
           <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}>
-            <PageHeader tag={tag} title="Digitale Visualisierung" text="Tools und Medien für die Lehre"/>
+            <PageHeader tag={tag}/>
           </Box>
-          <Box style={{ background: background }} flexGrow="1">
+          <Box style={{ background: background }} flexGrow="1" marginTop="50px">
             <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}
                  marginTop="20px" marginBottom="20px">
               {children}
