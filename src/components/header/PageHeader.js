@@ -8,16 +8,17 @@ import PageMenu from "./Menu"
  */
 function Header(props) {
   return (
-    <Box marginBottom="4%" marginTop='20px'>
-      <Box display="flex">
+    <Box marginTop='20px'>
+      <Box display="flex" marginBottom="30px">
         <Chip style={{ borderRadius: "8px" }} label={props.tag} variant="outlined" color="primary"/>
         <Box flexGrow={1}/>
         <PageMenu/>
       </Box>
-      <Link to="/" style={{ textDecoration: "none" }}>
-        <Typography variant="h1" color="primary">Digitale Visualisierung</Typography>
-      </Link>
-      <br/>
+      <Box marginBottom="20px">
+        <Link to="/" style={{ textDecoration: "none" }}>
+          <Typography variant="h1" color="primary">Digitale Visualisierung</Typography>
+        </Link>
+      </Box>
       <Typography variant="subtitle1" color="primary">Tools und Medien für die Lehre</Typography>
     </Box>
   )

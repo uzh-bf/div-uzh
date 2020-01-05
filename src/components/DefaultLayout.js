@@ -33,9 +33,10 @@ const theme = createMuiTheme({
       fontSize: "2em"
     },
     h5: {
-      fontFamily: '"Bitter", sans-serif',
+      fontFamily: "\"Bitter\", sans-serif",
       fontSize: "1em",
-      paddingLeft: "0.35em"
+      paddingLeft: "0.35em",
+      fontWeight: "300",
     },
     subtitle1: {
       fontSize: "1em",
@@ -44,7 +45,8 @@ const theme = createMuiTheme({
       overflowWrap: "break-word"
     },
     caption: {
-      fontSize: "0.9em",
+      fontSize: "0.8em",
+      fontWeight: "300",
     },
     body1: {
       fontSize: "0.9em",
@@ -77,7 +79,7 @@ function DefaultLayout({children, background, tag}) {
           <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}>
             <PageHeader tag={tag}/>
           </Box>
-          <Box style={{ background: background }} flexGrow="1" marginTop="50px">
+          <Box style={{ background: background }} flexGrow="1" marginTop="60px">
             <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}
                  marginTop="20px" marginBottom="20px">
               {children}
