@@ -26,7 +26,13 @@ function OwnTabs(props) {
         return (
           <Box style={nameString === currentTab ? { background: "white" } : { background: "#F088A5" }} flex="1">
             <Button
-              style={{ justifyContent: "left", borderRadius: 0, fontSize: "0.8em", height: "55px", paddingLeft: "20px" }}
+              style={{
+                justifyContent: "left",
+                borderRadius: 0,
+                fontSize: "1.1em",
+                height: "55px",
+                paddingLeft: "20px",
+              }}
               onClick={handleOnClick(nameString)} fullWidth>
               {nameString}
             </Button>
