@@ -10,7 +10,7 @@ function Index() {
     <>
       <Helmet>
         <meta charSet="utf-8"/>
-        <title>Digital Visualization</title>
+        <title>Digitale Visualisierung</title>
       </Helmet>
       <DefaultLayout background="transparent" tag="Werkzeugkasten">
         <Filter/>

@@ -18,7 +18,7 @@ function Media({ data }) {
         <meta charSet="utf-8"/>
         <title>{media.name}</title>
       </Helmet>
-      <DefaultLayout background="white" tag="Media">
+      <DefaultLayout background="white" tag="Medien">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
         <ContentRow desc={createDescription(media)} content={createContent(media, node)}/>
       </DefaultLayout>

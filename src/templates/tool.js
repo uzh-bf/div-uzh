@@ -18,7 +18,7 @@ function Tools ({ data }) {
         <meta charSet="utf-8"/>
         <title>{tool.name}</title>
       </Helmet>
-      <DefaultLayout background="white" tag="Werkzeug">
+      <DefaultLayout background="white" tag="Werkzeuge">
         <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
         <ContentRow desc={createDescription(tool)} content={createContent(tool, node)}/>
       </DefaultLayout>
