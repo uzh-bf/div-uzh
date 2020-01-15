@@ -29,8 +29,9 @@ const theme = createMuiTheme({
       fontWeight: "fontWeightBold"
     },
     h2: {
-      fontFamily: '"Bitter", sans-serif',
-      fontSize: "2em"
+      fontFamily: "\"Bitter\", sans-serif",
+      fontSize: "2.2em",
+      fontWeight: "fontWeightBold",
     },
     h5: {
       fontFamily: "\"Bitter\", sans-serif",

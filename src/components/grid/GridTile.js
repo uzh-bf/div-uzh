@@ -11,7 +11,7 @@ function GridTile (props) {
     <Link to={link} style={{ textDecoration: "none" }}>
       <Box style={{ background: pickColor(data.name), width: "100%", paddingTop: "100%", position: "relative" }}>
         <CardActionArea style={{ position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }}>
-          <Box height="100%" padding="16px 16px 16px 16px">
+          <Box height="100%" padding="48px 16px 16px 16px">
             <Typography variant="h2" color="primary">{data.name}</Typography>
             <br/>
             <Typography variant="subtitle2" color="primary">{data.descshort}</Typography>
