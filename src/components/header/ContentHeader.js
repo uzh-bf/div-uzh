@@ -3,13 +3,14 @@ import { Box, Grid, Typography } from "@material-ui/core"
 import { pickColor } from "../../lib/colorPicker"
 
 function Header(props) {
-  var link = generateLink(props.link)
+  let color = pickColor(props.title)
+  let link = generateLink(props.link, color)
   return (
     <Box marginBottom="4%">
       <Grid container mx="auto" spacing="3" alignItems="flex-end" justify="bottom">
         <Grid item xs="0" sm="0" md="3" lg="3">
           <a href={props.link} target="_blank" rel="noopener noreferrer"><Box style={{
-            background: pickColor(props.title),
+            background: color,
             width: "100%",
             paddingTop: "100%",
             position: "relative",
@@ -25,11 +26,12 @@ function Header(props) {
   )
 }
 
-function generateLink(link) {
+function generateLink(link, color) {
   if (link) {
     return (
-      <Typography variant="subtitle1">
-        <a href={link} target="_blank" rel="noopener noreferrer">&gt; Link</a>
+      <Typography variant="subtitle1" style={{ fontSize: "1.7em" }}>
+        <a href={link} target="_blank" rel="noopener noreferrer"
+           style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link</a>
       </Typography>
     )
   }

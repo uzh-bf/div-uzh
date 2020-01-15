@@ -39,7 +39,7 @@ const theme = createMuiTheme({
       fontWeight: "300",
     },
     subtitle1: {
-      fontSize: "1em",
+      fontSize: "1.3em",
     },
     subtitle2: {
       overflowWrap: "break-word"
