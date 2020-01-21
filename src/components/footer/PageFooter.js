@@ -16,22 +16,26 @@ function PageFooter() {
           <Grid container spacing="3">
             <Grid item xs="12" sm="6" md="12" lg="6">
               <Typography><b>Die Partner</b></Typography>
+              <br/>
               <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="90%"/></a>
             </Grid>
             <Grid item xs="12" sm="6" md="12" lg="6">
               <Typography><b>&nbsp;</b></Typography>
+              <br/>
               <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities" width="90%"/></a>
             </Grid>
           </Grid>
         </Grid>
         <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Das Projekt</b></Typography>
+          <br/>
           <Typography>Das Projekt Digitale Visualisierung zur Verbesserung der Hochschullehre wurde durch das UZH
             Institut für Banking und Finance (IBF) durchgeführt. Swissuniversities hat das Projekt
             mitfinanziert.</Typography>
         </Grid>
         <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Der Aufbau</b></Typography>
+          <br/>
           <Link to="/"><Typography>{"Werkzeugkasten"}</Typography></Link>
           <Link to="/lunchtalks"><Typography>{"Lunchtalks"}</Typography></Link>
           <Link to="/about"><Typography>{"Über div"}</Typography></Link>

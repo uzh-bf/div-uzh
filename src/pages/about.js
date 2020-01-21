@@ -52,42 +52,13 @@ function createBuildingblocksContent() {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="4" lg="4">
-        <Typography variant="body1">
-          <b>Lunchtalks zum Thema Digitale Visualisierung</b>
-          <br/>
-          <br/>
-          Im Oktober haben die Lunchtalks zum Thema Digitale Visualisierung stattgefunden. Ausgewählte Experten aus der
-          Praxis sowie aus dem Hochschulumfeld haben gezeigt, wie Visualisierungen mit einfachen Mitteln in der Lehre
-          (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzt werden können. Die Videos sind unter
-          folgendem Link zu finden:
-          <br/>
-          <Link to="./lunchtalks">&gt; Link</Link>
-        </Typography>
+        {createBlock1()}
       </Grid>
       <Grid item xs="12" sm="6" md="4" lg="4">
-        <Typography variant="body1">
-          <b>Werkzeugkasten mit nützlichen Tools und Medien</b>
-          <br/>
-          <br/>
-          Dozierende haben häufig eine Vorstellung, was sie visualisieren möchten bzw. welche Visualisierungsform
-          (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des
-          richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der Werkzeug­kasten soll hier Abhilfe schaffen. Zu
-          jeder Visualisierungsform werden geeignete Tools vorgestellt. Der Werkzeugkasten ist unter folgendem Link zu
-          finden:
-          <br/>
-          <Link to="./">&gt; Link</Link>
-        </Typography>
+        {createBlock2()}
       </Grid>
       <Grid item xs="12" sm="6" md="4" lg="4">
-        <Typography variant="body1">
-          <b>Visualisierungen im Bereich Finance</b>
-          <br/>
-          <br/>
-          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie durch eigene Nachforschungen
-          gewonnen wurde, auf die Unterlagen bzw. die Online-Kurse ausgewählter Finance-Vorlesungen angewendet. Die
-          Durchführung dieser Vorlesungen findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von
-          unseren Erfahrungen und zeigen Best-Practice-Beispiele.
-        </Typography>
+        {createBlock3()}
       </Grid>
     </Grid>
   )
@@ -174,9 +145,68 @@ function createTeamContent() {
           <b>Julian Müller</b>
           <br/>
           Projektmitarbeiter
-        </Typography>  
+        </Typography>
       </Grid>
     </Grid>
+  )
+}
+
+function createBlock1() {
+  return (
+    <Typography variant="body1">
+      <Grid container spacing="2">
+        <Grid item>
+          <b>Lunchtalks zum Thema Digitale Visualisierung</b>
+        </Grid>
+        <Grid item>
+          Im Oktober haben die Lunchtalks zum Thema Digitale Visualisierung stattgefunden. Ausgewählte Experten aus der
+          Praxis sowie aus dem Hochschulumfeld haben gezeigt, wie Visualisierungen mit einfachen Mitteln in der Lehre
+          (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzt werden können. Die Videos sind unter
+          folgendem Link zu finden:
+          <br/>
+          <Link to="./lunchtalks">&gt; Link</Link>
+        </Grid>
+      </Grid>
+    </Typography>
+  )
+}
+
+function createBlock2() {
+  return (
+    <Typography variant="body1">
+      <Grid container spacing="2">
+        <Grid item>
+          <b>Werkzeugkasten mit nützlichen Tools und Medien</b>
+        </Grid>
+        <Grid item>
+          Dozierende haben häufig eine Vorstellung, was sie visualisieren möchten bzw. welche Visualisierungsform
+          (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des
+          richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der Werkzeug­kasten soll hier Abhilfe schaffen. Zu
+          jeder Visualisierungsform werden geeignete Tools vorgestellt. Der Werkzeugkasten ist unter folgendem Link zu
+          finden:
+          <br/>
+          <Link to="./">&gt; Link</Link>
+        </Grid>
+      </Grid>
+    </Typography>
+  )
+}
+
+function createBlock3() {
+  return (
+    <Typography variant="body1">
+      <Grid container spacing="2">
+        <Grid item>
+          <b>Visualisierungen im Bereich Finance</b>
+        </Grid>
+        <Grid item>
+          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie durch eigene Nachforschungen
+          gewonnen wurde, auf die Unterlagen bzw. die Online-Kurse ausgewählter Finance-Vorlesungen angewendet. Die
+          Durchführung dieser Vorlesungen findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von
+          unseren Erfahrungen und zeigen Best-Practice-Beispiele.
+        </Grid>
+      </Grid>
+    </Typography>
   )
 }
 
