@@ -20,9 +20,15 @@ function PageFooter() {
               <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="90%"/></a>
             </Grid>
             <Grid item xs="12" sm="6" md="12" lg="6">
-              <Typography><b>&nbsp;</b></Typography>
-              <br/>
-              <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities" width="90%"/></a>
+              <Box
+                display="flex"
+                height="100%"
+                alignItems="center"
+                justifyContent="center"
+              >
+                <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities"
+                                                                width="90%"/></a>
+              </Box>
             </Grid>
           </Grid>
         </Grid>
