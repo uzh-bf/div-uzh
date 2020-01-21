@@ -12,8 +12,8 @@ function Column(props) {
         <Typography variant="h5">{title}</Typography>
       </tr>
       {getCheckboxes(items, props.add, props.remove)}
-        </tbody>
-      </table>
+      </tbody>
+    </table>
   )
 }
 

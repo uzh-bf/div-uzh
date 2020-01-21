@@ -53,7 +53,7 @@ function Filter () {
   function buildFilterBox(classes, data, filter, setFilter) {
     return (
       <Box className={classes.root} padding="1em" marginBottom="1em">
-        <Grid container justifyAlignment="flex-start" mx="auto">
+        <Grid container justifyAlignment="flex-start" mx="auto" spacing="3">
           {
             getFilterColumns(
               data,
