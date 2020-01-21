@@ -61,6 +61,7 @@ const theme = createMuiTheme({
     },
     MuiCheckbox: {
       root: {
+        color: "black",
         padding: "0.1em",
       },
     },
