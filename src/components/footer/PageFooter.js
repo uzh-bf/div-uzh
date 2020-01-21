@@ -1,8 +1,8 @@
 import React from "react"
 import { Link } from "gatsby"
 
-import uzh_logo from "../../images/footer/uzh.jpg"
-import swissuni_logo from "../../images/footer/swissuni.jpg"
+import uzh_logo from "../../images/footer/uzh.svg"
+import swissuni_logo from "../../images/footer/swissuni.svg"
 import { Box, Grid, Typography } from "@material-ui/core"
 
 /**
@@ -12,21 +12,25 @@ function PageFooter() {
   return (
     <Box paddingTop="80px" paddingBottom="80px">
       <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="flex-start" justify="center">
-        <Grid item xs="12" sm="6" md="3" lg="3">
-          <Typography><b>Die Partner</b></Typography>
-          <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="60%"/></a>
+        <Grid item xs="12" sm="12" md="4" lg="6">
+          <Grid container spacing="3">
+            <Grid item xs="12" sm="6" md="12" lg="6">
+              <Typography><b>Die Partner</b></Typography>
+              <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="90%"/></a>
+            </Grid>
+            <Grid item xs="12" sm="6" md="12" lg="6">
+              <Typography><b>&nbsp;</b></Typography>
+              <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities" width="90%"/></a>
+            </Grid>
+          </Grid>
         </Grid>
-        <Grid item xs="12" sm="6" md="3" lg="3">
-          <Typography><b>&nbsp;</b></Typography>
-          <a href="https://www.swissuniversities.ch"><img src={swissuni_logo} alt="Swissuniversities" width="60%"/></a>
-        </Grid>
-        <Grid item xs="12" sm="6" md="3" lg="3">
+        <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Das Projekt</b></Typography>
           <Typography>Das Projekt Digitale Visualisierung zur Verbesserung der Hochschullehre wurde durch das UZH
             Institut für Banking und Finance (IBF) durchgeführt. Swissuniversities hat das Projekt
             mitfinanziert.</Typography>
         </Grid>
-        <Grid item xs="12" sm="6" md="3" lg="3">
+        <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Der Aufbau</b></Typography>
           <Link to="/"><Typography>{"Werkzeugkasten"}</Typography></Link>
           <Link to="/lunchtalks"><Typography>{"Lunchtalks"}</Typography></Link>
