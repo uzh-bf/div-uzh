@@ -1,5 +1,6 @@
 import React from "react"
 import { Helmet } from "react-helmet"
+import { Link } from "gatsby"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
@@ -57,7 +58,7 @@ function createBuildingblocksContent() {
           <br/>
           Sind Sie interessiert am Thema Digitale Visualisierung? Dann besuchen Sie einen oder mehrere Lunchtalks im Oktober 2019. Ausgewählte Experten aus der Praxis sowie aus dem Hochschulumfeld zeigen Ihnen, wie Sie Visualisierungen mit einfachen Mitteln in der Lehre (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzen können. Die Videos finden Sie hier:
           <br/>
-          > Link
+          <Link to="./">&gt; Link</Link>
         </Typography>
       </Grid>
       <Grid item xs="12" sm="4" md="4" lg="4">
