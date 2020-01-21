@@ -14,7 +14,7 @@ function About() {
         <meta charSet="utf-8"/>
         <title>Über div</title>
       </Helmet>
-      <DefaultLayout background="white" tag="Über div">
+      <DefaultLayout background="#FFFFFF" tag="Über div">
         <Header title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
         <ContentRow desc={createProjectDesc()} content={createProjectContent()}/>
         <ContentRow desc={createBuildingblocksDesc()} content={createBuildingblocksContent()}/>
@@ -51,31 +51,40 @@ function createBuildingblocksDesc() {
 function createBuildingblocksContent() {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
-      <Grid item xs="12" sm="4" md="4" lg="4">
+      <Grid item xs="12" sm="6" md="4" lg="4">
         <Typography variant="body1">
           <b>Lunchtalks zum Thema Digitale Visualisierung</b>
           <br/>
           <br/>
-          Sind Sie interessiert am Thema Digitale Visualisierung? Dann besuchen Sie einen oder mehrere Lunchtalks im Oktober 2019. Ausgewählte Experten aus der Praxis sowie aus dem Hochschulumfeld zeigen Ihnen, wie Sie Visualisierungen mit einfachen Mitteln in der Lehre (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzen können. Die Videos finden Sie hier:
+          Sind Sie interessiert am Thema Digitale Visualisierung? Dann besuchen Sie einen oder mehrere Lunchtalks im
+          Oktober 2019. Ausgewählte Experten aus der Praxis sowie aus dem Hochschulumfeld zeigen Ihnen, wie Sie
+          Visualisierungen mit einfachen Mitteln in der Lehre (z.B. in eLearning-Kursen) und in der
+          Forschungs­kommunikation einsetzen können. Die Videos finden Sie hier:
           <br/>
           <Link to="./">&gt; Link</Link>
         </Typography>
       </Grid>
-      <Grid item xs="12" sm="4" md="4" lg="4">
+      <Grid item xs="12" sm="6" md="4" lg="4">
         <Typography variant="body1">
           <b>Durchführung einer Pilot-Vorlesung</b>
           <br/>
           <br/>
-          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie eigenen Nachforschungen gewonnen wurde, auf die Unterlagen bzw. den Online-Kurs einer Finance-Vorlesung angewendet. Die Durchführung dieser Vorlesung findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von unseren Erfahrungen und zeigen Best-Practice-Beispiele.
-        </Typography> 
+          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie eigenen Nachforschungen gewonnen
+          wurde, auf die Unterlagen bzw. den Online-Kurs einer Finance-Vorlesung angewendet. Die Durchführung dieser
+          Vorlesung findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von unseren Erfahrungen und
+          zeigen Best-Practice-Beispiele.
+        </Typography>
       </Grid>
-      <Grid item xs="12" sm="4" md="4" lg="4">
+      <Grid item xs="12" sm="6" md="4" lg="4">
         <Typography variant="body1">
           <b>Werkzeugkasten mit nützlichen Tools und Medien</b>
           <br/>
           <br/>
-          Dozierende haben häufig eine Vorstellung, was Sie visualisieren möchten bzw. welche Visualisierungsform (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der geplante Werkzeug­kasten soll hier Abhilfe schaffen. Zu jeder Visualisierungsform sollen geeignete Tools vorgestellt werden. 
-        </Typography>  
+          Dozierende haben häufig eine Vorstellung, was Sie visualisieren möchten bzw. welche Visualisierungsform
+          (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des
+          richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der geplante Werkzeug­kasten soll hier Abhilfe
+          schaffen. Zu jeder Visualisierungsform sollen geeignete Tools vorgestellt werden.
+        </Typography>
       </Grid>
     </Grid>
   )
