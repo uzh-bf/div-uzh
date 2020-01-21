@@ -56,23 +56,12 @@ function createBuildingblocksContent() {
           <b>Lunchtalks zum Thema Digitale Visualisierung</b>
           <br/>
           <br/>
-          Sind Sie interessiert am Thema Digitale Visualisierung? Dann besuchen Sie einen oder mehrere Lunchtalks im
-          Oktober 2019. Ausgewählte Experten aus der Praxis sowie aus dem Hochschulumfeld zeigen Ihnen, wie Sie
-          Visualisierungen mit einfachen Mitteln in der Lehre (z.B. in eLearning-Kursen) und in der
-          Forschungs­kommunikation einsetzen können. Die Videos finden Sie hier:
+          Im Oktober haben die Lunchtalks zum Thema Digitale Visualisierung stattgefunden. Ausgewählte Experten aus der
+          Praxis sowie aus dem Hochschulumfeld haben gezeigt, wie Visualisierungen mit einfachen Mitteln in der Lehre
+          (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzt werden können. Die Videos sind unter
+          folgendem Link zu finden:
           <br/>
-          <Link to="./">&gt; Link</Link>
-        </Typography>
-      </Grid>
-      <Grid item xs="12" sm="6" md="4" lg="4">
-        <Typography variant="body1">
-          <b>Durchführung einer Pilot-Vorlesung</b>
-          <br/>
-          <br/>
-          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie eigenen Nachforschungen gewonnen
-          wurde, auf die Unterlagen bzw. den Online-Kurs einer Finance-Vorlesung angewendet. Die Durchführung dieser
-          Vorlesung findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von unseren Erfahrungen und
-          zeigen Best-Practice-Beispiele.
+          <Link to="./lunchtalks">&gt; Link</Link>
         </Typography>
       </Grid>
       <Grid item xs="12" sm="6" md="4" lg="4">
@@ -80,10 +69,24 @@ function createBuildingblocksContent() {
           <b>Werkzeugkasten mit nützlichen Tools und Medien</b>
           <br/>
           <br/>
-          Dozierende haben häufig eine Vorstellung, was Sie visualisieren möchten bzw. welche Visualisierungsform
+          Dozierende haben häufig eine Vorstellung, was sie visualisieren möchten bzw. welche Visualisierungsform
           (Grafik, Animation, Interaktives Element, Erklärvideo, Talking Head etc.) sie wünschen. Die Auswahl des
-          richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der geplante Werkzeug­kasten soll hier Abhilfe
-          schaffen. Zu jeder Visualisierungsform sollen geeignete Tools vorgestellt werden.
+          richtigen Tools bzw. die Umsetzung fällt jedoch schwer. Der Werkzeug­kasten soll hier Abhilfe schaffen. Zu
+          jeder Visualisierungsform werden geeignete Tools vorgestellt. Der Werkzeugkasten ist unter folgendem Link zu
+          finden:
+          <br/>
+          <Link to="./">&gt; Link</Link>
+        </Typography>
+      </Grid>
+      <Grid item xs="12" sm="6" md="4" lg="4">
+        <Typography variant="body1">
+          <b>Visualisierungen im Bereich Finance</b>
+          <br/>
+          <br/>
+          Im Frühlingssemester 2020 wird das Wissen, welches durch die Lunchtalks sowie durch eigene Nachforschungen
+          gewonnen wurde, auf die Unterlagen bzw. die Online-Kurse ausgewählter Finance-Vorlesungen angewendet. Die
+          Durchführung dieser Vorlesungen findet voraussichtlich im Herbstsemester 2020 statt. Wir berichten dann von
+          unseren Erfahrungen und zeigen Best-Practice-Beispiele.
         </Typography>
       </Grid>
     </Grid>
@@ -99,13 +102,22 @@ function createTCDesc() {
 function createTCContent() {
   return (
     <Typography variant="body1">
-      Innerhalb des Instituts für Banking und Finance der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich ist das Teaching Center (TC) für die Betreuung diverser Vorlesungen des Instituts zuständig.
+      Innerhalb des Instituts für Banking und Finance der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
+      ist das Teaching Center (TC) für die Betreuung diverser Vorlesungen des Instituts zuständig.
       <br/>
       <br/>
-      Das Teaching Center wurde im Sommer 2011 gegründet und geht aus dem Swiss Virtual Campus Projekt «eCF: Get involved in Corporate Finance» hervor, in dessen Rahmen ein Blended Learning Konzept entwickelt wurde. Das erfolgreiche Konzept, das im Jahr 2006 mit dem Medida Prix gekürt wurde, wurde auf diverse Vorlesungen des Instituts übertragen. Heute profitieren jährlich rund 2'500 Studierende und über 200 Weiterbildungsteilnehmende vom zeit- und ortsunabhängigen Blended Learning Konzept.
+      Das Teaching Center wurde im Sommer 2011 gegründet und geht aus dem Swiss Virtual Campus Projekt «eCF: Get
+      involved in Corporate Finance» hervor, in dessen Rahmen ein Blended Learning Konzept entwickelt wurde. Das
+      erfolgreiche Konzept, das im Jahr 2006 mit dem Medida Prix gekürt wurde, wurde auf diverse Vorlesungen des
+      Instituts übertragen. Heute profitieren jährlich rund 2'500 Studierende und über 200 Weiterbildungsteilnehmende
+      vom zeit- und ortsunabhängigen Blended Learning Konzept.
       <br/>
       <br/>
-      Neben der Betreuung diverses Vorlesung führt das TC immer wieder innovative Projekte im Bereich der Hochschullehre durch. So entwickelte das TC unter anderem den Klicker sowie einen Massive Open Online Course. Das Projekt «Digitale Visualisierung zur Verbesserung der Hochschullehre» ist ein weiterer Schritt in der Förderung der Lehre innerhalb des Instituts und darüber hinaus.
+      Neben der Betreuung diverser Vorlesungen führt das TC immer wieder innovative Projekte im Bereich der
+      Hochschullehre durch. So entwickelte das TC unter anderem den Klicker (<a
+      href="https://www.klicker.uzh.ch">www.klicker.uzh.ch</a>) sowie einen Massive Open Online Course (“Das liebe Geld
+      - Finance im Alltag” auf Coursera). Das Projekt «Digitale Visualisierung zur Verbesserung der Hochschullehre» ist
+      ein weiterer Schritt zur Förderung der Lehre innerhalb des Instituts und darüber hinaus.
       <br/>
       <br/>
       Das Projektteam besteht aus folgenden Personen:
