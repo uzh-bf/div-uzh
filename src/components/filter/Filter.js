@@ -10,12 +10,12 @@ import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import OwnTabs from "./Tabs"
 
-const useStyles = makeStyles(theme => ({
+const useStyles = makeStyles(() => ({
   root: {
     flexGrow: 1,
     backgroundColor: "white",
   },
-}));
+}))
 
 function Filter () {
   const [mediaFilter, setMediaFilter] = useState([])
@@ -34,7 +34,8 @@ function Filter () {
     return (
       <>
         {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => setMediaFilter(f))}
-        <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"/>
+        <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
+                  message="Oops... leider konnten wir kein passendes Medium für dich finden"/>
       </>
     )
   }
@@ -43,7 +44,8 @@ function Filter () {
     return (
       <>
         {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => setToolsFilter(f))}
-        <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"/>
+        <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
+                  message="Oops... leider konnten wir kein passendes Werkzeug für dich finden"/>
       </>
     )
   }

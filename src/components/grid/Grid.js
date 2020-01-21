@@ -22,7 +22,7 @@ function TileGrid (props) {
   } else {
     return (
       <Box textAlign="center">
-        <Typography variant="subtitle1" color="primary">Keine Daten mit dem aktuellen Filter vorhanden</Typography>
+        <Typography variant="subtitle1">{props.message}</Typography>
       </Box>
     )
   } 
