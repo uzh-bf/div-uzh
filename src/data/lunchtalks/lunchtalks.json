@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Informationsgrafiken",
+    "subtitle": "Informationsgrafik und Visual Storytelling im Journalismus",
+    "name": "Marina Bräm",
+    "company": "Design Director, Tamedia AG",
+    "text": "Die klassische printorientierte Presse verliert bereits seit einigen Jahren zunehmend an Wichtigkeit. Ein Grund hierfür ist sicherlich die stetig voranschreitende Digitalisierung. Jedoch ist auch das Bedürfnis der Leser, Informationen vermehrt visuell ansprechend zu erlangen stets steigend. Dabei erlangten insbesondere Informationsgrafiken vermehrt an Beliebtheit und sind heutzutage in der Medienstruktur fest verankert. Marina Bräm erläutert in ihrem Vortrag deshalb die zunehmende Wichtigkeit der vielseitigen Berichterstattung und betont wie mit Informationsgrafiken und Storytelling mit Fakten neue Erkenntnisse generiert werden können. Sie zeigt spannende Einblicke in den schnelllebigen Redaktionsalltag und erläutert, wie Schnittstellen zwischen Text und Grafik dem Leser ein Erlebnis bieten können.",
+    "link": "",
+    "picture": "./1_informationsgrafiken.jpg"
+  },
+  {
+    "title": "Zeichentechniken",
+    "subtitle": "Ein Bild sagt mehr als tausend Worte",
+    "name": "Roland Siegenthaler",
+    "company": "echtpraktisch.ch",
+    "text": "Roland Siegenthaler bekämpft in seinem interaktiven Referat mit allen Mitteln den von ihm benannten «Ich kann nicht Zeichnen»-Bazillus. Dabei appelliert er immer wieder an die Einfachheit der Zeichenkunst und versucht das Bedürfnis nach möglichst detaillierten, dreidimensionalen Malereien zu mindern. Der Zuschauer wird Schritt für Schritt ohne Vorkenntnisse an die Fähigkeit einfacher Skizzen mit grosser Wirkung herangeführt. Abgerundet mit spannenden Einblicken in die Welt der Bildgestaltung und humorvollen Einschüben vermag Roland Siegenthaler auch dem vermeintlich untalentierten Künstler das «Zeichner-Gen» einzuimpfen.",
+    "link": "",
+    "picture": "./2_zeichentechniken.jpg"
+  },
+  {
+    "title": "Animationserstellung",
+    "subtitle": "Animation verstehen und einsetzen",
+    "name": "Nina Christen, Marwan Abdalla Eissa",
+    "company": "Team Tumult KLG",
+    "text": "Der Aufwand für eine einfach scheinende Animation ist enorm, was von deren Konsumenten oft vernachlässigt wird. Nichtsdestotrotz gewinnen genau solche Animationen, welche durch ihre intuitive Art und Weise komplexe Sachverhalte und Informationen leicht verständlich wiedergeben können, immer mehr an Beliebtheit. Welche Schritte hinter einem solchen Projekt stehen und welche Arten, Besonderheiten und Schwierigkeiten sie in sich bergen, zeigen Nina Christen und Marwan Abdalla Eissa in ihrem Referat auf. Dabei bleibt Platz für Ideen, welche auch von «Animationslaien» wirkungsvoll umgesetzt werden können.",
+    "link": "",
+    "picture": "./3_1_animationserstellung.jpg"
+  },
+  {
+    "title": "Datenvisualisierung",
+    "subtitle": "Daten dankbarer visualisieren",
+    "name": "Balz Rittmeyer",
+    "company": "NZZ AG",
+    "text": "Daten seien das Gold der Zukunft. Dieser Meinung ist auch Balz Rittmeyer, welcher in seinem Alltag bei einer der gössten Zeitungshäuser der Schweiz Daten nutzt, aufbereitet und visualisiert, um sie den Leser*innen der täglichen Auflage der NZZ einfach zugänglich zu machen. Seine Philosophie ist deshalb, dass im visuellen Journalismus dem Leser*in im Vordergrund sein soll und eine Grafik eine perfekte Ergänzung zum klassischen Text sein soll. Die Schweizer Medienlandschaft ist sinnbildlich für die sich stetig ändernden Anforderungen, welche im Zuge der Digitalisierung Einzug halten. Deshalb betont Balz Rittmeyer auch die Wichtigkeit der digitalen Medien und deren Unterschiede im Vergleich zu den klassischen Printmedien. Mit vielen Praxisbeispielen und Projekten werden tägliche Aufgaben und deren Entstehungsprozesse eindrücklich aufgezeigt. ",
+    "link": "",
+    "picture": "./4_datenvisualisierung.jpg"
+  },
+  {
+    "title": "Neuroinformatik",
+    "subtitle": "Visualisieren im Gehirn",
+    "name": "Prof. Dr. Daniel Kiper",
+    "company": "Universität Zürich und ETHZ",
+    "text": "Ästhetik ist wichtig, jedoch oft auch Interpretationssache. Wie jene ästhetischen Informationen den Menschen erreichen und wie er jene Informationen verarbeitet sind sich die Forschungsinstitute jedoch einig. In diesem Vortrag beschreibt Prof Dr. Daniel Kiper genau jene Gehirnprozesse, die während der Visualisierung ablaufen und erklärt, wie Visualisierungen aus neurowissenschaftlicher Sicht optimiert werden können. ",
+    "link": "",
+    "picture": "./5_neuroinformatik.jpg"
+  },
+  {
+    "title": "Wahrnehmungspsychologie",
+    "subtitle": "Wahrnehmungspsychologie - Ein einführender Überblick",
+    "name": "Bruno Zgraggen",
+    "company": "Senior Research Consultant",
+    "text": "Der Prozess, wie man von einer einfachen Reizwahrnehmung zur aktiven Interpretation des Gesehenen gelangt, ist ein enorm komplexes Konstrukt. Einer der bedeutendsten aber auch komplexesten Teilschritte hierbei ist derjenige der Wahrnehmungspsychologie. Bruno Zgraggen erklärt genau jenen Prozess, welcher dem Wahrgenommenen Bedeutung zuordnet. Anhand eines Überblick-Modells werden die Grundzüge der visuellen Wahrnehmung mit speziellem Fokus auf perzeptueller Organisation und kognitiver Identifizierung beziehungsweise Erkennung erläutert.",
+    "link": "",
+    "picture": "./6_psychologie.jpg"
+  },
+  {
+    "title": "Rechtsmedizin",
+    "subtitle": "Visualisierung von 3D-Daten am Beispiel der Forensik",
+    "name": "PD Dr. Lars Ebert, Dr. Till Sieberth",
+    "company": "Universtität Zürich",
+    "text": "Einer der als wichtig betrachteten Vorteil der Digitalisierung ist sicherlich die Möglichkeit zukünftig Leben zu retten. Deshalb ist der Nutzen neuer technischer Hilfsmittel ein zentrales Element der modernen Medizin. PD Dr. Lars Ebert und Dr. Till Sieberth knüpfen genau an diesen Fortschritten an und führen Zuhörer*innen in die Welt der Visualisierung von 3D-Daten am Beispiel der Forensik ein. Die technischen Möglichkeiten sind vielfältig, der Prozess von der Datenerhebung bis zum visualisierten Endprodukt aber komplex. PD Dr. Lars Ebert und Dr. Till Sieberth erläutern fundiert die Möglichkeiten in der Forschung, in der Lehre und in der Praxis, wobei der Fokus stets auf der aufstrebenden 3D-Datenerhebung liegt. ",
+    "link": "",
+    "picture": "./7_1_rechtsmedizin.jpg"
+  },
+  {
+    "title": "Grafikdesign",
+    "subtitle": "Define Design Display — Gestaltung einer Präsentation/Keynote",
+    "name": "Patrik Ferrarelli",
+    "company": "Zürcher Hochschule der Künste",
+    "text": "Die klassische PowerPoint Präsentation ist wohl die meistbenutzte Vortragsform überhaupt. Jedoch wird das Potenzial dieser weitverbreiteten Methode nur selten vollständig ausgenutzt. Patrik Ferrarelli zeigt in seiner Präsentation das ästhetische Potenzial welche sich hinter einer klassischen Folie versteckt. Aufgrund seines Werdegangs setzt er den Fokus auf den gestalterischen Bereich, indem er Praxisbeispiele in die Einzelteile ihres Entstehungsprozesses aufgliedert und aufzeigt, was es dabei zu beachten gilt. Patrik Ferrarelli bringt ein grosses Knowhow im Bereich der Postergestaltung mit und zeigt, welche Bestandteile ein Herstellungsprozess von der ursprünglichen Idee bis zum endgültigen Projekt beinhaltet.",
+    "link": "",
+    "picture": "./8_grafikdesign.jpg"
+  }
+]

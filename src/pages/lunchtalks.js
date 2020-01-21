@@ -1,59 +1,63 @@
 import React from "react"
 import { Helmet } from "react-helmet"
+import Img from "gatsby-image"
+import { useLunchtalksQuery } from "../hooks/LunchtalksHook"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Grid, Typography } from "@material-ui/core"
-//images
-import braem from "../images/lunchtalks/marina_braem.jpg"
 
 function Lunchtalks() {
+  let data = useLunchtalksQuery()
   return (
     <>
       <Helmet>
         <meta charSet="utf-8"/>
         <title>Lunchtalks</title>
       </Helmet>
-      <DefaultLayout background="white" tag="Lunchtalks">
+      <DefaultLayout background="#ffffff" tag="Lunchtalks">
         <Header title="Lunchtalks"
                 subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
-        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
-        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
-        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
-        <ContentRow desc={createTalk1Desc()} content={createTalk1Content()}/>
+        {createContent(data)}
       </DefaultLayout>
     </>
   )
 }
 
-function createTalk1Desc() {
+function createContent(data) {
+  return data.edges.map(({ node }) => (
+      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node)}/>
+    ),
+  )
+}
+
+function createTalkDesc(rowData) {
   return (
     <div>
-      <Typography variant="body1"><i>Informationsgrafiken</i></Typography>
+      <Typography variant="body1"><i>{rowData.title}</i></Typography>
       <Typography variant="body1">
         <b>
-          Marina Bräm,<br/> 
-          Design Director, Tamedia AG
+          {rowData.name},<br/>
+          {rowData.company}
         </b>
-      </Typography> 
-      <Typography variant="body1"><i>Infografik und Visual Storytelling im Journalismus</i></Typography>
+      </Typography>
+      <Typography variant="body1"><i>{rowData.subtitle}</i></Typography>
     </div>
   )
 }
 
-function createTalk1Content() {
+function createTalkContent(rowData) {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="5" lg="5">
-        <img src={ braem } alt="Talk Bräm" width="100%"/>    
+        <Img fluid={rowData.picture.childImageSharp.fluid}/>
       </Grid>
       <Grid item xs="12" sm="6" md="7" lg="7">
         <Typography variant="body1">
-          Wie können Informationsgrafiken und Storytelling mit Fakten neue Erkenntnisse generieren, Einblicke oder Zusammenhänge aufzeigen, die ein Text nicht kann?
-          Wie ergänzen sich Text und Infografik im gemeinsamen Storytelling – visuell und inhaltlich? Marina Bräm zeigt Einblicke in den Redaktionsalltag mit Beispielen aus dem schnelllebigen Tagesgeschäft und aus langfristigen Projekten, die schnittstellenübergreifend entwickelt wurden.
+          {rowData.text}
           <br/>
-          > Link
+          <a href={rowData.link}>&gt; Link</a>
         </Typography>
       </Grid>
     </Grid>
