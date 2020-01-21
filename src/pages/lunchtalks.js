@@ -42,7 +42,7 @@ function createTalkDesc(rowData) {
           {rowData.company}
         </b>
       </Typography>
-      <Typography variant="body1"><i>{rowData.subtitle}</i></Typography>
+      <Typography variant="body2">{rowData.subtitle}</Typography>
     </div>
   )
 }

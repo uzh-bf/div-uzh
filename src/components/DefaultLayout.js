@@ -43,7 +43,7 @@ const theme = createMuiTheme({
       fontSize: "1.3em",
     },
     subtitle2: {
-      overflowWrap: "break-word"
+      overflowWrap: "break-word",
     },
     caption: {
       fontSize: "0.8em",
@@ -52,6 +52,10 @@ const theme = createMuiTheme({
     body1: {
       fontSize: "0.9em",
     }
+    ,
+    body2: {
+      fontSize: "1.1em",
+    },
   },
   overrides: {
     MuiTabs: {
