@@ -13,10 +13,10 @@ function PageFooter() {
     <Box paddingTop="80px" paddingBottom="80px">
       <Grid container justifyAlignment="flex-start" mx="auto" spacing="3" alignItems="flex-start" justify="center">
         <Grid item xs="12" sm="12" md="4" lg="6">
+          <Typography><b>Die Partner</b></Typography>
+          <br/>
           <Grid container spacing="3">
             <Grid item xs="12" sm="6" md="12" lg="6">
-              <Typography><b>Die Partner</b></Typography>
-              <br/>
               <a href="https://www.uzh.ch"><img src={uzh_logo} alt="UZH Logo" width="90%"/></a>
             </Grid>
             <Grid item xs="12" sm="6" md="12" lg="6">
