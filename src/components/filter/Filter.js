@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useState } from "react"
 import { makeStyles } from "@material-ui/core/styles"
 import { useMediaFilterQuery } from "../../hooks/MediaFilterHook"
 import { useToolsFilterQuery } from "../../hooks/ToolsFilterHook"
@@ -21,6 +21,7 @@ const useStyles = makeStyles(() => ({
 }))
 
 function Filter({ mediaFilter, toolsFilter, dispatch }) {
+  const [toggleFilter, setFilterToggle] = useState(true)
   const classes = useStyles()
 
   const mediaFilterSettings = useMediaFilterQuery()
@@ -34,7 +35,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildMediaTab(data) {
     return (
       <>
-        {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
+        {buildFilterTab(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
         <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
                   message="Oops... leider konnten wir kein passendes Medium für dich finden"/>
       </>
@@ -44,16 +45,28 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildToolsTab(data) {
     return (
       <>
-        {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
+        {buildFilterTab(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
         <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
                   message="Oops... leider konnten wir kein passendes Werkzeug für dich finden"/>
       </>
     )
   }
 
+  function buildFilterTab(classes, data, filter, setFilter) {
+    return (
+      <Box className={classes.root} marginBottom="1em">
+        {!toggleFilter ? buildFilterBox(classes, data, filter, setFilter) : null}
+        <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
+          width: "100%",
+          borderRadius: 0,
+        }}>{toggleFilter ? "Filter ausklappen" : "Filter einklappen"}</Button>
+      </Box>
+    )
+  }
+
   function buildFilterBox(classes, data, filter, setFilter) {
     return (
-      <Box className={classes.root} padding="1em" marginBottom="1em">
+      <Box padding="1em 1em 0em 1em">
         <Grid container justifyAlignment="flex-start" mx="auto" spacing="3">
           {
             getFilterColumns(
