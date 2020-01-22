@@ -1,4 +1,5 @@
 import React from "react"
+import { Link } from "gatsby"
 import { Box, Grid, Typography } from "@material-ui/core"
 import { pickColor } from "../../lib/colorPicker"
 
@@ -6,7 +7,10 @@ function Header(props) {
   let color = pickColor(props.title)
   let link = generateLink(props.link, color)
   return (
-    <Box marginBottom="4%">
+    <Box marginBottom="30px">
+      <Box marginBottom="25px">
+        {createBack()}
+      </Box>
       <Grid container mx="auto" spacing="3" alignItems="flex-end" justify="bottom">
         <Grid item xs="0" sm="0" md="3" lg="3">
           <a href={props.link} target="_blank" rel="noopener noreferrer"><Box style={{
@@ -36,6 +40,14 @@ function generateLink(link, color) {
     )
   }
   return ""
+}
+
+function createBack() {
+  return (
+    <Typography variant="subtitle1">
+      <Link to="./" style={{ fontSize: "1.7em", textDecoration: "none", color: "#000000" }}>&lt;</Link>
+    </Typography>
+  )
 }
 
 export default Header

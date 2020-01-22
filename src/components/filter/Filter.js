@@ -1,14 +1,17 @@
-import React, { useState } from "react"
+import React from "react"
 import { makeStyles } from "@material-ui/core/styles"
 import { useMediaFilterQuery } from "../../hooks/MediaFilterHook"
 import { useToolsFilterQuery } from "../../hooks/ToolsFilterHook"
 import { useToolsQuery } from "../../hooks/ToolsHook"
 import { useMediaQuery } from "../../hooks/MediaHook"
+import { connect } from "react-redux"
 
 import { Box, Grid } from "@material-ui/core"
 import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import OwnTabs from "./Tabs"
+
+import { addMedia, addTools } from "../../state/app"
 
 const useStyles = makeStyles(() => ({
   root: {
@@ -17,9 +20,7 @@ const useStyles = makeStyles(() => ({
   },
 }))
 
-function Filter () {
-  const [mediaFilter, setMediaFilter] = useState([])
-  const [toolsFilter, setToolsFilter] = useState([])
+function Filter({ mediaFilter, toolsFilter, dispatch }) {
   const classes = useStyles()
 
   const mediaFilterSettings = useMediaFilterQuery()
@@ -33,7 +34,7 @@ function Filter () {
   function buildMediaTab(data) {
     return (
       <>
-        {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => setMediaFilter(f))}
+        {buildFilterBox(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
         <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
                   message="Oops... leider konnten wir kein passendes Medium für dich finden"/>
       </>
@@ -43,7 +44,7 @@ function Filter () {
   function buildToolsTab(data) {
     return (
       <>
-        {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => setToolsFilter(f))}
+        {buildFilterBox(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
         <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
                   message="Oops... leider konnten wir kein passendes Werkzeug für dich finden"/>
       </>
@@ -86,5 +87,7 @@ function Filter () {
 }
 
 
-
-export default Filter;
+export default connect(state => ({
+  mediaFilter: state.app.mediaFilter,
+  toolsFilter: state.app.toolsFilter,
+}), null)(Filter)

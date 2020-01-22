@@ -23,7 +23,7 @@ function getCheckboxes(items, selected, add, remove) {
       columns.push(
         <tr key={name}>
           <td>
-            <Typography variant="caption"><Checkbox checked={selected.some(i => i === name)}
+            <Typography variant="caption"><Checkbox checked={selected ? selected.some(i => i === name) : false}
                                                     onChange={(e) => e.target.checked ? add(name) : remove(name)}/>{name}
             </Typography>
           </td>
