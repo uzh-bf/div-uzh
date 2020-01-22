@@ -6,7 +6,7 @@ import { useToolsQuery } from "../../hooks/ToolsHook"
 import { useMediaQuery } from "../../hooks/MediaHook"
 import { connect } from "react-redux"
 
-import { Box, Grid } from "@material-ui/core"
+import { Box, Button, Grid } from "@material-ui/core"
 import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import OwnTabs from "./Tabs"
@@ -70,6 +70,9 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
             )
           }
         </Grid>
+        <Box width="100%" align="right">
+          <Button onClick={() => setFilter([])}>Filter zurücksetzten</Button>
+        </Box>
       </Box>
     )
   }
