@@ -61,7 +61,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
         <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
           width: "100%",
           borderRadius: 0,
-        }}>{toggleFilter ? "Filter ausklappen" : "Filter einklappen"}</Button>
+        }}>{toggleFilter ? "Filter einklappen" : "Filter ausklappen"}</Button>
       </Box>
     )
   }
