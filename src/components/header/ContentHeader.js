@@ -44,9 +44,9 @@ function generateLink(link, color) {
 
 function createBack() {
   return (
-    <Typography variant="subtitle1">
-      <Link to="" style={{ fontSize: "1.7em", textDecoration: "none", color: "#000000" }}>&lt;</Link>
-    </Typography>
+    <Link to="/" style={{ fontSize: "1.7em", textDecoration: "none", color: "#000000" }}>
+      <Typography variant="subtitle1">&lt;</Typography>
+    </Link>
   )
 }
 
