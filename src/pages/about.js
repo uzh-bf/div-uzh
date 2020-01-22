@@ -185,7 +185,7 @@ function createBlock2() {
           jeder Visualisierungsform werden geeignete Tools vorgestellt. Der Werkzeugkasten ist unter folgendem Link zu
           finden:
           <br/>
-          <Link to="./">&gt; Link</Link>
+          <Link to="/">&gt; Link</Link>
         </Grid>
       </Grid>
     </Typography>
