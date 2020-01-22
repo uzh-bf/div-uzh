@@ -29,7 +29,7 @@ function TileGrid (props) {
 }
 
 function findData(filter, data, filterSettings) {
-  var result = data.edges.map(({ node }) => node)
+  let result = data.edges.map(({ node }) => node)
   if (filter.length > 0) {
     const postIndex = new JsSearch.Search("name")
     filterSettings.edges.forEach(({ node }) => postIndex.addIndex([node.ref]))

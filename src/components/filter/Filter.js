@@ -57,6 +57,7 @@ function Filter () {
           {
             getFilterColumns(
               data,
+              filter,
               text => {
                 let filterCopy = [...filter]
                 filterCopy.push(text)
@@ -72,11 +73,12 @@ function Filter () {
     )
   }
 
-  function getFilterColumns(data, add, remove) {
+  function getFilterColumns(data, selectedData, add, remove) {
     const columns = []
     data.edges.forEach(({ node }) =>
       columns.push(<Grid item xs="12" sm="6" md="4" lg="3">
-        <Column key={node.title} title={node.title} items={node.items} add={add} remove={remove}/>
+        <Column key={node.title} title={node.title} items={node.items} add={add} remove={remove}
+                selected={selectedData}/>
       </Grid>),
     )
     return columns

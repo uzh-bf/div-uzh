@@ -3,27 +3,28 @@ import Checkbox from "@material-ui/core/Checkbox"
 import Typography from "@material-ui/core/Typography"
 
 function Column(props) {
-  const title = props.title
-  const items = props.items
+  let title = props.title
+  let items = props.items
   return (
     <table>
       <tbody>
       <tr>
         <Typography variant="h5">{title}</Typography>
       </tr>
-      {getCheckboxes(items, props.add, props.remove)}
+      {getCheckboxes(items, props.selected, props.add, props.remove)}
       </tbody>
     </table>
   )
 }
 
-function getCheckboxes(items, add, remove) {
-  const columns = []
+function getCheckboxes(items, selected, add, remove) {
+  let columns = []
   items.forEach(name => {
       columns.push(
         <tr key={name}>
           <td>
-            <Typography variant="caption"><Checkbox onChange={(e) => e.target.checked ? add(name) : remove(name)}/>{name}
+            <Typography variant="caption"><Checkbox checked={selected.some(i => i === name)}
+                                                    onChange={(e) => e.target.checked ? add(name) : remove(name)}/>{name}
             </Typography>
           </td>
         </tr>)
