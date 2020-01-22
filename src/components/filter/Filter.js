@@ -6,7 +6,7 @@ import { useToolsQuery } from "../../hooks/ToolsHook"
 import { useMediaQuery } from "../../hooks/MediaHook"
 import { connect } from "react-redux"
 
-import { Box, Button, Grid } from "@material-ui/core"
+import { Box, Button, Collapse, Grid } from "@material-ui/core"
 import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import OwnTabs from "./Tabs"
@@ -55,7 +55,9 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildFilterTab(classes, data, filter, setFilter) {
     return (
       <Box className={classes.root} marginBottom="1em">
-        {!toggleFilter ? buildFilterBox(classes, data, filter, setFilter) : null}
+        <Collapse in={toggleFilter}>
+          {buildFilterBox(classes, data, filter, setFilter)}
+        </Collapse>
         <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
           width: "100%",
           borderRadius: 0,
