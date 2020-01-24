@@ -42,9 +42,11 @@ function PageFooter() {
         <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Der Aufbau</b></Typography>
           <br/>
-          <Link to="/"><Typography>{"Werkzeugkasten"}</Typography></Link>
-          <Link to="/lunchtalks"><Typography>{"Lunchtalks"}</Typography></Link>
-          <Link to="/about"><Typography>{"Über div"}</Typography></Link>
+          <Link style={{ color: "#F088A5", textDecoration: "none" }}
+                to="/"><Typography><b>&gt;</b> Werkzeugkasten</Typography></Link>
+          <Link style={{ color: "#F088A5", textDecoration: "none" }} to="/lunchtalks"><Typography><b>&gt;</b> Lunchtalks</Typography></Link>
+          <Link style={{ color: "#F088A5", textDecoration: "none" }} to="/about"><Typography><b>&gt;</b> Über
+            div</Typography></Link>
         </Grid>
       </Grid>  
     </Box>
