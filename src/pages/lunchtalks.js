@@ -57,7 +57,7 @@ function createTalkContent(rowData) {
         <Typography variant="body1">
           {rowData.text}
           <br/>
-          <a href={rowData.link}>&gt; Link</a>
+          <a href={rowData.link} rel="noopener noreferrer" target="_blank">&gt; Link</a>
         </Typography>
       </Grid>
     </Grid>
