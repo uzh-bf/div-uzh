@@ -2,6 +2,7 @@ import React from "react"
 import { Link } from "gatsby"
 import { Box, Grid, Typography } from "@material-ui/core"
 import { pickColor } from "../../lib/colorPicker"
+import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 
 function Header(props) {
   let color = pickColor(props.title)
@@ -9,7 +10,7 @@ function Header(props) {
   return (
     <Box marginBottom="30px">
       <Box marginBottom="25px">
-        {createBack()}
+        {useMobileSizeCheck() ? null : createBack()}
       </Box>
       <Grid container mx="auto" spacing="3" alignItems="flex-end" justify="bottom">
         <Grid item xs="0" sm="0" md="3" lg="3">
