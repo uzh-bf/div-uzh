@@ -5,9 +5,12 @@ import { Link } from "gatsby"
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
 import ContentRow from "../components/ContentRow"
+import { pickColor } from "../lib/colorPicker"
 import { Grid, Typography } from "@material-ui/core"
 
 function About() {
+  let title = "Über das Projekt"
+  let color = pickColor(title)
   return (
     <>
       <Helmet>
@@ -15,10 +18,10 @@ function About() {
         <title>Über div</title>
       </Helmet>
       <DefaultLayout background="#FFFFFF" tag="Über div">
-        <Header title="Über das Projekt" subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
+        <Header title={title} subtitle="Digitale Visualisierung zur Verbesserung der Hochschullehre"/>
         <ContentRow desc={createProjectDesc()} content={createProjectContent()}/>
-        <ContentRow desc={createBuildingblocksDesc()} content={createBuildingblocksContent()}/>
-        <ContentRow desc={createTCDesc()} content={createTCContent()}/>
+        <ContentRow desc={createBuildingblocksDesc()} content={createBuildingblocksContent(color)}/>
+        <ContentRow desc={createTCDesc()} content={createTCContent(color)}/>
         <ContentRow desc={createTeamDesc()} content={createTeamContent()}/>
       </DefaultLayout>
     </>
@@ -48,14 +51,14 @@ function createBuildingblocksDesc() {
   )
 }
 
-function createBuildingblocksContent() {
+function createBuildingblocksContent(color) {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="4" lg="4">
-        {createBlock1()}
+        {createBlock1(color)}
       </Grid>
       <Grid item xs="12" sm="6" md="4" lg="4">
-        {createBlock2()}
+        {createBlock2(color)}
       </Grid>
       <Grid item xs="12" sm="6" md="4" lg="4">
         {createBlock3()}
@@ -70,7 +73,7 @@ function createTCDesc() {
   )
 }
 
-function createTCContent() {
+function createTCContent(color) {
   return (
     <Typography variant="body1">
       Innerhalb des Instituts für Banking und Finance der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
@@ -86,7 +89,8 @@ function createTCContent() {
       <br/>
       Neben der Betreuung diverser Vorlesungen führt das TC immer wieder innovative Projekte im Bereich der
       Hochschullehre durch. So entwickelte das TC unter anderem den Klicker (<a
-      href="https://www.klicker.uzh.ch">www.klicker.uzh.ch</a>) sowie einen Massive Open Online Course (“Das liebe Geld
+      href="https://www.klicker.uzh.ch" style={{ color: color, textDecoration: "none" }}>www.klicker.uzh.ch</a>) sowie
+      einen Massive Open Online Course (“Das liebe Geld
       - Finance im Alltag” auf Coursera). Das Projekt «Digitale Visualisierung zur Verbesserung der Hochschullehre» ist
       ein weiterer Schritt zur Förderung der Lehre innerhalb des Instituts und darüber hinaus.
       <br/>
@@ -151,7 +155,7 @@ function createTeamContent() {
   )
 }
 
-function createBlock1() {
+function createBlock1(color) {
   return (
     <Typography variant="body1">
       <Grid container spacing="2">
@@ -164,14 +168,15 @@ function createBlock1() {
           (z.B. in eLearning-Kursen) und in der Forschungs­kommunikation einsetzt werden können. Die Videos sind unter
           folgendem Link zu finden:
           <br/>
-          <Link to="./lunchtalks">&gt; Link</Link>
+          <Link style={{ color: color, textDecoration: "none", fontSize: "1.2em" }}
+                to="./lunchtalks"><b>&gt;</b> Link</Link>
         </Grid>
       </Grid>
     </Typography>
   )
 }
 
-function createBlock2() {
+function createBlock2(color) {
   return (
     <Typography variant="body1">
       <Grid container spacing="2">
@@ -185,7 +190,7 @@ function createBlock2() {
           jeder Visualisierungsform werden geeignete Tools vorgestellt. Der Werkzeugkasten ist unter folgendem Link zu
           finden:
           <br/>
-          <Link to="/">&gt; Link</Link>
+          <Link style={{ color: color, textDecoration: "none", fontSize: "1.2em" }} to="/"><b>&gt;</b> Link</Link>
         </Grid>
       </Grid>
     </Typography>
