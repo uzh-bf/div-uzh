@@ -2,6 +2,7 @@ import React from "react"
 import { Helmet } from "react-helmet"
 import Img from "gatsby-image"
 import { useLunchtalksQuery } from "../hooks/LunchtalksHook"
+import { pickColor } from "../lib/colorPicker"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
@@ -10,6 +11,7 @@ import { Grid, Typography } from "@material-ui/core"
 
 function Lunchtalks() {
   let data = useLunchtalksQuery()
+  let title = "Lunchtalks"
   return (
     <>
       <Helmet>
@@ -17,17 +19,17 @@ function Lunchtalks() {
         <title>Lunchtalks</title>
       </Helmet>
       <DefaultLayout background="#ffffff" tag="Lunchtalks">
-        <Header title="Lunchtalks"
+        <Header title={title}
                 subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
-        {createContent(data)}
+        {createContent(data, title)}
       </DefaultLayout>
     </>
   )
 }
 
-function createContent(data) {
+function createContent(data, title) {
   return data.edges.map(({ node }) => (
-      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node)}/>
+      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node, pickColor(title))}/>
     ),
   )
 }
@@ -47,7 +49,7 @@ function createTalkDesc(rowData) {
   )
 }
 
-function createTalkContent(rowData) {
+function createTalkContent(rowData, color) {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="5" lg="5">
@@ -57,7 +59,8 @@ function createTalkContent(rowData) {
         <Typography variant="body1">
           {rowData.text}
           <br/>
-          <a href={rowData.link} rel="noopener noreferrer" target="_blank">&gt; Link</a>
+          <a href={rowData.link} rel="noopener noreferrer" target="_blank"
+             style={{ color: color, textDecoration: "none", fontSize: "1.2em" }}>&gt; Link</a>
         </Typography>
       </Grid>
     </Grid>
