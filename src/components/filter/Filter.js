@@ -6,6 +6,9 @@ import { useToolsQuery } from "../../hooks/ToolsHook"
 import { useMediaQuery } from "../../hooks/MediaHook"
 import { connect } from "react-redux"
 
+import ClearOutlinedIcon from "@material-ui/icons/ClearOutlined"
+import ExpandLessOutlinedIcon from "@material-ui/icons/ExpandLessOutlined"
+import ExpandMoreOutlinedIcon from "@material-ui/icons/ExpandMoreOutlined"
 import { Box, Button, Collapse, Grid } from "@material-ui/core"
 import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
@@ -61,14 +64,19 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
         <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
           width: "100%",
           borderRadius: 0,
-        }}>{toggleFilter ? "Filter einklappen" : "Filter ausklappen"}</Button>
+        }}>{toggleFilter ? <ExpandLessOutlinedIcon fontSize="large"/> :
+          <ExpandMoreOutlinedIcon fontSize="large"/>}</Button>
       </Box>
     )
   }
 
   function buildFilterBox(classes, data, filter, setFilter) {
     return (
-      <Box padding="1em 1em 0em 1em">
+      <Box padding="1em 1em 1em 1em">
+        <Box width="100%" align="right">
+          <Button disabled={filter.length < 1} onClick={() => setFilter([])}><ClearOutlinedIcon
+            style={{ marginRight: "10px" }}/> Filter löschen</Button>
+        </Box>
         <Grid container justifyAlignment="flex-start" mx="auto" spacing="3">
           {
             getFilterColumns(
@@ -85,9 +93,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
             )
           }
         </Grid>
-        <Box width="100%" align="right">
-          <Button onClick={() => setFilter([])}>Filter zurücksetzten</Button>
-        </Box>
+
       </Box>
     )
   }

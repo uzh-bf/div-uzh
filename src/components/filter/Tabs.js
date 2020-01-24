@@ -1,22 +1,23 @@
 import React from "react"
 import { Box, Button } from "@material-ui/core"
+import { connect } from "react-redux"
 
-function OwnTabs(props) {
-  const [currentTab, setCurrentTab] = React.useState("Medien")
+import { setSelectedTab } from "../../state/app"
+
+function OwnTabs({ selectedTab, dispatch, tabs }) {
   const handleOnClick = (tab) => event => {
     if (event.type === "keydown" && (event.key === "Tab" || event.key === "Shift")) {
       return
     }
-    setCurrentTab(tab)
+    dispatch(setSelectedTab(tab))
   }
 
-  let tabs = props.tabs
   return (
     <>
       <Box display="flex">
         {createTabHeads(tabs)}
       </Box>
-      {tabs[currentTab]}
+      {tabs[selectedTab]}
     </>
   )
 
@@ -24,7 +25,7 @@ function OwnTabs(props) {
     return Object.keys(tabs).map(name => {
         let nameString = name.toString()
         return (
-          <Box style={nameString === currentTab ? { background: "white" } : { background: "#F088A5" }} flex="1">
+          <Box style={nameString === selectedTab ? { background: "white" } : { background: "#F088A5" }} flex="1">
             <Button
               style={{
                 justifyContent: "left",
@@ -43,4 +44,6 @@ function OwnTabs(props) {
   }
 }
 
-export default OwnTabs
+export default connect(state => ({
+  selectedTab: state.app.selectedTab,
+}), null)(OwnTabs)
