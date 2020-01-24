@@ -38,13 +38,13 @@ function createTalkDesc(rowData) {
   return (
     <div>
       <Typography variant="body1"><i>{rowData.title}</i></Typography>
+      <Typography variant="body2">{rowData.subtitle}</Typography>
       <Typography variant="body1">
         <b>
           {rowData.name},<br/>
           {rowData.company}
         </b>
       </Typography>
-      <Typography variant="body2">{rowData.subtitle}</Typography>
     </div>
   )
 }

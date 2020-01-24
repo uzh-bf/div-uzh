@@ -54,7 +54,7 @@ const theme = createMuiTheme({
     }
     ,
     body2: {
-      fontSize: "1.1em",
+      fontSize: "1.3em",
     },
   },
   overrides: {
