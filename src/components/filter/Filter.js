@@ -40,7 +40,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
       <>
         {buildFilterTab(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
         <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
-                  message="Oops... leider konnten wir kein passendes Medium für dich finden"/>
+                  message="Oops... leider konnten wir kein passendes Medium für dich finden!"/>
       </>
     )
   }
@@ -50,7 +50,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
       <>
         {buildFilterTab(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
         <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
-                  message="Oops... leider konnten wir kein passendes Werkzeug für dich finden"/>
+                  message="Oops... leider konnten wir kein passendes Werkzeug für dich finden!"/>
       </>
     )
   }
