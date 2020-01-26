@@ -63,7 +63,7 @@ function createTalkContent(rowData, color) {
           <br/>
         </Typography>
         <Box display="flex">
-          <Box flexGrow={1}/> TODO:
+          <Box flexGrow={1}/>
           <Typography variant="subtitle1">
             <a href={rowData.link} rel="noopener noreferrer" target="_blank"
                style={{ color: color, textDecoration: "none" }}>&gt; Link zum Video</a>
