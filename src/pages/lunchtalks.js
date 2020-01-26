@@ -7,7 +7,7 @@ import { pickColor } from "../lib/colorPicker"
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
-import { Grid, Typography } from "@material-ui/core"
+import { Box, Grid, Typography } from "@material-ui/core"
 
 function Lunchtalks() {
   let data = useLunchtalksQuery()
@@ -53,15 +53,23 @@ function createTalkContent(rowData, color) {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="5" lg="5">
-        <Img fluid={rowData.picture.childImageSharp.fluid}/>
+        <a href={rowData.link} rel="noopener noreferrer" target="_blank">
+          <Img fluid={rowData.picture.childImageSharp.fluid}/>
+        </a>
       </Grid>
       <Grid item xs="12" sm="6" md="7" lg="7">
         <Typography variant="body1">
           {rowData.text}
           <br/>
-          <a href={rowData.link} rel="noopener noreferrer" target="_blank"
-             style={{ color: color, textDecoration: "none", fontSize: "1.2em" }}>&gt; Link</a>
         </Typography>
+        <Box display="flex">
+          <Box flexGrow={1}/> TODO:
+          <Typography variant="subtitle1">
+            <a href={rowData.link} rel="noopener noreferrer" target="_blank"
+               style={{ color: color, textDecoration: "none" }}>&gt; Link zum Video</a>
+          </Typography>
+        </Box>
+
       </Grid>
     </Grid>
   )

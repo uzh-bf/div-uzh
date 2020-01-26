@@ -7,9 +7,12 @@ import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
+import { pickColor } from "../lib/colorPicker"
+import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
 
 function Media({ data }) {
   let media = data.allSitePage.edges[0].node.context
+  let link = generateLink(media.link, pickColor(media.name))
   let { node } = data.screenshot.edges.find(({ node }) => node.name === media.name)
 
   return (
@@ -20,7 +23,7 @@ function Media({ data }) {
       </Helmet>
       <DefaultLayout background="white" tag="Medien">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
-        <ContentRow desc={createDescription(media)} content={createContent(media, node)}/>
+        <ContentRow desc={createDescription(media)} content={createContent(media, node, link, useMobileSizeCheck())}/>
       </DefaultLayout>
     </>
   )
@@ -38,13 +41,14 @@ function createDescription(media) {
   )
 }
 
-function createContent(media, { screenshot }) {
+function createContent(media, { screenshot }, link, isMobile) {
   return (
     <div>
-      <Box>
+      <Box marginBottom="10px">
         <Typography variant="body1">{media.desclong}</Typography>
       </Box>
-      <Box marginTop="8px">
+      {alignLink(link, isMobile)}
+      <Box marginTop="40px">
         <Img fluid={screenshot.childImageSharp.fluid}/>
       </Box>
     </div>
@@ -59,6 +63,24 @@ function createDetail(name, value) {
       <br/>
     </Box>
   )
+}
+
+function generateLink(link, color) {
+  return (
+    <Typography variant="subtitle1">
+      <a href={link} target="_blank" rel="noopener noreferrer"
+         style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zum Tool</a>
+    </Typography>
+  )
+}
+
+function alignLink(link, isMobile) {
+  return !isMobile ? (
+      <Box display="flex">
+        <Box flexGrow={1}/>
+        {link}
+      </Box>)
+    : link
 }
 
 export default Media
