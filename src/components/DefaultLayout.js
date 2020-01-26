@@ -87,11 +87,11 @@ function DefaultLayout({children, background, tag}) {
           </Box>
           <Box style={{ background: background }} flexGrow="1" marginTop="60px">
             <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}
-                 marginTop="20px" marginBottom="20px">
+                 marginTop="20px" marginBottom="150px">
               {children}
             </Box>
           </Box>
-          <Box style={{ background: "white" }}>
+          <Box style={{ background: "white" }} marginTop="20px">
             <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}>
               <PageFooter/>
             </Box>
