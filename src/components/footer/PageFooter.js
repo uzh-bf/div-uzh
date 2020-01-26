@@ -35,7 +35,7 @@ function PageFooter() {
         <Grid item xs="12" sm="6" md="4" lg="3">
           <Typography><b>Das Projekt</b></Typography>
           <br/>
-          <Typography>Das Projekt Digitale Visualisierung zur Verbesserung der Hochschullehre wurde durch das UZH
+          <Typography>Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das UZH
             Institut für Banking und Finance (IBF) durchgeführt. Swissuniversities hat das Projekt
             mitfinanziert.</Typography>
         </Grid>
