@@ -63,6 +63,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
         </Collapse>
         <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
           width: "100%",
+          height: "30px",
           borderRadius: 0,
         }}>{toggleFilter ? <ExpandLessOutlinedIcon fontSize="large"/> :
           <ExpandMoreOutlinedIcon fontSize="large"/>}</Button>
