@@ -18,7 +18,7 @@
       "Video",
       "PDF",
       "PowerPoint",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -86,7 +86,7 @@
     ],
     "output": [
       "Video",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -322,7 +322,7 @@
     "output": [
       "Bild",
       "PDF",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -357,7 +357,7 @@
     "output": [
       "Bild",
       "PDF",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -392,7 +392,7 @@
     "output": [
       "Bild",
       "PDF",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -893,7 +893,7 @@
       "Bild",
       "PDF",
       "Code",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -998,7 +998,7 @@
     "output": [
       "Bild",
       "Code",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -1096,7 +1096,7 @@
     "output": [
       "PDF",
       "PowerPoint",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -1197,7 +1197,7 @@
       "PDF",
       "PowerPoint",
       "Code",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -1237,7 +1237,7 @@
       "Video",
       "PDF",
       "Code",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
@@ -1275,7 +1275,7 @@
       "Video",
       "PDF",
       "Code",
-      "Website / iFrame to Embed"
+      "Website / iframe to embed"
     ],
     "mediatype": [],
     "style": [],
