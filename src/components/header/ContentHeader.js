@@ -12,11 +12,9 @@ function Header(props) {
         <Grid item xs="0" sm="0" md="3" lg="3">
           <Box style={{
             background: color,
-            width: "60%",
-            paddingTop: "60%",
-            marginLeft: "40%",
+            width: "100%",
+            paddingTop: "100%",
             position: "relative",
-
           }}/>
         </Grid>
         <Grid item xs="12" sm="12" md="9" lg="9">

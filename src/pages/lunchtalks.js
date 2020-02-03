@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet"
 import Img from "gatsby-image"
 import { useLunchtalksQuery } from "../hooks/LunchtalksHook"
 import { pickColor } from "../lib/colorPicker"
+import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
@@ -11,6 +12,7 @@ import { Box, Grid, Typography } from "@material-ui/core"
 
 function Lunchtalks() {
   let data = useLunchtalksQuery()
+  let isMobile = useMobileSizeCheck()
   let title = "Lunchtalks"
   return (
     <>
@@ -21,15 +23,15 @@ function Lunchtalks() {
       <DefaultLayout background="#ffffff" tag="Lunchtalks">
         <Header title={title}
                 subtitle="Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"/>
-        {createContent(data, title)}
+        {createContent(data, title, isMobile)}
       </DefaultLayout>
     </>
   )
 }
 
-function createContent(data, title) {
+function createContent(data, title, isMobile) {
   return data.edges.map(({ node }) => (
-      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node, pickColor(title))}/>
+      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node, pickColor(title), isMobile)}/>
     ),
   )
 }
@@ -49,7 +51,7 @@ function createTalkDesc(rowData) {
   )
 }
 
-function createTalkContent(rowData, color) {
+function createTalkContent(rowData, color, isMobile) {
   return (
     <Grid container justifyAlignment="flex-start" spacing="3">
       <Grid item xs="12" sm="6" md="5" lg="5">
@@ -62,17 +64,28 @@ function createTalkContent(rowData, color) {
           {rowData.text}
           <br/>
         </Typography>
-        <Box display="flex">
-          <Box flexGrow={1}/>
-          <Typography variant="subtitle1">
-            <a href={rowData.link} rel="noopener noreferrer" target="_blank"
-               style={{ color: color, textDecoration: "none" }}>&gt; Link zum Video</a>
-          </Typography>
-        </Box>
-
+        {alignLink(generateLink(rowData.link, color), isMobile)}
       </Grid>
     </Grid>
   )
+}
+
+function generateLink(link, color) {
+  return (
+    <Typography variant="subtitle1">
+      <a href={link} target="_blank" rel="noopener noreferrer"
+         style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zum Video</a>
+    </Typography>
+  )
+}
+
+function alignLink(link, isMobile) {
+  return !isMobile ? (
+      <Box display="flex">
+        <Box flexGrow={1}/>
+        {link}
+      </Box>)
+    : link
 }
 
 export default Lunchtalks

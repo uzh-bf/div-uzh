@@ -82,17 +82,17 @@ function DefaultLayout({children, background, tag}) {
     <NoSsr>
       <ThemeProvider theme={theme}>
         <Box flexDirection="column" display="flex" height="100%">
-          <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}>
+          <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1260px" }}>
             <PageHeader tag={tag}/>
           </Box>
           <Box style={{ background: background }} flexGrow="1" marginTop="60px">
-            <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}
+            <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1260px" }}
                  marginTop="20px" marginBottom="150px">
               {children}
             </Box>
           </Box>
           <Box style={{ background: "white" }} marginTop="20px">
-            <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1280px" }}>
+            <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1260px" }}>
               <PageFooter/>
             </Box>
           </Box>
