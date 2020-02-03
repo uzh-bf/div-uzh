@@ -24,7 +24,7 @@ const useStyles = makeStyles(() => ({
 }))
 
 function Filter({ mediaFilter, toolsFilter, dispatch }) {
-  const [toggleFilter, setFilterToggle] = useState(true)
+  const [expandFilter, setExpandFilter] = useState(true)
   const classes = useStyles()
 
   const mediaFilterSettings = useMediaFilterQuery()
@@ -32,7 +32,8 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
 
   //Achtung die Namen der Variabeln "Media" und "Werkzeuge" werden direkt im UI verwendet!
   return (
-    <OwnTabs tabs={{ Medien: buildMediaTab(useMediaQuery()), Werkzeuge: buildToolsTab(useToolsQuery()) }}/>
+    <OwnTabs tabs={{ Medien: buildMediaTab(useMediaQuery()), Werkzeuge: buildToolsTab(useToolsQuery()) }}
+             expand={() => showFilter()}/>
   )
 
   function buildMediaTab(data) {
@@ -58,14 +59,14 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildFilterTab(classes, data, filter, setFilter) {
     return (
       <Box className={classes.root} marginBottom="1em">
-        <Collapse in={toggleFilter}>
+        <Collapse in={expandFilter}>
           {buildFilterBox(classes, data, filter, setFilter)}
         </Collapse>
-        <Button onClick={() => setFilterToggle(!toggleFilter)} style={{
+        <Button onClick={() => setExpandFilter(!expandFilter)} style={{
           width: "100%",
           height: "30px",
           borderRadius: 0,
-        }}>{toggleFilter ? <ExpandLessOutlinedIcon fontSize="large"/> :
+        }}>{expandFilter ? <ExpandLessOutlinedIcon fontSize="large"/> :
           <ExpandMoreOutlinedIcon fontSize="large"/>}</Button>
       </Box>
     )
@@ -97,6 +98,12 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
 
       </Box>
     )
+  }
+
+  function showFilter() {
+    if (!expandFilter) { //don't want to trigger a re-render, might not be necessary
+      setExpandFilter(true)
+    }
   }
 
   function getFilterColumns(data, selectedData, add, remove) {

@@ -4,12 +4,13 @@ import { connect } from "react-redux"
 
 import { setSelectedTab } from "../../state/app"
 
-function OwnTabs({ selectedTab, dispatch, tabs }) {
+function OwnTabs({ selectedTab, dispatch, tabs, expand }) {
   const handleOnClick = (tab) => event => {
     if (event.type === "keydown" && (event.key === "Tab" || event.key === "Shift")) {
       return
     }
     dispatch(setSelectedTab(tab))
+    expand()
   }
 
   return (
