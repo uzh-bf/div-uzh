@@ -69,7 +69,7 @@ function generateLink(link, color) {
   return (
     <Typography variant="subtitle1">
       <a href={link} target="_blank" rel="noopener noreferrer"
-         style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zum Tool</a>
+         style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</a>
     </Typography>
   )
 }
