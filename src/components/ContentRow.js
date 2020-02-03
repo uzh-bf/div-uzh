@@ -1,6 +1,8 @@
 import React from "react"
 import { Box, Grid } from "@material-ui/core"
 import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
+import Hyphenated from "react-hyphen"
+import de from "hyphenated-de"
 
 function ContentRow(props) {
   return (
@@ -12,7 +14,9 @@ function ContentRow(props) {
           </Box>
         </Grid>
         <Grid item xs="12" sm="12" md="9" lg="9">
-          {props.content}
+          <Hyphenated language={de}>
+            {props.content}
+          </Hyphenated>
         </Grid>
       </Grid>
     </Box>
