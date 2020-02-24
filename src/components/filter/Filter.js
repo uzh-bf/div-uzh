@@ -66,8 +66,8 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
           width: "100%",
           height: "30px",
           borderRadius: 0,
-        }}>{expandFilter ? <ExpandLessOutlinedIcon fontSize="large"/> :
-          <ExpandMoreOutlinedIcon fontSize="large"/>}</Button>
+        }}>{expandFilter ? <ExpandLessOutlinedIcon/> :
+          <ExpandMoreOutlinedIcon/>}</Button>
       </Box>
     )
   }
