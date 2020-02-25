@@ -1,10 +1,29 @@
-deploy:
-  stage: deploy
+stages:
+  - build
+  - deloy
+
+build:
+  image: node:latest
+  # This folder is cached between builds
+  # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
+  cache:
+    paths:
+      - node_modules/
+  script:
+    - npm install
+    - ./node_modules/.bin/gatsby build --prefix-paths
+  artifacts:
+    paths:
+      - public
   only:
     - master
-    deploy:
 
-  before_script:
-    - apt-get update -qq &amp;&amp; apt-get install -y -qq lftp
+deploy:
+  stage: deploy
   script:
-    - lftp -e "set ssl:verify-certificate no; open $HOST; user $USERNAME $PASSWORD; mirror -Rv .public/ test/ --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/; bye"
+    - apt-get update -qq &amp;&amp; apt-get install -y -qq lftp
+    - lftp -e "set ssl:verify-certificate no; open $HOST; user $USERNAME $PASSWORD; mirror -Rev .public/ div/public_html/static/ --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/; bye"
+  only:
+    - master
+
+

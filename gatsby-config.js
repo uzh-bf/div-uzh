@@ -6,6 +6,7 @@
 const path = require(`path`)
 
 module.exports = {
+  pathPrefix: `/div`,
   plugins: [
     {
       resolve: `gatsby-source-filesystem`,
