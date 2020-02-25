@@ -44,8 +44,6 @@ module.exports = {
       resolve: "gatsby-plugin-htaccess",
       options: {
         https: true,
-        www: false,
-        host: "div.uzh.ch",
       },
     },
   ]

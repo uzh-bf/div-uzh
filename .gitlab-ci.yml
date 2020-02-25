@@ -13,7 +13,7 @@ build:
   script:
     - npm install
     - ./node_modules/.bin/gatsby build
-    - lftp -e "set sftp:auto-confirm yes; mirror -X .* -X .*/ --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
+    - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
   only:
     - master
 
