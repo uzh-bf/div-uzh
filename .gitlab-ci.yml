@@ -3,7 +3,7 @@ stages:
 
 build:
   stage: build
-  image: node:latest
+  image: devops/docker-runner-node-alpine:latest
   # This folder is cached between builds
   # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
   cache:
@@ -14,7 +14,7 @@ build:
     - apt-get update -qq
     - apt-get install -y -qq lftp
     - ./node_modules/.bin/gatsby build
-    - lftp -e "set ssl:verify-certificate no; open $HOST; user $USERNAME $PASSWORD; mirror -X .* -X .*/ --reverse --verbose --delete public/ div/public_html/static/; bye"
+    - lftp -e "set sftp:auto-confirm yes; mirror -X .* -X .*/ --reverse --verbose --delete public/ div/public_html/static/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
   only:
     - master
 
