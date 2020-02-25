@@ -1,8 +1,9 @@
 stages:
   - build
-  - deloy
+  - deploy
 
 build:
+  stage: build
   image: node:latest
   # This folder is cached between builds
   # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
