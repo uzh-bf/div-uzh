@@ -1,6 +1,5 @@
 stages:
   - build
-  - deploy
 
 build:
   stage: build
@@ -12,17 +11,8 @@ build:
       - node_modules/
   script:
     - npm install
-    - ./node_modules/.bin/gatsby build --prefix-paths
-  artifacts:
-    paths:
-      - public
-  only:
-    - master
-
-deploy:
-  stage: deploy
-  script:
     - apt-get update -qq &amp;&amp; apt-get install -y -qq lftp
+    - ./node_modules/.bin/gatsby build
     - lftp -e "set ssl:verify-certificate no; open $HOST; user $USERNAME $PASSWORD; mirror -Rev .public/ div/public_html/static/ --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/; bye"
   only:
     - master
