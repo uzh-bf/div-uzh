@@ -33,7 +33,7 @@ function createDescription(tool) {
   return (
     <div>
       {createDetail("Komplexität", tool.complexity)}
-      {createDetail("Platform", tool.plattform.join(", "))}
+      {createDetail("Plattform", tool.plattform.join(", "))}
       {createDetail("Kosten", tool.pricing)}
       {createDetail("Interaktiver Output", tool.interactive)}
       {createDetail("Hochschullizenz", tool.licenceuni)}

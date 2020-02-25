@@ -40,5 +40,13 @@ module.exports = {
     `gatsby-plugin-react-helmet`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
+    {
+      resolve: "gatsby-plugin-htaccess",
+      options: {
+        https: true,
+        www: false,
+        host: "div.uzh.ch",
+      },
+    },
   ]
 }
