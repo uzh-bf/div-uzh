@@ -11,7 +11,8 @@ build:
       - node_modules/
   script:
     - npm install
-    - apt-get update -qq &amp;&amp; apt-get install -y -qq lftp
+    - apt-get update -qq
+    - apt-get install -y -qq lftp
     - ./node_modules/.bin/gatsby build
     - lftp -e "set ssl:verify-certificate no; open $HOST; user $USERNAME $PASSWORD; mirror -Rev .public/ div/public_html/static/ --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/; bye"
   only:
