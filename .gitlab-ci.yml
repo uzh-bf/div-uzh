@@ -3,7 +3,7 @@ stages:
 
 build:
   stage: build
-  image: devops/docker-runner-node-alpine:latest
+  image: cr.gitlab.uzh.ch/uzh-bf/devops/docker-runner-node-alpine:docker-19.03.3-node-12
   # This folder is cached between builds
   # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
   cache:
