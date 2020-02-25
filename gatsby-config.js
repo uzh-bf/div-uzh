@@ -6,6 +6,12 @@
 const path = require(`path`)
 
 module.exports = {
+  siteMetadata: {
+    title: `Digitale Visualisierung`,
+    description: ``,
+    author: `Dimitri Kohler`,
+    siteUrl: `https://www.div.uzh.ch`,
+  },
   plugins: [
     {
       resolve: `gatsby-source-filesystem`,
@@ -40,12 +46,5 @@ module.exports = {
     `gatsby-plugin-react-helmet`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    {
-      resolve: "gatsby-plugin-htaccess",
-      options: {
-        https: true,
-        host: "www.div.uzh.ch",
-      },
-    },
   ]
 }
