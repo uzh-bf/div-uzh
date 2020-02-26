@@ -47,6 +47,8 @@ function PageFooter() {
           <Link style={{ color: "#F088A5", textDecoration: "none" }} to="/lunchtalks"><Typography><b>&gt;</b> Lunchtalks</Typography></Link>
           <Link style={{ color: "#F088A5", textDecoration: "none" }} to="/about"><Typography><b>&gt;</b> Über
             div</Typography></Link>
+          <Link style={{ color: "#F088A5", textDecoration: "none" }}
+                to="/impressum"><Typography><b>&gt;</b> Impressum</Typography></Link>
         </Grid>
       </Grid>  
     </Box>
