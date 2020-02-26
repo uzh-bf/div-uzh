@@ -1,664 +1,661 @@
 [
   {
-    "name": "Unsplash",
-    "descshort": "Plattform f\u00fcr lizenzfreie Fotos",
+    "selection": "Gross",
+    "pricing": "Alle Bilder kostenlos",
     "desclong": "Unsplash ist eine Plattform mit \u00fcber einer Million Fotos unter der Unsplash-Lizenz. Die Unsplash-Lizenz erlaubt die freie Weiterverwendung der Bilder ohne die Angabe des Urhebers und dies auch f\u00fcr kommerzielle Zwecke. Lediglich der direkte, unver\u00e4nderte Weiterverkauf der Fotos ist untersagt. Somit geh\u00f6rt Unsplash zu den gr\u00f6ssten Plattformen f\u00fcr kostenlose Bilder. Unsplash kuratiert die Bilder, weshalb eine grosse Auswahl an qualitativ hochwertigen, modernen Bildern zur Verf\u00fcgung steht.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
-    ],
-    "link": "https://unsplash.com/",
     "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Fotos"
-    ],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "Alle Bilder gratis",
-    "screenshot": "./unsplash.png"
-  },
-  {
-    "name": "Photocase",
-    "descshort": "Plattform f\u00fcr unkonventionelle, kostenpflichtige Stockfotos",
-    "desclong": "Photocase ist ein weiterer Anbieter welcher sich in die grosse Palette von lizenzfreien Fotografien eingliedert und unterscheidet sich dementsprechend bez\u00fcglich Funktionen auch nur geringf\u00fcgig von anderen Anbieter. Dennoch erreicht Photocase eine beeindruckende konsistenz bez\u00fcglich der Qualit\u00e4t sowie der modernen Bildauswahl zu schaffen. F\u00fcr die entsprechenden Lizenzen sind unterschiedliche Pakete erwerbbar, welche ab monatlichen $ 13 erh\u00e4ltlich sind.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
-    ],
-    "link": "https://www.photocase.com",
-    "visualization": [],
-    "output": [],
+    "screenshot": "./unsplash.png",
+    "descshort": "Plattform f\u00fcr lizenzfreie Fotos",
     "mediatype": [
       "Fotos"
     ],
+    "link": "https://unsplash.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Unsplash",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Mittel",
+    "pricing": "ab $ 13.00",
+    "desclong": "Photocase ist ein weiterer Anbieter welcher sich in die grosse Palette von lizenzfreien Fotografien eingliedert und unterscheidet sich dementsprechend bez\u00fcglich Funktionen auch nur geringf\u00fcgig von anderen Anbieter. Dennoch erreicht Photocase eine beeindruckende konsistenz bez\u00fcglich der Qualit\u00e4t sowie der modernen Bildauswahl zu schaffen. F\u00fcr die entsprechenden Lizenzen sind unterschiedliche Pakete erwerbbar, welche ab monatlichen $ 13.00 erh\u00e4ltlich sind.",
+    "visualization": [],
     "style": [
       "Ausgefallen"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Mittel",
-    "software": [],
     "plattform": [],
-    "pricing": "Ca. 20 Euro pro Bild",
-    "screenshot": "./photocase.png"
+    "screenshot": "./photocase.png",
+    "descshort": "Plattform f\u00fcr unkonventionelle, kostenpflichtige Stockfotos",
+    "mediatype": [
+      "Fotos"
+    ],
+    "link": "https://www.photocase.com",
+    "licence": [
+      "Kostenpflichtig"
+    ],
+    "licenceuni": "",
+    "name": "Photocase",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
   },
   {
-    "name": "Google Fonts",
-    "descshort": "Grosse Auswahl an kostenlosen Schriften zum Download und Einbindung in Webseiten",
+    "selection": "Gross",
+    "pricing": "Kostenlos",
     "desclong": "Mit Google Fonts lassen sich einfach passende Schriften finden und vergleichen. Dabei stehen \u00fcber 900 Schriften zur Verf\u00fcgung. Die ausgew\u00e4hlten Schriften k\u00f6nnen heruntergeladen und auf dem Computer installiert werden. Zudem bieten die Schriften von Google den Vorteil, dass sie einfach f\u00fcr Webprojekte einsetzbar sind und somit mittels HTML und CSS eingebunden werden k\u00f6nnen. Die Schriften sind kostenlos und k\u00f6nnen unter Googles Open Source-Lizenz auch kommerziell verwendet werden.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
-    ],
-    "link": "https://fonts.google.com/",
     "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Schriften"
-    ],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "kostenlos",
-    "screenshot": "./google_fonts.png"
-  },
-  {
-    "name": "Adobe Fonts",
-    "descshort": "Grosse Auswahl an Schriften f\u00fcr Desktop-Applikationen",
-    "desclong": "Voraussetzung f\u00fcr die Verwendung von Adobe Fonts ist ein Adobe Creative Cloud Abo. Mit Adobe Fonts lassen sich einfach passendende Schriften finden sowie Schriften vergleichen. Dabei stehen unz\u00e4hlige, qualitativ hochwertige Schriften zur Verf\u00fcgung. Die ausgew\u00e4hlten Schriften k\u00f6nnen aktiviert werden und werden so in den Adobe Desktop Applikationen verf\u00fcgbar. Zudem sind die Schriften einfach f\u00fcr Webprojekte einsetzbar und k\u00f6nnen mittels HTML und CSS eingebunden werden. ",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
-    ],
-    "link": "https://fonts.adobe.com/",
-    "visualization": [],
-    "output": [],
+    "screenshot": "./google_fonts.png",
+    "descshort": "Grosse Auswahl an kostenlosen Schriften zum Download und Einbindung in Webseiten",
     "mediatype": [
       "Schriften"
     ],
-    "style": [
-      "Klassisch"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "In Adobe Creative Cloud Abo inbegriffen",
-    "screenshot": "./adobe_fonts.png"
-  },
-  {
-    "name": "Pixabay",
-    "descshort": "Plattform f\u00fcr lizenzfreie Fotos und Videos",
-    "desclong": "Pixabay beinhaltet lizenzfreie Fotos und Videos, wobei s\u00e4mtliche Bilder und Videos kostenlos kopiert, ver\u00e4ndert, verbreitet und verwendet werden k\u00f6nnen und dies auch f\u00fcr kommerzielle Zwecke. Die Filterfunktionen erm\u00f6glichen es einfach und schnell die Datenbank zu selektionieren. Im Vergleich zum vergleichbaren Konkurrenten Unsplash wirkt Pixabay bez\u00fcglich den Fotomotiven aber weniger modern.",
-    "datalocation": [],
-    "licenceuni": "",
+    "link": "https://fonts.google.com/",
     "licence": [
       "Kostenlos"
     ],
-    "link": "https://pixabay.com/de/",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Google Fonts",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
-    "mediatype": [
-      "Fotos",
-      "Icons / Vectorgrafiken",
-      "Videos"
-    ],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "In Adobe Creative Cloud Abo inbegriffen",
+    "desclong": "Voraussetzung f\u00fcr die Verwendung von Adobe Fonts ist ein Adobe Creative Cloud Abo. Mit Adobe Fonts lassen sich einfach passendende Schriften finden sowie Schriften vergleichen. Dabei stehen unz\u00e4hlige, qualitativ hochwertige Schriften zur Verf\u00fcgung. Die ausgew\u00e4hlten Schriften k\u00f6nnen aktiviert werden und werden so in den Adobe Desktop Applikationen verf\u00fcgbar. Zudem sind die Schriften einfach f\u00fcr Webprojekte einsetzbar und k\u00f6nnen mittels HTML und CSS eingebunden werden. ",
+    "visualization": [],
     "style": [
       "Klassisch"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "Alle Bilder/Videos Gratis",
-    "screenshot": "./pixabay.png"
-  },
-  {
-    "name": "Shutterstock",
-    "descshort": "Plattform f\u00fcr lizenzfreie kostenpflichtige Fotos, Videos und Musik",
-    "desclong": "Shutterstock ist eine Plattform, welche unmengen von Bilder, Videos und Musik beinhaltet. Die Qualit\u00e4t ist sehr gut und die Auswahl extrem gross. Ebenfalls stehen Tools, wie Mobileapps oder Programme zur Verf\u00fcgung, welche die Nutzungsm\u00f6glichkeit verfeinert. Jeder Download ist jedoch kostenpflichtig. Anstatt Bilder einzeln zu kaufen, ist es m\u00f6glich, Monatspackages zu kaufen, was den Preis pro Bild/Video/Musik senkt.",
-    "datalocation": [],
-    "licenceuni": "",
+    "screenshot": "./adobe_fonts.png",
+    "descshort": "Grosse Auswahl an Schriften f\u00fcr Desktop-Applikationen",
+    "mediatype": [
+      "Schriften"
+    ],
+    "link": "https://fonts.adobe.com/",
     "licence": [
       "Kostenpflichtig"
     ],
-    "link": "https://www.shutterstock.com/de/home",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Adobe Fonts",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Alle Bilder/Videos kostenlos",
+    "desclong": "Pixabay beinhaltet lizenzfreie Fotos und Videos, wobei s\u00e4mtliche Bilder und Videos kostenlos kopiert, ver\u00e4ndert, verbreitet und verwendet werden k\u00f6nnen und dies auch f\u00fcr kommerzielle Zwecke. Die Filterfunktionen erm\u00f6glichen es einfach und schnell die Datenbank zu selektionieren. Im Vergleich zum vergleichbaren Konkurrenten Unsplash wirkt Pixabay bez\u00fcglich den Fotomotiven aber weniger modern.",
+    "visualization": [],
+    "style": [
+      "Klassisch"
+    ],
+    "plattform": [],
+    "screenshot": "./pixabay.png",
+    "descshort": "Plattform f\u00fcr lizenzfreie Fotos und Videos",
+    "mediatype": [
+      "Fotos",
+      "Icons / Vektorgrafiken",
+      "Videos"
+    ],
+    "link": "https://pixabay.com/de/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Pixabay",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Individuell",
+    "desclong": "Shutterstock ist eine Plattform, welche unmengen von Bilder, Videos und Musik beinhaltet. Die Qualit\u00e4t ist sehr gut und die Auswahl extrem gross. Ebenfalls stehen Tools, wie Mobileapps oder Programme zur Verf\u00fcgung, welche die Nutzungsm\u00f6glichkeit verfeinert. Jeder Download ist jedoch kostenpflichtig. Anstatt Bilder einzeln zu kaufen, ist es m\u00f6glich, Monatspackages zu kaufen, was den Preis pro Bild/Video/Musik senkt.",
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./shutterstock.png",
+    "descshort": "Plattform f\u00fcr lizenzfreie kostenpflichtige Fotos, Videos und Musik",
     "mediatype": [
       "Fotos",
       "Videos",
       "Musik"
     ],
+    "link": "https://www.shutterstock.com/de/home",
+    "licence": [
+      "Kostenpflichtig"
+    ],
+    "licenceuni": "",
+    "name": "Shutterstock",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Kostenlos",
+    "desclong": "Pexels ist eine Plattform, auf welcher man gratis und lizenzfrei Fotos und Videos downloaden kann. Es handelt sich dabei um Fotografien und Videomaterial von privaten Fotografen beziehungsweise Videografen, welche besonders durch die exzellente Qualit\u00e4t \u00fcberzeugen. Neben der klassischen wortverwandten Suchfunktion ist es auch m\u00f6glich nach Kategorien, nach Farben oder sogar nach den Fotografen zu suchen. ",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "Individuell",
-    "screenshot": "./shutterstock.png"
-  },
-  {
-    "name": "Pexels",
+    "screenshot": "./pexels.png",
     "descshort": "Plattform f\u00fcr lizenzfreie Fotos",
-    "desclong": "Pexels ist eine Plattform, auf welcher man gratis und lizenzfrei Fotos und Videos downloaden kann. Es handelt sich dabei um Fotografien und Videomaterial von privaten Fotografen beziehungsweise Videografen, welche besonders durch die exzellente Qualit\u00e4t \u00fcberzeugen. Neben der klassischen wortverwandten Suchfunktion ist es auch m\u00f6glich nach Kategorien, nach Farben oder sogar nach den Fotografen zu suchen. ",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
+    "mediatype": [
+      "Fotos",
+      "Videos"
     ],
     "link": "https://www.pexels.com/de-de/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Fotos",
-      "Videos"
+    "licence": [
+      "Kostenlos"
     ],
+    "licenceuni": "",
+    "name": "Pexels",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "ab CHF 33.00 pro Monat",
+    "desclong": "Adobe Stock \u00fcberzeugt mit einer grossen Palette an lizenzfreien Bildern, Videos, Illustrationen, Vektorgrafiken, 3D-Stockmedien, Vorlagen und vielen weiteren Inspirationen. Dabei komplettiert es weitere Adobe Programme ideal. Da es aber an sich nicht im Abonnement der Creative Cloud beinhaltet ist, ist eine zus\u00e4tzliche Geb\u00fchr notwendig, welche je nach Datenvolumen variiert. Bei der Applikation handelt es sich um eine sehr professionelle Onlineplattform, welche erst bei h\u00e4ufiger Benutzung empfohlen wird, da sie unabh\u00e4ngig der Creative Cloud benutzt wird.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "Kostenlos",
-    "screenshot": "./pexels.png"
-  },
-  {
-    "name": "Adobe Stock",
+    "screenshot": "./adobe_stock.png",
     "descshort": "Kostspieliger Premiumanbieter von lizenzierten Fotografien",
-    "desclong": "Adobe Stock \u00fcberzeugt mit einer grossen Palette an lizenzfreien Bildern, Videos, Illustrationen, Vektorgrafiken, 3D-Stockmedien, Vorlagen und vielen weiteren Inspirationen. Dabei komplettiert es weitere Adobe Programme ideal. Da es aber an sich nicht im Abonnement der Creative Cloud beinhaltet ist, ist eine zus\u00e4tzliche Geb\u00fchr notwendig, welche je nach Datenvolumen variiert. Bei der Applikation handelt es sich um eine sehr professionelle Onlineplattform, welche erst bei h\u00e4ufiger Benutzung empfohlen wird, da sie unabh\u00e4ngig der Creative Cloud benutzt wird.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Fotos",
+      "Icons / Vektorgrafiken",
+      "Videos"
     ],
     "link": "https://stock.adobe.com/de/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Fotos",
-      "Icons / Vectorgrafiken",
-      "Videos"
+    "licence": [
+      "Kostenpflichtig"
     ],
+    "licenceuni": "",
+    "name": "Adobe Stock",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "$ 16.60 pro Monat",
+    "desclong": "Hinter Artlist verbirgt sich ein Paradies f\u00fcr Filmemacher aber auch f\u00fcr Musikliebhaber. Aus einer gewaltigen Menge von Titel gibt es f\u00fcr jedes Videoprojekt die passende Musik, welche durch den Erwerb eines Abonnements lizenzfrei eingesetzt werden kann. Durch die benutzerfreundliche Suchfunktion ist es beispielsweise m\u00f6glich, nach bestimmten Instrumenten, Genres aber auch nach Thematiken zu suchen. Aus der grossen Anzahl von K\u00fcnstlern entwickelte sich auch ein Netzwerk von Interpreten welche zur Inspiration dienen und deren Titel direkt benutzt werden k\u00f6nnen. Dieses Netzwerk sorgt auch daf\u00fcr, dass Artlist mit einer bemerkenswerten Schnelligkeit w\u00e4chst und das Musikangebot t\u00e4glich vergr\u00f6ssert. Die Musiktitel k\u00f6nnen zwar gratis angeh\u00f6rt werden, ein Download f\u00fcr kommerzielle Zwecke ist aber mit einer monatlichen Geb\u00fchr von $ 16.60 verbunden. Uneingeschr\u00e4nkte Nutzung wird bei Artlist gross geschrieben: Es wird weder zwischen verschiedenen Anwendungszwecken noch zwischen unterschiedlichen Abonnementtypen unterschieden, was die Nutzung von Artlist simpel und unkompliziert gestaltet.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "ab 33 CHF pro Monat",
-    "screenshot": "./adobe_stock.png"
-  },
-  {
-    "name": "Artlist",
+    "screenshot": "./artlist.png",
     "descshort": "Kostenpflichtige lizenzierte Musikplattform",
-    "desclong": "Hinter Artlist verbirgt sich ein Paradies f\u00fcr Filmemacher aber auch f\u00fcr Musikliebhaber. Aus einer gewaltigen Menge von Titel gibt es f\u00fcr jedes Videoprojekt die passende Musik, welche durch den Erwerb eines Abonnements lizenzfrei eingesetzt werden kann. Durch die benutzerfreundliche Suchfunktion ist es beispielsweise m\u00f6glich, nach bestimmten Instrumenten, Genres aber auch nach Thematiken zu suchen. Aus der grossen Anzahl von K\u00fcnstlern entwickelte sich auch ein Netzwerk von Interpreten welche zur Inspiration dienen und deren Titel direkt benutzt werden k\u00f6nnen. Dieses Netzwerk sorgt auch daf\u00fcr, dass Artlist mit einer bemerkenswerten Schnelligkeit w\u00e4chst und das Musikangebot t\u00e4glich vergr\u00f6ssert. Die Musiktitel k\u00f6nnen zwar gratis angeh\u00f6rt werden, ein Download f\u00fcr kommerzielle Zwecke ist aber mit einer monatlichen Geb\u00fchr von $ 16.60 verbunden. Uneingeschr\u00e4nkte Nutzung wird bei Artlist gross geschrieben: Es wird weder zwischen verschiedenen Anwendungszwecken noch zwischen unterschiedlichen Abonnementtypen unterschieden, was die Nutzung von Artlist simpel und unkompliziert gestaltet.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Musik"
     ],
     "link": "https://artlist.io/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Musik"
+    "licence": [
+      "Kostenpflichtig"
     ],
+    "licenceuni": "",
+    "name": "Artlist",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "$ 25.00 pro Monat",
+    "desclong": "Artgrid ist das Pendant zum Wortverwandten Artlist und erm\u00f6glicht einen Zugriff auf unz\u00e4hlige Filmmaterialien. \u00c4hnlich wie bei Artlist f\u00fchrt ein simples Filterverfahren den Nutzer schnellstm\u00f6glich zum gew\u00fcnschten Video. Auch hier kann das von professionellen Filmemacher produzierte Material in einer Vorschau betrachtet werden, ehe man f\u00fcr einen lizenzierten Download bezahlen muss. Je nach Qualit\u00e4t der Materialien kann zwischen drei verschiedenen Abonnements ausgew\u00e4hlt werden, welche ab $ 25.00 pro Monat starten.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "16.60 $ pro Monat",
-    "screenshot": "./artlist.png"
-  },
-  {
-    "name": "Artgrid",
+    "screenshot": "./artgrid.png",
     "descshort": "Grosse Auswahl von kostenpflichtigem Videomaterial",
-    "desclong": "Artgrid ist das Pendant zum Wortverwandten Artlist und erm\u00f6glicht einen Zugriff auf unz\u00e4hlige Filmmaterialien. \u00c4hnlich wie bei Artlist f\u00fchrt ein simples Filterverfahren den Nutzer schnellstm\u00f6glich zum gew\u00fcnschten Video. Auch hier kann das von professionellen Filmemacher produzierte Material in einer Vorschau betrachtet werden, ehe man f\u00fcr einen lizenzierten Download bezahlen muss. Je nach Qualit\u00e4t der Materialien kann zwischen drei verschiedenen Abonnements ausgew\u00e4hlt werden, welche ab $ 25 pro Monat starten.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Videos"
     ],
     "link": "https://artgrid.io/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Videos"
-    ],
-    "style": [
-      "Modern"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "25 $ pro Monat",
-    "screenshot": "./artgrid.png"
-  },
-  {
-    "name": "Soundstripe",
-    "descshort": "Plattform f\u00fcr kostenpflichtige Musik",
-    "desclong": "Wie Artlist, trumpft auch Soundstripe mit einer riesigen Auswahl an Musik, welche insbesondere f\u00fcr Filmemacher geeignet sind. Soundstripe unterteilt seine Musik nach sogenannten \"moods\", was verschiedene Stimmungen beschreibt, welche bei der Konsumation der Videosequenz vermittelt werden sollten. Die entsprechenden Songtitel werden anhand dieser Stimmungen klassifiziert, was dem Nutzer erm\u00f6glicht, einfach durch die grosse Menge an Musik zu navigieren. F\u00fcr die Nutzung von Soundstripe ist wie bei vielen lizenzierten Musikanbieter ein monatlicher Preis von $ 11.25 pro Monat zu bezahlen. F\u00fcr den Preis von $ 21 pro Monat ist ein erweitertes Angebot an \u00fcber 30'000 Soundeffekten inklusive, welche professionelle Filmemacher bei ihren Projekten perfekt unterst\u00fctzen.\n",
-    "datalocation": [],
-    "licenceuni": "",
     "licence": [
       "Kostenpflichtig"
     ],
-    "link": "https://www.soundstripe.com",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Artgrid",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "ab $11.25",
+    "desclong": "Wie Artlist, trumpft auch Soundstripe mit einer riesigen Auswahl an Musik, welche insbesondere f\u00fcr Filmemacher geeignet sind. Soundstripe unterteilt seine Musik nach sogenannten \"moods\", was verschiedene Stimmungen beschreibt, welche bei der Konsumation der Videosequenz vermittelt werden sollten. Die entsprechenden Songtitel werden anhand dieser Stimmungen klassifiziert, was dem Nutzer erm\u00f6glicht, einfach durch die grosse Menge an Musik zu navigieren. F\u00fcr die Nutzung von Soundstripe ist wie bei vielen lizenzierten Musikanbieter ein monatlicher Preis von $ 11.25 pro Monat zu bezahlen. F\u00fcr den Preis von $ 21.00 pro Monat ist ein erweitertes Angebot an \u00fcber 30'000 Soundeffekten inklusive, welche professionelle Filmemacher bei ihren Projekten perfekt unterst\u00fctzen.\n",
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./soundstripe.png",
+    "descshort": "Plattform f\u00fcr kostenpflichtige Musik",
     "mediatype": [
       "Musik"
     ],
+    "link": "https://soundstripe.com/",
+    "licence": [
+      "Kostenpflichtig"
+    ],
+    "licenceuni": "",
+    "name": "Soundstripe",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "ab $ 16.59 pro Monat",
+    "desclong": "Triple Scoop Music unterscheidet sich dadurch von anderen vorgestellten Musikplattformen, dass es neben klassischen Lizenzabonnements die M\u00f6glichkeit bietet, einzelne Songlizenzen zu erwerben. Dabei wird beim Kauf genau geregelt, zu welchem Zweck der entsprechende Titel eingesetzt werden soll. Entsprechend dem Verwendungszweck passen sich auch die Lizenzpreise an, welche sich von $ 60.00 f\u00fcr den eingeschr\u00e4nkten Gebrauch bis $ 180.00 f\u00fcr den uneingeschr\u00e4nkten \u00f6ffentlichen Gebrauch bewegen. \u00c4hnlich sind auch die Abonnements aufgebaut, welche aber mehr Restriktionen beinhalten als Einzelk\u00e4ufe und bereits f\u00fcr $ 16.59 pro Monat erh\u00e4ltlich sind. Neben diesen Sonderheiten gestaltet sich der Umgang mit der Website aber wie die Mehrheit aller Filmmusikplattformen: Selektive Suchkriterien f\u00fchren dich angenehm an das gew\u00fcnschte Ziel und bietet eine Auswahl einer grossen Menge an Songtiteln.\n",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "ab $11.25",
-    "screenshot": "./soundstripe.png"
-  },
-  {
-    "name": "Tripe Scoop Music",
+    "screenshot": "./triple_scoop_music.png",
     "descshort": "Musikplattform f\u00fcr den Erwerb kostenpflichtiger Musiklizenzen",
-    "desclong": "Tripe Scoop Music unterscheidet sich dadurch von anderen vorgestellten Musikplattformen, dass es neben klassischen Lizenzabonnements die M\u00f6glichkeit bietet, einzelne Songlizenzen zu erwerben. Dabei wird beim Kauf genau geregelt, zu welchem Zweck der entsprechende Titel eingesetzt werden soll. Entsprechend dem Verwendungszweck passen sich auch die Lizenzpreise an, welche sich von $ 60 f\u00fcr den eingeschr\u00e4nkten Gebrauch bis $ 180 f\u00fcr den uneingeschr\u00e4nkten \u00f6ffentlichen Gebrauch bewegen. \u00c4hnlich sind auch die Abonnements aufgebaut, welche aber mehr Restriktionen beinhalten als Einzelk\u00e4ufe und bereits f\u00fcr $ 16.59 pro Monat erh\u00e4ltlich sind. Neben diesen Sonderheiten gestaltet sich der Umgang mit der Website aber wie die Mehrheit aller Filmmusikplattformen: Selektive Suchkriterien f\u00fchren dich angenehm an das gew\u00fcnschte Ziel und bietet eine Auswahl einer grossen Menge an Songtiteln.\n",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Musik"
     ],
     "link": "https://triplescoopmusic.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Musik"
+    "licence": [
+      "Kostenpflichtig"
     ],
+    "licenceuni": "",
+    "name": "Triple Scoop Music",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "ab $ 9.00 pro Monat",
+    "desclong": "Musikbed ist das Mass aller Dinge im Musiklizenzservice. Die Qualit\u00e4t der Musik ist unglaublich gut, die Auswahl enorm gross und dementsprechend gestaltet es sich auch schwierig, keine passende Musik f\u00fcr ein Projekt zu finden. Professionell gestaltet sich auch der Kaufprozess der Lizenzen: Um die Lizenz zu beziehen sind detaillierte Angaben \u00fcber die Nutzung zu protokollieren und unter Umst\u00e4nden wird auch ein direkter Kontakt mit dem entsprechenden Interpreten hergestellt. Somit kann Musicbed auch als Vermittlungsplattform zwischen Kunden und K\u00fcnstler betrachtet werden. Daf\u00fcr steht auch der hierf\u00fcr stetig wachsende Blog, welcher aus der Plattform ein Platz zum Verweilen kreiert. F\u00fcr die professionelle Nutzung scheint diese Art der Nutzung durchaus n\u00fctzlich zu sein, was sich aber f\u00fcr den Amateur als durchaus m\u00fchsam und kostspielig erweisen kann. F\u00fcr diesen Zweck bietet Musicbed aber unterschiedliche Abonnements an welche auch die Bed\u00fcrfnisse von Amateurfilmemachern zu befriedigen wissen und bereits ab $ 9.00 erh\u00e4ltlich sind.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "ab $ 16.59 pro Monat",
-    "screenshot": "./tripe_scoop_music.png"
-  },
-  {
-    "name": "Musicbed",
+    "screenshot": "./musicbed.png",
     "descshort": "Kostenpflichtige lizenzierte Musik",
-    "desclong": "Musikbed ist das Mass aller Dinge im Musiklizenzservice. Die Qualit\u00e4t der Musik ist unglaublich gut, die Auswahl enorm gross und dementsprechend gestaltet es sich auch schwierig, keine passende Musik f\u00fcr ein Projekt zu finden. Professionell gestaltet sich auch der Kaufprozess der Lizenzen: Um die Lizenz zu beziehen sind detaillierte Angaben \u00fcber die Nutzung zu protokollieren und unter Umst\u00e4nden wird auch ein direkter Kontakt mit dem entsprechenden Interpreten hergestellt. Somit kann Musicbed auch als Vermittlungsplattform zwischen Kunden und K\u00fcnstler betrachtet werden. Daf\u00fcr steht auch der hierf\u00fcr stetig wachsende Blog, welcher aus der Plattform ein Platz zum Verweilen kreiert. F\u00fcr die professionelle Nutzung scheint diese Art der Nutzung durchaus n\u00fctzlich zu sein, was sich aber f\u00fcr den Amateur als durchaus m\u00fchsam und kostspielig erweisen kann. F\u00fcr diesen Zweck bietet Musicbed aber unterschiedliche Abonnements an welche auch die Bed\u00fcrfnisse von Amateurfilmemachern zu befriedigen wissen und bereits ab $ 9 erh\u00e4ltlich sind.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Musik"
     ],
     "link": "https://www.musicbed.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Musik"
-    ],
-    "style": [
-      "Modern"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "ab $ 9 pro Monat",
-    "screenshot": "./musicbed.png"
-  },
-  {
-    "name": "Soundsnap ",
-    "descshort": "Kostenpflichtige lizenzierte Soundeffekte",
-    "desclong": "Soundsnap bietet eine grosse Menge an Soundeffekten und ist somit f\u00fcr Filmemacher das ideale Komplement zur klassischen Filmmusik. Um ein Videoprojekt zu perfektionieren, ist Soundsnap die ideale L\u00f6sung: Die Onlinedatenbank bietet eine Menge von Soundeffekten und gilt somit als Pendant der vorgestellten Musikplattformen. Das Prinzip ist genau gleich, indem man mit einer unkomplizierten Suche zum gew\u00fcnschten Soundeffekt gef\u00fchrt wird. Von der Funktionsweise erinnert Soundsnap stark an Artlist, weshalb ebenfalls mit einer monatlichen Geb\u00fchr von $ 17 unbegrenzt auf Soundeffekte zugegriffen werden kann.",
-    "datalocation": [],
-    "licenceuni": "",
     "licence": [
       "Kostenpflichtig"
     ],
-    "link": "https://www.soundsnap.com/",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Musicbed",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
-    "mediatype": [
-      "Musik"
-    ],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "$ 17.00 pro Monat",
+    "desclong": "Soundsnap bietet eine grosse Menge an Soundeffekten und ist somit f\u00fcr Filmemacher das ideale Komplement zur klassischen Filmmusik. Um ein Videoprojekt zu perfektionieren, ist Soundsnap die ideale L\u00f6sung: Die Onlinedatenbank bietet eine Menge von Soundeffekten und gilt somit als Pendant der vorgestellten Musikplattformen. Das Prinzip ist genau gleich, indem man mit einer unkomplizierten Suche zum gew\u00fcnschten Soundeffekt gef\u00fchrt wird. Von der Funktionsweise erinnert Soundsnap stark an Artlist, weshalb ebenfalls mit einer monatlichen Geb\u00fchr von $ 17.00 unbegrenzt auf Soundeffekte zugegriffen werden kann.",
+    "visualization": [],
     "style": [
       "Klassisch"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "$17",
-    "screenshot": "./soundsnap.png"
+    "screenshot": "./soundsnap_.png",
+    "descshort": "Kostenpflichtige lizenzierte Soundeffekte",
+    "mediatype": [
+      "Musik"
+    ],
+    "link": "https://www.soundsnap.com/",
+    "licence": [
+      "Kostenpflichtig"
+    ],
+    "licenceuni": "",
+    "name": "Soundsnap ",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
   },
   {
-    "name": "Coverr",
-    "descshort": "Videodatenbank f\u00fcr kostenlose lizenzfreie Videos",
+    "selection": "Klein",
+    "pricing": "Kostenlos",
     "desclong": "Coverr ist eine Plattform welche es erm\u00f6glicht Videos kostenlos und ohne jegliche Registrierung zu downloaden. Genau dieses Merkmal hebt Coverr von anderen Anbietern ab und erm\u00f6glicht so eine unbegrenzte M\u00f6glichkeit Downloads zu t\u00e4tigen und diese sowohl f\u00fcr kommerzielle als auch f\u00fcr nicht kommerzielle Zwecke zu nutzen. Die Bildqualit\u00e4t ist zwar ansprechend, die Auswahl an qualitativ gutem Material jedoch im Vergleich zu den f\u00fchrenden kostenpflichtigen Anbietern (wie beispielsweise Shutterstock) begrenzt. ",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
-    ],
-    "link": "https://coverr.co/",
     "visualization": [],
-    "output": [],
+    "style": [
+      "Klassisch"
+    ],
+    "plattform": [],
+    "screenshot": "./coverr.png",
+    "descshort": "Videodatenbank f\u00fcr kostenlose lizenzfreie Videos",
     "mediatype": [
       "Videos"
     ],
-    "style": [
-      "Klassisch"
+    "link": "https://coverr.co/",
+    "licence": [
+      "Kostenlos"
     ],
-    "interactive": "",
+    "licenceuni": "",
+    "name": "Coverr",
+    "datalocation": [],
     "complexity": "",
-    "selection": "Klein",
-    "software": [],
-    "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./coverr.png"
+    "output": [],
+    "interactive": "",
+    "software": []
   },
   {
-    "name": "Music Vine",
-    "descshort": "Klassische Musikplattform kostenpflichtiger lizenzenzierter Musik",
+    "selection": "Gross",
+    "pricing": "ab $ 19.99",
     "desclong": "Music Vine gliedert sich in die breite Palette bereits vorhandener Online Musiklizenzanbieter ein. Die angebotenen Funktionen unterscheiden sich dementsprechend auch nur geringf\u00fcgig von seinen Konkurrenten. Filterkriterien wie beispielsweise Stimmung, Stile, Energie, Instrumente oder die L\u00e4nge f\u00fchren den Nutzer zum gew\u00fcnschten Ergebnis. Auch bez\u00fcglich der Angebote sch\u00f6pft Music Vine das gesamte Repertoire aus. So sind zum einen die klassischen monatlichen Abonnements f\u00fcr $ 19.99 oder $ 35.99 erh\u00e4ltlich und zum anderen die benutzerspezifischen Lizenzangebote nach dem Pay-Per-Use-Prinzip. Letztlich ist die sehr benutzerfreundliche Oberfl\u00e4che von Music Vine hervorzuheben. Das Design ist sehr ansprechend, spielerisch handzuhaben und \u00fcberzeugt durch die hohe Qualit\u00e4t an Musikauswahl.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./music_vine.png",
+    "descshort": "Klassische Musikplattform kostenpflichtiger lizenzenzierter Musik",
+    "mediatype": [
+      "Musik"
     ],
     "link": "https://musicvine.com",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Musik"
+    "licence": [
+      "Kostenpflichtig"
     ],
+    "licenceuni": "",
+    "name": "Music Vine",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "ab $ 29.00 pro Titel",
+    "desclong": "Marmoset verschmilzt Coolness mit der Dienstleistung einer qualitativ hochstehenden Musikwebsite. Das einfache und benutzerfreundliche Interface bietet dem Nutzer eine grosse Auswahl an Musiktiteln. Die bereits erw\u00e4hnte Coolness findet sich dementsprechend auch in der Filterfunktion. Keine andere Plattform erm\u00f6glicht den Suchvorgang dermassen spielerisch wie Marmoset. Ein Beispiel hierf\u00fcr ist die interaktive Bestimmung der Dynamik, welche sich hinter dem zu findenden Lied verbergen soll. Dennoch muss trotz der visuell ansprechenden Atmosph\u00e4re welche Marmoset liebevoll gestaltete, die Preispolitik analysiert werden. Marmoset bietet eine Reihe von Lizenzangeboten an, welche bei entsprechendem Gebrauch schnell teuer werden k\u00f6nnen. Dabei unterscheidet der Onlinedienst zwischen der Single-Use-Methode sowie der Series-Use Methode. W\u00e4hrend bei der erstgenannten Methode der entsprechende Tontr\u00e4ger nur einmalig verwendet werden darf, ist bei der zweiten Methode eine Mehrfachnutzung gestattet. Eine Abonnementfunktion ist bisher nicht vorhanden weshalb sich Marmoset bewusst auf die professionelle Nutzung ausrichtet.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "ab $ 19.99",
-    "screenshot": "./music_vine.png"
-  },
-  {
-    "name": "Marmoset",
+    "screenshot": "./marmoset.png",
     "descshort": "Benutzerfreundlicher und stylisher Lizenzmusikanbieter",
-    "desclong": "Marmoset verschmilzt Coolness mit der Dienstleistung einer qualitativ hochstehenden Musikwebsite. Das einfache und benutzerfreundliche Interface bietet dem Nutzer eine grosse Auswahl an Musiktiteln. Die bereits erw\u00e4hnte Coolness findet sich dementsprechend auch in der Filterfunktion. Keine andere Plattform erm\u00f6glicht den Suchvorgang dermassen spielerisch wie Marmoset. Ein Beispiel hierf\u00fcr ist die interaktive Bestimmung der Dynamik, welche sich hinter dem zu findenden Lied verbergen soll. Dennoch muss trotz der visuell ansprechenden Atmosph\u00e4re welche Marmoset liebevoll gestaltete, die Preispolitik analysiert werden. Marmoset bietet eine Reihe von Lizenzangeboten an, welche bei entsprechendem Gebrauch schnell teuer werden k\u00f6nnen. Dabei unterscheidet der Onlinedienst zwischen der Single-Use-Methode sowie der Series-Use Methode. W\u00e4hrend bei der erstgenannten Methode der entsprechende Tontr\u00e4ger nur einmalig verwendet werden darf, ist bei der zweiten Methode eine Mehrfachnutzung gestattet. Eine Abonnementfunktion ist bisher nicht vorhanden weshalb sich Marmoset bewusst auf die professionelle Nutzung ausrichtet.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenpflichtig"
+    "mediatype": [
+      "Musik"
     ],
     "link": "https://www.marmosetmusic.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Musik"
+    "licence": [
+      "Kostenpflichtig"
     ],
-    "style": [
-      "Modern"
-    ],
-    "interactive": "",
+    "licenceuni": "",
+    "name": "Marmoset",
+    "datalocation": [],
     "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "ab $ 29 pro Titel",
-    "screenshot": "./marmoset.png"
+    "output": [],
+    "interactive": "",
+    "software": []
   },
   {
-    "name": "Dafont",
-    "descshort": "Kostenlos grosse Auswahl an Schriften zum Download",
+    "selection": "Gross",
+    "pricing": "Kostenlos",
     "desclong": "Dafont bietet dem Benutzer eine beinahe grenzenlose Auswahl an Schriftarten an, welche einfach durch einen Klick heruntergeladen werden k\u00f6nnen. Dabei beruht die Website auf dem Prinzip von Schriftdesignern, welche ihre Produkte der \u00d6ffentlichkeit zug\u00e4nglich machen wollen. Dabei sei aber erw\u00e4hnt, dass die Nutzung durch die entsprechenden Autoren eingeschr\u00e4nkt werden kann. Die Website von Dafont wirkt zwar veraltet und un\u00fcbersichtlich, die Auswahl von \u00fcber 43.000 Schriftarten kompensiert dieser Sachverhalt jedoch g\u00e4nzlich. Die grosse Anzahl an Schriften macht folglich auch das Navigieren durch die Schriftenlandschaft schwierig. Dabei helfen aber Filterfunktionen wie beispielsweise der Stil, spezifische Schriftarten, Gr\u00f6sse sowie die Sortierfunktion um qualitativ niedrigere Schriftarten zu umgehen. Die Schriftarten k\u00f6nnen auch f\u00fcr Webprojekte mittels HTML und CSS eingebunden werden.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
+    "visualization": [],
+    "style": [
+      "Klassisch"
+    ],
+    "plattform": [],
+    "screenshot": "./dafont.png",
+    "descshort": "Kostenlos grosse Auswahl an Schriften zum Download",
+    "mediatype": [
+      "Schriften"
     ],
     "link": "https://www.dafont.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Schriften"
-    ],
-    "style": [
-      "Klassisch"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./dafont.png"
-  },
-  {
-    "name": "Fonts",
-    "descshort": "Kostenpflichtiger Anbieter von Schriftarten",
-    "desclong": "Ist man auf der Suche nach individuellen Schriftarten f\u00fcr den passenden Gebrauch, so ist Fonts der passende Anbieter. Durch die grosse Auswahl an Schriftarten bietet Fonts sowohl f\u00fcr den allt\u00e4glichen Gebrauch sowie f\u00fcr benutzerspezifische Funktionen, wie beispielsweise Web Fonts die passende Schriftart. Mit \u00fcber 21.000 Schriftarten gestaltet sich die Suche nach der passenden Schrift mithilfe der Filterfunktion relativ einfach. Fonts ist aber mehrheitlich auf die Bezahlung der Produkte ausgerichtet, weshalb sich unter den zahlreichen Schriftarten gerade einmal 700 Kostenlose Schriften befinden. Dennoch wird die Kostenpflicht durch die hohe Anzahl an qualitativen Schriftarten gerechtfertigt. Die Preise, Nutzungsm\u00f6glichkeiten und Lizenzbedingungen unterscheiden sich je nach Schrift und dem entsprechenden Autoren, was Fonts dem Nutzer aber \u00fcbersichtlich darstellt.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos",
-      "Kostenpflichtig"
-    ],
-    "link": "https://www.fonts.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Schriften"
-    ],
-    "style": [
-      "Klassisch"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "Individuell",
-    "screenshot": "./fonts.png"
-  },
-  {
-    "name": "Streamline",
-    "descshort": "Iconbibliothek mit grosser Auswahl an Piktogrammen",
-    "desclong": "Streamline ist eine Iconbibliothek mit \u00fcber 30.000 verschiedenen Icons. Unterteilt in drei Basistypen, 53 Kategorien und 720 Unterkategorien bietet Streamline eine gewaltige Palette an Piktogrammen an. Der grosse Vorteil von Streamline ist zum einen die benutzerfreundliche, styliscxhe Oberfl\u00e4che welche es dem Nutzer einfach erm\u00f6glicht das passende Produkt zu finden. Das Stilbewusstsein findet sich zum anderen auch in den \u00fcber alle Icons beibehaltende Stil wieder, was es einfach macht, die Icons simultan und einheitlich zu verwenden. Die Datentypen k\u00f6nnen f\u00fcr verschiedene Projekte, wie beispielsweise mobile Apps, Webseiten, Infografiken und weitere Anwendungszwecke verwendet werden. Um aber die gesamte Leistung von Streamline benutzen zu k\u00f6nnen ist eine Geb\u00fchr von j\u00e4hrlichen $ 274 notwendig. Eingeschr\u00e4nkte Nutzung ist bereits f\u00fcr j\u00e4hrliche $ 194 erh\u00e4ltlich, w\u00e4hrend die kostenlose Nutzung auf 100 verschiedene Icons beschr\u00e4nkt ist. ",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos",
-      "Kostenpflichtig"
-    ],
-    "link": "https://befonts.com/",
-    "visualization": [],
-    "output": [],
-    "mediatype": [
-      "Icons / Vectorgrafiken"
-    ],
-    "style": [
-      "Modern"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "$ 0 bis $ 274 pro Jahr",
-    "screenshot": "./streamline.png"
-  },
-  {
-    "name": "Befonts",
-    "descshort": "Onlineplattform f\u00fcr den kostenlosen Download von Schriftarten",
-    "desclong": "Befonds ist eine weitere Online Schriftendatenbank, welche dem Nutzer Zugriff auf zahlreiche Schriftarten erm\u00f6glicht. Zwar kann Befonts bez\u00fcglich der Anzahl Schriften nicht mit anderen Anbietern mithalten, dennoch \u00fcberzeugt die Plattform mit der guten Qualit\u00e4t und den ausgefallenen, teils sogar k\u00fcnstlerischen Schriftarten. Gerade diese Schriftarten transformieren Befonts zu einem Paradis f\u00fcr Designzwecke. In welchem Ausmass diese Schriften benutzt werden m\u00fcssen ist deklariert. Obwohl die Webseite mit der kostenlosen Nutzung wirbt, verweisen einige Schriften dennoch auf andere Anbieter, wo trotzdem eine Geb\u00fchr notwendig ist.",
-    "datalocation": [],
-    "licenceuni": "",
     "licence": [
       "Kostenlos"
     ],
-    "link": "https://befonts.com/",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Dafont",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Individuell",
+    "desclong": "Ist man auf der Suche nach individuellen Schriftarten f\u00fcr den passenden Gebrauch, so ist Fonts der passende Anbieter. Durch die grosse Auswahl an Schriftarten bietet Fonts sowohl f\u00fcr den allt\u00e4glichen Gebrauch sowie f\u00fcr benutzerspezifische Funktionen, wie beispielsweise Web Fonts die passende Schriftart. Mit \u00fcber 21.000 Schriftarten gestaltet sich die Suche nach der passenden Schrift mithilfe der Filterfunktion relativ einfach. Fonts ist aber mehrheitlich auf die Bezahlung der Produkte ausgerichtet, weshalb sich unter den zahlreichen Schriftarten gerade einmal 700 Kostenlose Schriften befinden. Dennoch wird die Kostenpflicht durch die hohe Anzahl an qualitativen Schriftarten gerechtfertigt. Die Preise, Nutzungsm\u00f6glichkeiten und Lizenzbedingungen unterscheiden sich je nach Schrift und dem entsprechenden Autoren, was Fonts dem Nutzer aber \u00fcbersichtlich darstellt.",
+    "visualization": [],
+    "style": [
+      "Klassisch"
+    ],
+    "plattform": [],
+    "screenshot": "./fonts.png",
+    "descshort": "Kostenpflichtiger Anbieter von Schriftarten",
     "mediatype": [
       "Schriften"
     ],
+    "link": "https://www.fonts.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Fonts",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "$ 0 bis $ 274.00 pro Jahr",
+    "desclong": "Streamline ist eine Iconbibliothek mit \u00fcber 30.000 verschiedenen Icons. Unterteilt in drei Basistypen, 53 Kategorien und 720 Unterkategorien bietet Streamline eine gewaltige Palette an Piktogrammen an. Der grosse Vorteil von Streamline ist zum einen die benutzerfreundliche, styliscxhe Oberfl\u00e4che welche es dem Nutzer einfach erm\u00f6glicht das passende Produkt zu finden. Das Stilbewusstsein findet sich zum anderen auch in den \u00fcber alle Icons beibehaltende Stil wieder, was es einfach macht, die Icons simultan und einheitlich zu verwenden. Die Datentypen k\u00f6nnen f\u00fcr verschiedene Projekte, wie beispielsweise mobile Apps, Webseiten, Infografiken und weitere Anwendungszwecke verwendet werden. Um aber die gesamte Leistung von Streamline benutzen zu k\u00f6nnen ist eine Geb\u00fchr von j\u00e4hrlichen $ 274 notwendig. Eingeschr\u00e4nkte Nutzung ist bereits f\u00fcr j\u00e4hrliche $ 194 erh\u00e4ltlich, w\u00e4hrend die kostenlose Nutzung auf 100 verschiedene Icons beschr\u00e4nkt ist. ",
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./streamline.png",
+    "descshort": "Iconbibliothek mit grosser Auswahl an Piktogrammen",
+    "mediatype": [
+      "Icons / Vektorgrafiken"
+    ],
+    "link": "https://streamlineicons.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Streamline",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Mittel",
+    "pricing": "Kostenlos",
+    "desclong": "Befonds ist eine weitere Online Schriftendatenbank, welche dem Nutzer Zugriff auf zahlreiche Schriftarten erm\u00f6glicht. Zwar kann Befonts bez\u00fcglich der Anzahl Schriften nicht mit anderen Anbietern mithalten, dennoch \u00fcberzeugt die Plattform mit der guten Qualit\u00e4t und den ausgefallenen, teils sogar k\u00fcnstlerischen Schriftarten. Gerade diese Schriftarten transformieren Befonts zu einem Paradis f\u00fcr Designzwecke. In welchem Ausmass diese Schriften benutzt werden m\u00fcssen ist deklariert. Obwohl die Webseite mit der kostenlosen Nutzung wirbt, verweisen einige Schriften dennoch auf andere Anbieter, wo trotzdem eine Geb\u00fchr notwendig ist.",
+    "visualization": [],
     "style": [
       "Ausgefallen"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Mittel",
-    "software": [],
     "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./befonts.png"
-  },
-  {
-    "name": "Rawpixel",
-    "descshort": "Kostenpflichtige Auswahl jeglicher Art von Bildmaterialien",
-    "desclong": "Rawpixel ist ein geordnetes Sammelsurium jeglicher Art von Bildmaterialien. Dazu geh\u00f6ren Fotografien, Grafiken, Hintergr\u00fcnde, Vektorgrafiken, Mockups, Socialmediabeitr\u00e4ge und noch viele weitere Vorlagen. Dabei punktet Rawpixel durch seine zeitgem\u00e4sse, modische Art. Eine grosse Menge der Bilder kann kostenlos konsumiert werden, w\u00e4hrend f\u00fcr ein Qualit\u00e4tsupgrade der Bilder sowie einer erweiterten Auswahl an Vorlagen ein Abonnement erworben werden muss. Dieses Abonnement startet bei monatlichen $ 3, welches auf die Premiumvariante f\u00fcr $ 19 ausgebaut werden kann. Neben Abonnements bietet Rawpixel f\u00fcr den Gebrauch auch einmalige Kosten an, weshalb mit einmaligen $ 149 f\u00fcr den pers\u00f6nlichen Gebrauch, respektive $ 1000 f\u00fcr den kommerziellen Gebrauch ein unlimitierter Zugang erm\u00f6glicht wird.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos",
-      "Kostenpflichtig"
-    ],
-    "link": "https://www.rawpixel.com/",
-    "visualization": [],
-    "output": [],
+    "screenshot": "./befonts.png",
+    "descshort": "Onlineplattform f\u00fcr den kostenlosen Download von Schriftarten",
     "mediatype": [
-      "Fotos",
-      "Icons / Vectorgrafiken"
+      "Schriften"
     ],
-    "style": [
-      "Modern"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "von $ 0 bis $ 1000",
-    "screenshot": "./rawpixel.png"
-  },
-  {
-    "name": "LibreStock",
-    "descshort": "Sammlung von lizenzfreien Fotos und Videos verschiedenster Plattformen",
-    "desclong": "LibreStock wirkt auf den ersten Blick wie s\u00e4mtliche andere online Fotodienstleister. Der grosse Unterschied ist jedoch, dass LibreStock die grossen Datenbanken vereint und dem Nutzer versucht, die Suche nach dem passenden Bild zu vereinfachen. Dabei kann man durch die Galerie navigieren und durch den Klick auf das Bild wird man auf die entsprechende Webseite verwiesen. Gerade diese Vorgehensweise hat auch seine T\u00fccken, da bei Ver\u00e4nderung der URL oder einem Update der entsprechenden Seite, diese nicht mehr aufgerufen werden kann. Dennoch erm\u00f6glicht die kostenlose Nutzung von Librestock einen schnellen und einfachen Suchvorgang f\u00fcr lizenzfreie Fotos. Dieselbe Funktion gibt es auch f\u00fcr Videos.",
-    "datalocation": [],
-    "licenceuni": "",
+    "link": "https://befonts.com/",
     "licence": [
       "Kostenlos"
     ],
-    "link": "https://www.librestock.com/",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "Befonts",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "von $ 0 bis $ 1000.00",
+    "desclong": "Rawpixel ist ein geordnetes Sammelsurium jeglicher Art von Bildmaterialien. Dazu geh\u00f6ren Fotografien, Grafiken, Hintergr\u00fcnde, Vektorgrafiken, Mockups, Socialmediabeitr\u00e4ge und noch viele weitere Vorlagen. Dabei punktet Rawpixel durch seine zeitgem\u00e4sse, modische Art. Eine grosse Menge der Bilder kann kostenlos konsumiert werden, w\u00e4hrend f\u00fcr ein Qualit\u00e4tsupgrade der Bilder sowie einer erweiterten Auswahl an Vorlagen ein Abonnement erworben werden muss. Dieses Abonnement startet bei monatlichen $ 3.00, welches auf die Premiumvariante f\u00fcr $ 19 ausgebaut werden kann. Neben Abonnements bietet Rawpixel f\u00fcr den Gebrauch auch einmalige Kosten an, weshalb mit einmaligen $ 149.00 f\u00fcr den pers\u00f6nlichen Gebrauch, respektive $ 1000 f\u00fcr den kommerziellen Gebrauch ein unlimitierter Zugang erm\u00f6glicht wird.",
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./rawpixel.png",
+    "descshort": "Kostenpflichtige Auswahl jeglicher Art von Bildmaterialien",
+    "mediatype": [
+      "Fotos",
+      "Icons / Vektorgrafiken"
+    ],
+    "link": "https://www.rawpixel.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Rawpixel",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Kostenlos",
+    "desclong": "LibreStock wirkt auf den ersten Blick wie s\u00e4mtliche andere online Fotodienstleister. Der grosse Unterschied ist jedoch, dass LibreStock die grossen Datenbanken vereint und dem Nutzer versucht, die Suche nach dem passenden Bild zu vereinfachen. Dabei kann man durch die Galerie navigieren und durch den Klick auf das Bild wird man auf die entsprechende Webseite verwiesen. Gerade diese Vorgehensweise hat auch seine T\u00fccken, da bei Ver\u00e4nderung der URL oder einem Update der entsprechenden Seite, diese nicht mehr aufgerufen werden kann. Dennoch erm\u00f6glicht die kostenlose Nutzung von Librestock einen schnellen und einfachen Suchvorgang f\u00fcr lizenzfreie Fotos. Dieselbe Funktion gibt es auch f\u00fcr Videos.",
+    "visualization": [],
+    "style": [
+      "Klassisch"
+    ],
+    "plattform": [],
+    "screenshot": "./librestock.png",
+    "descshort": "Sammlung von lizenzfreien Fotos und Videos verschiedenster Plattformen",
     "mediatype": [
       "Fotos",
       "Videos"
     ],
-    "style": [
-      "Klassisch"
-    ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
-    "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./librestock.png"
-  },
-  {
-    "name": "Reshot",
-    "descshort": "Kostenlose, lizenzfreie und trendige Fotografien",
-    "desclong": "Reshot verschmilzt Moderne mit der Gratisdienstleistung von Fotos. Dabei ist das Konzept minimalistisch aber gerade deshalb einfach zu handhaben. Reshot fokussiert sich haupts\u00e4chlich auf Fotografien, welche von Fotografen lizenzfrei zur Verf\u00fcgung gestellt werden. Die Auswahl f\u00e4llt im Vergleich zu den grossen kostenpflichtigen Konkurrenten zwar geringer aus, jedoch weiss Reshot mit einer unglaublichen Qualit\u00e4t an Fotos zu \u00fcberzeugen. Wie bereits erw\u00e4hnt, sind s\u00e4mtliche Fotografien lizenzfrei und kostenlos zum Downloaden und sowohl f\u00fcr kommerzielle Zwecke als auch f\u00fcr den privaten Gebrauch frei verf\u00fcgbar.",
-    "datalocation": [],
-    "licenceuni": "",
+    "link": "https://www.librestock.com/",
     "licence": [
       "Kostenlos"
     ],
-    "link": "https://www.reshot.com/",
-    "visualization": [],
+    "licenceuni": "",
+    "name": "LibreStock",
+    "datalocation": [],
+    "complexity": "",
     "output": [],
-    "mediatype": [
-      "Fotos"
-    ],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Mittel",
+    "pricing": "Kostenlos",
+    "desclong": "Reshot verschmilzt Moderne mit der Gratisdienstleistung von Fotos. Dabei ist das Konzept minimalistisch aber gerade deshalb einfach zu handhaben. Reshot fokussiert sich haupts\u00e4chlich auf Fotografien, welche von Fotografen lizenzfrei zur Verf\u00fcgung gestellt werden. Die Auswahl f\u00e4llt im Vergleich zu den grossen kostenpflichtigen Konkurrenten zwar geringer aus, jedoch weiss Reshot mit einer unglaublichen Qualit\u00e4t an Fotos zu \u00fcberzeugen. Wie bereits erw\u00e4hnt, sind s\u00e4mtliche Fotografien lizenzfrei und kostenlos zum Downloaden und sowohl f\u00fcr kommerzielle Zwecke als auch f\u00fcr den privaten Gebrauch frei verf\u00fcgbar.",
+    "visualization": [],
     "style": [
       "Modern"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Mittel",
-    "software": [],
     "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./reshot.png"
-  },
-  {
-    "name": "Stocksnap",
-    "descshort": "Lizenzfreien Zugang auf ausgew\u00e4hltes Fotomaterial",
-    "desclong": "Stocksnap ist eine weitere Plattform, welche verspricht, dass s\u00e4mtliche auf der Webseite findende Fotografien lizenzfrei heruntergeladen werden k\u00f6nnen und anschliessend nach eigenen Bed\u00fcrfnissen frei kopiert, angepasst, versendet und sogar f\u00fcr kommerzielle Projekte verwendet werden d\u00fcrfen. Die Auswahl ist enorm gross und gerade deshalb ist die Qualit\u00e4t nicht f\u00fcr alle Produkte gew\u00e4hrleistet. Nichtsdestotrotz ist es durch die zahlreichen Suchfunktionen m\u00f6glich, trotz der gewaltigen Datenmenge das passende Bild zu finden.",
-    "datalocation": [],
-    "licenceuni": "",
-    "licence": [
-      "Kostenlos"
-    ],
-    "link": "https://stocksnap.io/",
-    "visualization": [],
-    "output": [],
+    "screenshot": "./reshot.png",
+    "descshort": "Kostenlose, lizenzfreie und trendige Fotografien",
     "mediatype": [
       "Fotos"
     ],
+    "link": "https://www.reshot.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Reshot",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Gross",
+    "pricing": "Kostenlos",
+    "desclong": "Stocksnap ist eine weitere Plattform, welche verspricht, dass s\u00e4mtliche auf der Webseite findende Fotografien lizenzfrei heruntergeladen werden k\u00f6nnen und anschliessend nach eigenen Bed\u00fcrfnissen frei kopiert, angepasst, versendet und sogar f\u00fcr kommerzielle Projekte verwendet werden d\u00fcrfen. Die Auswahl ist enorm gross und gerade deshalb ist die Qualit\u00e4t nicht f\u00fcr alle Produkte gew\u00e4hrleistet. Nichtsdestotrotz ist es durch die zahlreichen Suchfunktionen m\u00f6glich, trotz der gewaltigen Datenmenge das passende Bild zu finden.",
+    "visualization": [],
     "style": [
       "Klassisch"
     ],
-    "interactive": "",
-    "complexity": "",
-    "selection": "Gross",
-    "software": [],
     "plattform": [],
-    "pricing": "Gratis",
-    "screenshot": "./stocksnap.png"
+    "screenshot": "./stocksnap.png",
+    "descshort": "Lizenzfreien Zugang auf ausgew\u00e4hltes Fotomaterial",
+    "mediatype": [
+      "Fotos"
+    ],
+    "link": "https://stocksnap.io/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Stocksnap",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
   }
 ]

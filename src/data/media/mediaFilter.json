@@ -1,30 +1,30 @@
 [
   {
-    "title": "Medientyp",
-    "ref": "mediatype",
     "items": [
       "Fotos",
-      "Icons / Vectorgrafiken",
+      "Icons / Vektorgrafiken",
       "Musik",
       "Schriften",
       "Videos"
-    ]
+    ],
+    "ref": "mediatype",
+    "title": "Medientyp"
   },
   {
-    "title": "Stil",
-    "ref": "style",
     "items": [
       "Ausgefallen",
       "Klassisch",
       "Modern"
-    ]
+    ],
+    "ref": "style",
+    "title": "Stil"
   },
   {
-    "title": "Lizenz",
-    "ref": "licence",
     "items": [
       "Kostenlos",
       "Kostenpflichtig"
-    ]
+    ],
+    "ref": "licence",
+    "title": "Lizenz"
   }
 ]
