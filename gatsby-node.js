@@ -9,7 +9,7 @@ exports.createPages = ({ actions }) => {
 
   dataTools.forEach(tool => {
     // gatsby-node.js can not use ES6 because node doesn't yet support it. This logic is taken from src/lib/urlCleaner
-    var path = tool.name.replace(/[^a-zA-Z0-9-_]/g, "")
+    let path = tool.name.replace(/[^a-zA-Z0-9-_]/g, "").toLowerCase()
     createPage({
       path,
       component: templateTool,
@@ -19,7 +19,7 @@ exports.createPages = ({ actions }) => {
 
   dataMedia.forEach(media => {
     // gatsby-node.js can not use ES6 because node doesn't yet support it. This logic is taken from src/lib/urlCleaner
-    var path = media.name.replace(/[^a-zA-Z0-9-_]/g, "")
+    let path = media.name.replace(/[^a-zA-Z0-9-_]/g, "").toLowerCase()
     createPage({
       path,
       component: templateMedia,
