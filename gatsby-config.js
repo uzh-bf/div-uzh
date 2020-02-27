@@ -6,13 +6,18 @@
 const path = require(`path`)
 
 module.exports = {
-  siteMetadata: {
-    title: `Digitale Visualisierung`,
-    description: ``,
-    author: `Dimitri Kohler`,
-    siteUrl: `https://www.div.uzh.ch`,
-  },
   plugins: [
+    {
+      resolve: `gatsby-plugin-gtag-outbound`,
+      options: {
+        // The property ID; the tracking code won't be generated without it
+        trackingId: "UA-33258666-22",
+        // Defines where to place the tracking script - `true` in the head and `false` in the body
+        head: false,
+        // Setting this parameter is optional
+        anonymize: true,
+      },
+    },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
@@ -41,19 +46,6 @@ module.exports = {
         stylesProvider: {
           injectFirst: true,
         },
-      },
-    },
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        // The property ID; the tracking code won't be generated without it
-        trackingId: "UA-33258666-22",
-        // Defines where to place the tracking script - `true` in the head and `false` in the body
-        head: true,
-        // Setting this parameter is optional
-        anonymize: true,
-        // Setting this parameter is also optional
-        respectDNT: true,
       },
     },
     `gatsby-plugin-react-helmet`,
