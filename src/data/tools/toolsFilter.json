@@ -1,7 +1,5 @@
 [
   {
-    "title": "Visualisierungsform",
-    "ref": "visualization",
     "items": [
       "3D-Modell",
       "Animation",
@@ -12,37 +10,40 @@
       "Pr\u00e4sentation",
       "Screen-Recording",
       "Wordle"
-    ]
+    ],
+    "ref": "visualization",
+    "title": "Visualisierungsform"
   },
   {
-    "title": "Output",
-    "ref": "output",
     "items": [
       "Bild",
       "Code",
+      "Inspiration",
       "PDF",
       "PowerPoint",
       "Video",
-      "Website / iframe to embed"
-    ]
+      "Website / iFrame to Embed"
+    ],
+    "ref": "output",
+    "title": "Output"
   },
   {
-    "title": "Softwaretyp",
-    "ref": "software",
     "items": [
       "Code-basiert",
       "Online-Tool",
       "Software / App"
-    ]
+    ],
+    "ref": "software",
+    "title": "Softwaretyp"
   },
   {
-    "title": "Plattform",
-    "ref": "plattform",
     "items": [
       "Android",
       "Mac",
       "Windows",
       "iOS"
-    ]
+    ],
+    "ref": "plattform",
+    "title": "Plattform"
   }
 ]

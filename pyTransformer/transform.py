@@ -12,7 +12,7 @@ with open("tools.json", 'r') as f:
 
   items = json.load(f)
   for item in items:
-    item.pop("timestamp")
+    item.pop("added")
     item["name"] = item.pop("name")
     item["descshort"] = item.pop("beschreibungKurz1Satz")
     item["desclong"] = item.pop("beschreibungLangWenigeStze")
@@ -24,7 +24,7 @@ with open("tools.json", 'r') as f:
     item["output"] = item.pop("outputfile").split(", ")
     item["mediatype"] = []
     item["style"] = []
-    item["interactive"] = item.pop("ineraktiverOutput")
+    item["interactive"] = item.pop("interaktiverOutput")
     item["complexity"] = item.pop("komplexittBitteWhlen")
     item["selection"] = ""
     item["software"] = item.pop("softwareTypBitteWhlen").split(", ")

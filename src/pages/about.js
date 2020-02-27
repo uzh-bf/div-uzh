@@ -1,6 +1,7 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { Link } from "gatsby"
+import { OutboundLink } from "gatsby-plugin-google-analytics"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
@@ -88,8 +89,9 @@ function createTCContent(color) {
       <br/>
       <br/>
       Neben der Betreuung diverser Vorlesungen führt das TC immer wieder innovative Projekte im Bereich der
-      Hochschullehre durch. So entwickelte das TC unter anderem den Klicker (<a
-      href="https://www.klicker.uzh.ch" style={{ color: color, textDecoration: "none" }}>www.klicker.uzh.ch</a>) sowie
+      Hochschullehre durch. So entwickelte das TC unter anderem den Klicker (<OutboundLink
+      href="https://www.klicker.uzh.ch" style={{ color: color, textDecoration: "none" }} rel="noopener noreferrer"
+      target="_blank">www.klicker.uzh.ch</OutboundLink>) sowie
       einen Massive Open Online Course (“Das liebe Geld
       - Finance im Alltag” auf Coursera). Das Projekt «Digitale Visualisierung zur Verbesserung der Hochschullehre» ist
       ein weiterer Schritt zur Förderung der Lehre innerhalb des Instituts und darüber hinaus.
