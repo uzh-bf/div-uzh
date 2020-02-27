@@ -82,11 +82,6 @@ function PageFooter() {
                 <b>&gt;</b> Über div
               </Typography>
             </Link>
-            <Link style={linkStyle} to="/impressum">
-              <Typography>
-                <b>&gt;</b> Impressum
-              </Typography>
-            </Link>
           </Grid>
         </Grid>
       </Box>

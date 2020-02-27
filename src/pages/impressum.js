@@ -34,7 +34,7 @@ function createHerausgeber() {
 function createHerausgeberContent() {
   return (
     <Typography variant="body1">
-      Teaching Center - Institut für Banking and Finance
+      Teaching Center - Institut für Banking und Finance
     </Typography>
   )
 }
