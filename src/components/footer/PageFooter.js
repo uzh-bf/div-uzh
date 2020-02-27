@@ -1,6 +1,7 @@
 import React from "react"
 import { Link } from "gatsby"
 
+import { OutboundLink } from "gatsby-plugin-google-analytics"
 import uzh_logo from "../../images/footer/uzh.svg"
 import swissuni_logo from "../../images/footer/swissuni.svg"
 import { Box, Divider, Grid, Typography } from "@material-ui/core"
@@ -28,9 +29,9 @@ function PageFooter() {
             <br/>
             <Grid container spacing="3">
               <Grid item xs="12" sm="6" md="12" lg="6">
-                <a href="https://www.uzh.ch">
+                <OutboundLink href="https://www.uzh.ch">
                   <img src={uzh_logo} alt="UZH Logo" width="90%"/>
-                </a>
+                </OutboundLink>
               </Grid>
               <Grid item xs="12" sm="6" md="12" lg="6">
                 <Box
@@ -39,13 +40,13 @@ function PageFooter() {
                   alignItems="center"
                   justifyContent="center"
                 >
-                  <a href="https://www.swissuniversities.ch">
+                  <OutboundLink href="https://www.swissuniversities.ch">
                     <img
                       src={swissuni_logo}
                       alt="Swissuniversities"
                       width="90%"
                     />
-                  </a>
+                  </OutboundLink>
                 </Box>
               </Grid>
             </Grid>

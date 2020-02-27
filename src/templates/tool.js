@@ -4,6 +4,7 @@ import { graphql } from "gatsby"
 import Img from "gatsby-image"
 //components
 import DefaultLayout from "../components/DefaultLayout"
+import { OutboundLink } from "gatsby-plugin-google-analytics"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
@@ -70,8 +71,8 @@ function createDetail(name, value) {
 function generateLink(link, color) {
   return (
     <Typography variant="subtitle1">
-      <a href={link} target="_blank" rel="noopener noreferrer"
-         style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</a>
+      <OutboundLink href={link} target="_blank" rel="noopener noreferrer"
+                    style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</OutboundLink>
     </Typography>
   )
 }
