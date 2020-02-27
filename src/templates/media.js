@@ -70,7 +70,7 @@ function generateLink(link, color) {
   return (
     <Typography variant="subtitle1">
       <OutboundLink href={link} target="_blank" rel="noopener noreferrer"
-      ><b>&gt;</b> Link zur Seite</OutboundLink>
+                    style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</OutboundLink>
     </Typography>
   )
 }
