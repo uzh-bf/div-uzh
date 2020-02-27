@@ -1350,7 +1350,7 @@
     ],
     "complexity": "Tief",
     "output": [
-      "-"
+      "Inspiration"
     ],
     "interactive": "Nein",
     "plattform": [
@@ -1383,7 +1383,7 @@
     ],
     "complexity": "Tief",
     "output": [
-      "-"
+      "Inspiration"
     ],
     "interactive": "Nein",
     "plattform": [
@@ -1442,7 +1442,8 @@
     "desclong": "Das Mindmap ist eine psychologische Technik, welche dem Prinzip der Assoziation folgt und der Kategorisierung von Gedanken dient. Durch die zunehmende Beliebtheit dieser Technik entstanden auch vermehrt Webanbieter, welche das Erstellen solcher Mindmaps vereinfachen. Einer dieser Webanbieter ist Mindmup. Da es sich um eine Onlineanwendung handelt, k\u00f6nnen mehrere Personen gleichzeitig an einem Projekt arbeiten. Die Dateien sind kompatibel mit Google Drive. Mindmup ist grunds\u00e4tzlich kostenlos, f\u00fcr weiterf\u00fchrende Funktionen wie beispielsweise unbegrenzte Datenmengen sind Pakete ab $ 2.99 pro Monat erh\u00e4ltlich.",
     "visualization": [
       "Chart",
-      "Grafik"
+      "Grafik",
+      "Map"
     ],
     "style": [],
     "name": "Mindmup",
@@ -1582,7 +1583,7 @@
     "licenceuni": "Nein",
     "desclong": "Mit Tricider kann auf einfache Art und Weise ein Brainstorming zu einem selbst gew\u00e4hlten Thema durchgef\u00fchrt werden. Teilnehmer k\u00f6nnen Vorschl\u00e4ge geben, bewerten und kommentieren. Die Nutzung ist kostenlos und eignet sich f\u00fcr eine unbegrenzte Anzahl an Nutzer. Der grosse Vorteil hierbei ist, dass man Ideen von vielen Personen gleichzeitig sammeln kann und dies ohne direkt anwesend zu sein. Durch einen Link kann man Teilnehmer zugriff auf die Umfrage geben welche man zeitlich begrenzen kann. Speziell zu erw\u00e4hnen ist, dass die Umfragen in Webseiten eingebettet werden k\u00f6nnen.",
     "visualization": [
-      "-"
+      "Map"
     ],
     "style": [],
     "name": "Tricider",
