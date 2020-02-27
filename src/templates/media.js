@@ -2,9 +2,9 @@ import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby"
 import Img from "gatsby-image"
+import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 //components
 import DefaultLayout from "../components/DefaultLayout"
-import { OutboundLink } from "gatsby-plugin-google-analytics"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
@@ -69,8 +69,8 @@ function createDetail(name, value) {
 function generateLink(link, color) {
   return (
     <Typography variant="subtitle1">
-      <OutboundLink> href={link} target="_blank" rel="noopener noreferrer"
-        style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</OutboundLink>
+      <OutboundLink href={link} target="_blank" rel="noopener noreferrer"
+      ><b>&gt;</b> Link zur Seite</OutboundLink>
     </Typography>
   )
 }
