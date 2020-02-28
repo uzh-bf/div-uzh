@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react"
-import { Box, Fab, Grow } from "@material-ui/core"
+import { Box, Button, Grow } from "@material-ui/core"
 import ExpandLessOutlinedIcon from "@material-ui/icons/ExpandLessOutlined"
 
 function ScrollToTop() {
@@ -16,9 +16,10 @@ function ScrollToTop() {
     return (
       <Grow in={true} mountOnEnter unmountOnExit>
         <Box style={{ position: "fixed", bottom: "2rem", right: "2rem", cursor: "pointer" }}>
-          <Fab onClick={scrollToTop()} variant="contained" color="secondary" style={{ borderRadius: 0 }}>
+          <Button onClick={scrollToTop()} disableElevation variant="contained" color="secondary"
+                  style={{ borderRadius: 0, height: "60px", width: "60px" }}>
             <ExpandLessOutlinedIcon/>
-          </Fab>
+          </Button>
         </Box>
       </Grow>
     )
