@@ -6,6 +6,7 @@ import "../styles/fonts.css"
 
 import PageHeader from "./header/PageHeader"
 import PageFooter from "./footer/PageFooter"
+import ScrollToTop from "./scroll/ScrollToTop"
 
 
 const theme = createMuiTheme({
@@ -17,7 +18,7 @@ const theme = createMuiTheme({
       contrastText: "#000",
     },
     secondary: {
-      main: "#87103f",
+      main: "#a65a80",
       contrastText: "#fff",
     }
   },
@@ -97,6 +98,7 @@ function DefaultLayout({children, background, tag}) {
             </Box>
           </Box>
         </Box>
+        <ScrollToTop/>
       </ThemeProvider>
     </NoSsr>
   );
