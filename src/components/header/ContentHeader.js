@@ -8,8 +8,8 @@ function Header(props) {
   return (
     <Box marginBottom="30px">
       {createBack()}
-      <Grid container mx="auto" spacing="3" alignItems="flex-end" justify="bottom">
-        <Grid item xs="0" sm="0" md="3" lg="3">
+      <Grid container mx="auto" spacing={3} alignItems="flex-end">
+        <Grid item xs={false} sm={false} md={3} lg={3}>
           <Box style={{
             background: color,
             width: "100%",
@@ -17,7 +17,7 @@ function Header(props) {
             position: "relative",
           }}/>
         </Grid>
-        <Grid item xs="12" sm="12" md="9" lg="9">
+        <Grid item xs={12} sm={12} md={9} lg={9}>
           <Typography variant="h1">{props.title}</Typography>
           <Typography variant="subtitle1">{props.subtitle}</Typography>
         </Grid>

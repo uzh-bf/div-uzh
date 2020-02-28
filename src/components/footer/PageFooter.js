@@ -16,24 +16,23 @@ function PageFooter() {
       <Box paddingBottom="20px">
         <Grid
           container
-          justifyAlignment="flex-start"
           mx="auto"
-          spacing="3"
+          spacing={3}
           alignItems="flex-start"
           justify="center"
         >
-          <Grid item xs="12" sm="12" md="4" lg="6">
+          <Grid item xs={12} sm={12} md={4} lg={6}>
             <Typography>
               <b>Die Partner</b>
             </Typography>
             <br/>
-            <Grid container spacing="3">
-              <Grid item xs="12" sm="6" md="12" lg="6">
+            <Grid container spacing={3}>
+              <Grid item xs={12} sm={6} md={12} lg={6}>
                 <OutboundLink href="https://www.uzh.ch">
                   <img src={uzh_logo} alt="UZH Logo" width="90%"/>
                 </OutboundLink>
               </Grid>
-              <Grid item xs="12" sm="6" md="12" lg="6">
+              <Grid item xs={12} sm={6} md={12} lg={6}>
                 <Box
                   display="flex"
                   height="100%"
@@ -51,7 +50,7 @@ function PageFooter() {
               </Grid>
             </Grid>
           </Grid>
-          <Grid item xs="12" sm="6" md="4" lg="3">
+          <Grid item xs={12} sm={6} md={4} lg={3}>
             <Typography>
               <b>Das Projekt</b>
             </Typography>
@@ -63,7 +62,7 @@ function PageFooter() {
               mitfinanziert.
             </Typography>
           </Grid>
-          <Grid item xs="12" sm="6" md="4" lg="3">
+          <Grid item xs={12} sm={6} md={4} lg={3}>
             <Typography>
               <b>Der Aufbau</b>
             </Typography>

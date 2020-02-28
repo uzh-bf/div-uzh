@@ -18,7 +18,7 @@ function GridTile (props) {
               <Typography variant="subtitle2" color="primary">{data.descshort}</Typography>
               <br/>
               {props.chips.map(chip => (
-                <Chip style={{ borderRadius: "8px", marginRight: "8px", marginBottom: "8px" }} label={chip}
+                <Chip key={chip} style={{ borderRadius: "8px", marginRight: "8px", marginBottom: "8px" }} label={chip}
                       variant="outlined" color="primary"/>))}
             </Box>
           </CardActionArea>

@@ -26,7 +26,8 @@ function OwnTabs({ selectedTab, dispatch, tabs, expand }) {
     return Object.keys(tabs).map(name => {
         let nameString = name.toString()
         return (
-          <Box style={nameString === selectedTab ? { background: "white" } : { background: "#F088A5" }} flex="1">
+          <Box key={nameString} style={nameString === selectedTab ? { background: "white" } : { background: "#F088A5" }}
+               flex={1}>
             <Button
               style={getStyling(nameString, selectedTab)}
               onClick={handleOnClick(nameString)} fullWidth>

@@ -31,7 +31,8 @@ function Lunchtalks() {
 
 function createContent(data, title, isMobile) {
   return data.edges.map(({ node }) => (
-      <ContentRow desc={createTalkDesc(node)} content={createTalkContent(node, pickColor(title), isMobile)}/>
+      <ContentRow key={node.title} desc={createTalkDesc(node)}
+                  content={createTalkContent(node, pickColor(title), isMobile)}/>
     ),
   )
 }
@@ -53,13 +54,13 @@ function createTalkDesc(rowData) {
 
 function createTalkContent(rowData, color, isMobile) {
   return (
-    <Grid container justifyAlignment="flex-start" spacing="3">
-      <Grid item xs="12" sm="6" md="5" lg="5">
+    <Grid container spacing={3}>
+      <Grid item xs={12} sm={6} md={5} lg={5}>
         <a href={rowData.link} rel="noopener noreferrer" target="_blank">
           <Img fluid={rowData.picture.childImageSharp.fluid}/>
         </a>
       </Grid>
-      <Grid item xs="12" sm="6" md="7" lg="7">
+      <Grid item xs={12} sm={6} md={7} lg={7}>
         <Typography variant="body1">
           {rowData.text}
           <br/>

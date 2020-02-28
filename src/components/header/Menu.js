@@ -38,7 +38,7 @@ function PageMenu() {
 
   function createMenuItemsDesktop(linkItems) {
     return linkItems.map(item => (
-        <Box marginLeft="20px">
+        <Box marginLeft="20px" key={item.key}>
           <MenuItem component={Link} to={item.link} activeStyle={{ boxShadow: "0 1px 0 0 white" }}>
             <Typography color="primary">{item.key}</Typography>
           </MenuItem>
@@ -49,7 +49,7 @@ function PageMenu() {
 
   function createMenuItemsMobile(linkItems) {
     return linkItems.map(item => (
-      <Box>
+      <Box key={item.key}>
         <MenuItem onClick={toggleDrawer(false)} component={Link} to={item.link}
                   activeStyle={{ boxShadow: "0 1px 0 0 black" }}>
           {item.key}

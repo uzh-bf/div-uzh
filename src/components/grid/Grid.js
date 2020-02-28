@@ -8,13 +8,13 @@ function TileGrid (props) {
   let result = findData(props.filter, props.data, props.filterSettings)
   if (result.length > 0) {
     return (
-      <Grid container justifyAlignment="flex-start" mx="auto">
+      <Grid container mx="auto">
         {
           result.map((node) => (
-              <Grid item xs="12" sm="6" md="4" lg="3">
+              <Grid item xs={12} sm={6} md={4} lg={3} key={node.name}>
                 <GridTile key={node.name} data={node} chips={node[props.chipKey]}/>
               </Grid>
-            )
+            ),
           )
         }
       </Grid>
