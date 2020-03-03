@@ -92,10 +92,13 @@ function PageFooter() {
           <Link style={linkStyle} to="/impressum">
             Impressum und Datenschutzerklärung
           </Link>
+          {" "}|{" "}
+          <a href="mailto:patrick.meyer@bf.uzh.ch?subject=Feedback%20Digitale%20Visualisierung"
+             style={linkStyle}>Kontakt</a>
         </Typography>
       </Box>
     </Box>
   )
-}
+}// TODO: Remove contact info when there is a form
 
 export default PageFooter

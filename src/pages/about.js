@@ -23,7 +23,7 @@ function About() {
         <ContentRow desc={createProjectDesc()} content={createProjectContent()}/>
         <ContentRow desc={createBuildingblocksDesc()} content={createBuildingblocksContent(color)}/>
         <ContentRow desc={createTCDesc()} content={createTCContent(color)}/>
-        <ContentRow desc={createTeamDesc()} content={createTeamContent()}/>
+        <ContentRow desc={createTeamDesc()} content={createTeamContent(color)}/>
       </DefaultLayout>
     </>
   )
@@ -108,54 +108,63 @@ function createTeamDesc() {
   )
 }
 
-function createTeamContent() {
+function createTeamContent(color) {
   return (
-    <Grid container spacing={3}>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Alexander F. Wagner</b>
-          <br/>
-          Prof. Dr.
-        </Typography>
+    <>
+      <Grid container spacing={3}>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Alexander F. Wagner</b>
+            <br/>
+            Prof. Dr.
+          </Typography>
+        </Grid>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Patrick Meyer</b>
+            <br/>
+            Projektleitung (Phase I und II)
+          </Typography>
+        </Grid>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Mirko Reichlin</b>
+            <br/>
+            Projektleitung (Phase I)
+          </Typography>
+        </Grid>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Lisa Liechti</b>
+            <br/>
+            Projektleitung (Phase II)
+          </Typography>
+        </Grid>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Dimitri Kohler</b>
+            <br/>
+            Entwickler
+          </Typography>
+        </Grid>
+        <Grid item xs={12} sm={6} md={4} lg={4}>
+          <Typography variant="body1">
+            <b>Julian Müller</b>
+            <br/>
+            Projektmitarbeiter
+          </Typography>
+        </Grid>
       </Grid>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Patrick Meyer</b>
-          <br/>
-          Projektleitung (Phase I und II)
-        </Typography>
-      </Grid>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Mirko Reichlin</b>
-          <br/>
-          Projektleitung (Phase I)
-        </Typography>
-      </Grid>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Lisa Liechti</b>
-          <br/>
-          Projektleitung (Phase II)
-        </Typography>
-      </Grid>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Dimitri Kohler</b>
-          <br/>
-          Entwickler
-        </Typography>
-      </Grid>
-      <Grid item xs={12} sm={6} md={4} lg={4}>
-        <Typography variant="body1">
-          <b>Julian Müller</b>
-          <br/>
-          Projektmitarbeiter
-        </Typography>
-      </Grid>
-    </Grid>
+      <br/>
+      <br/>
+      <Typography variant="body1">
+        <b>Fragen oder Anregungen?</b> Kontaktiere uns <a
+        href="mailto:patrick.meyer@bf.uzh.ch?subject=Feedback%20Digitale%20Visualisierung"
+        style={{ color: color, textDecoration: "none" }}>hier</a>.
+      </Typography>
+    </>
   )
-}
+} //TODO: Remove Contact Info if there is a form
 
 function createBlock1(color) {
   return (
