@@ -20,6 +20,7 @@ function Impressum() {
         <ContentRow desc={createRedaktion()} content={createRedaktionContent()}/>
         <ContentRow desc={createWebmaster()} content={createWebmasterContent()}/>
         <ContentRow desc={createDatenschutz()} content={createDatenschutzContent()}/>
+        <ContentRow desc={createDatenschutzLogRocket()} content={createDatenschutzContentLogRocket()}/>
       </DefaultLayout>
     </>
   )
@@ -94,6 +95,26 @@ function createDatenschutzContent() {
       Daten von Google zusammengeführt.
       Durch die Nutzung dieser Website erklären Sie sich mit der Bearbeitung der über Sie erhobenen Daten durch Google
       in der zuvor beschriebenen Art und Weise und zu dem zuvor benannten Zweck einverstanden.
+    </Typography>
+  )
+}
+
+function createDatenschutzLogRocket() {
+  return (
+    <Typography variant="body1"><b>Datenschutzerklärung für die <br/> Nutzung von LogRocket</b></Typography>
+  )
+}
+
+function createDatenschutzContentLogRocket() {
+  return (
+    <Typography variant="body1">
+      Diese Website benutzt LogRocket, einen Webanalysedienst der LogRocket Inc.. LogRocket verwendet sog. “Cookies”:
+      Textdateien, die auf Ihrem Computer gespeichert werden und die eine Analyse der Benutzung der Website durch Sie
+      ermöglichen. Die durch den Cookie erzeugten Informationen über Ihre Benutzung dieser Website werden in der Regel
+      an einen Server von LogRocket in den USA übertragen und dort gespeichert.
+      Im Falle der Aktivierung der IP-Anonymisierung auf dieser Webseite wird Ihre IP-Adresse von LogRocket jedoch
+      innerhalb von Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den
+      Europäischen Wirtschaftsraum zuvor gekürzt.
     </Typography>
   )
 }
