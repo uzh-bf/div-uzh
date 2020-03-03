@@ -6,6 +6,7 @@ import "../styles/fonts.css"
 
 import PageHeader from "./header/PageHeader"
 import PageFooter from "./footer/PageFooter"
+import ScrollToTop from "./scroll/ScrollToTop"
 
 
 const theme = createMuiTheme({
@@ -17,7 +18,7 @@ const theme = createMuiTheme({
       contrastText: "#000",
     },
     secondary: {
-      main: "#87103f",
+      main: "#a65a80",
       contrastText: "#fff",
     }
   },
@@ -32,12 +33,6 @@ const theme = createMuiTheme({
       fontFamily: "\"Bitter\", sans-serif",
       fontSize: "2.2em",
       fontWeight: "fontWeightBold",
-    },
-    h5: {
-      fontFamily: "\"Bitter\", sans-serif",
-      fontSize: "1em",
-      paddingLeft: "0.35em",
-      fontWeight: "300",
     },
     subtitle1: {
       fontSize: "1.3em",
@@ -66,12 +61,27 @@ const theme = createMuiTheme({
     MuiCheckbox: {
       root: {
         color: "black",
-        padding: "0.1em",
+        paddingTop: "5px",
+        paddingBottom: "5px",
       },
     },
     MuiMenuItem: {
       root: {
         fontSize: "1em",
+      },
+    },
+    MuiFormLabel: {
+      root: {
+        fontFamily: "\"Bitter\", sans-serif",
+        fontSize: "1em",
+        fontWeight: "300",
+        paddingBottom: "5px",
+      },
+    },
+    MuiFormControlLabel: {
+      label: {
+        fontSize: "0.8em",
+        fontWeight: "300",
       },
     },
   },
@@ -97,6 +107,7 @@ function DefaultLayout({children, background, tag}) {
             </Box>
           </Box>
         </Box>
+        <ScrollToTop/>
       </ThemeProvider>
     </NoSsr>
   );

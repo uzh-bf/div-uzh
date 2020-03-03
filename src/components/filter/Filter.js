@@ -79,7 +79,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
           <Button disabled={filter.length < 1} onClick={() => setFilter([])}><ClearOutlinedIcon
             style={{ marginRight: "10px" }}/> Filter löschen</Button>
         </Box>
-        <Grid container justifyAlignment="flex-start" mx="auto" spacing="3">
+        <Grid container mx="auto" spacing={3}>
           {
             getFilterColumns(
               data,
@@ -109,8 +109,8 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function getFilterColumns(data, selectedData, add, remove) {
     const columns = []
     data.edges.forEach(({ node }) =>
-      columns.push(<Grid item xs="12" sm="6" md="4" lg="3">
-        <Column key={node.title} title={node.title} items={node.items} add={add} remove={remove}
+      columns.push(<Grid item xs={12} sm={6} md={4} lg={3} key={node.title}>
+        <Column title={node.title} items={node.items} add={add} remove={remove}
                 selected={selectedData}/>
       </Grid>),
     )

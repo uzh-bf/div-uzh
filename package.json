@@ -31,6 +31,7 @@
     "gatsby-transformer-sharp": "^2.3.16",
     "hyphenated-de": "^1.2.0",
     "js-search": "^1.4.3",
+    "logrocket": "^1.0.6",
     "react": "^16.13.0",
     "react-dom": "^16.13.0",
     "react-helmet": "^5.2.1",
