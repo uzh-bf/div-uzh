@@ -6,7 +6,7 @@ import DefaultLayout from "../components/DefaultLayout"
 import LogRocket from "logrocket"
 
 function Index() {
-  LogRocket.init("q17vb4/div")
+  LogRocket.init("ql7vb4/div")
   return (
     <>
       <Helmet>

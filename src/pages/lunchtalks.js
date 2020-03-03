@@ -5,6 +5,8 @@ import { useLunchtalksQuery } from "../hooks/LunchtalksHook"
 import { pickColor } from "../lib/colorPicker"
 import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
 //components
+import Hyphenated from "react-hyphen"
+import de from "hyphenated-de"
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/ContentRow"
 import Header from "../components/header/ContentHeader"
@@ -41,7 +43,7 @@ function createTalkDesc(rowData) {
   return (
     <div>
       <Typography variant="body1"><i>{rowData.title}</i></Typography>
-      <Typography variant="body2">{rowData.subtitle}</Typography>
+      <Hyphenated language={de}><Typography variant="body2">{rowData.subtitle}</Typography></Hyphenated>
       <Typography variant="body1">
         <b>
           {rowData.name},<br/>
