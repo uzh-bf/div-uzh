@@ -12,7 +12,8 @@
       "Wordle"
     ],
     "ref": "visualization",
-    "title": "Visualisierungsform"
+    "title": "Visualisierungsform",
+    "orConnection": false
   },
   {
     "items": [
@@ -25,7 +26,8 @@
       "Website / iFrame to Embed"
     ],
     "ref": "output",
-    "title": "Output"
+    "title": "Output",
+    "orConnection": false
   },
   {
     "items": [
@@ -34,7 +36,8 @@
       "Software / App"
     ],
     "ref": "software",
-    "title": "Softwaretyp"
+    "title": "Softwaretyp",
+    "orConnection": false
   },
   {
     "items": [
@@ -44,6 +47,7 @@
       "iOS"
     ],
     "ref": "plattform",
-    "title": "Plattform"
+    "title": "Plattform",
+    "orConnection": false
   }
 ]

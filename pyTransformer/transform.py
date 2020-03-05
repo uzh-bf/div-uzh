@@ -40,22 +40,26 @@ with open("tools.json", 'r') as f:
   vis = {
     "title":"Visualisierungsform",
     "ref":"visualization",
-    "items":sorted(set(toolVis))
+    "items":sorted(set(toolVis)),
+    "orConnection":false
   }
   out = {
     "title":"Output",
    "ref":"output",
-    "items":sorted(set(toolOut))
+    "items":sorted(set(toolOut)),
+    "orConnection":false
   }
   sof = {
     "title":"Softwaretyp",
     "ref":"software",
-    "items":sorted(set(toolSof))
+    "items":sorted(set(toolSof)),
+    "orConnection":false
   }
   pla = {
     "title":"Plattform",
     "ref":"plattform",
-    "items":sorted(set(toolPla))
+    "items":sorted(set(toolPla)),
+    "orConnection":false
   }
   toolFilter.extend((vis, out, sof, pla))
 
@@ -101,17 +105,20 @@ with open("media.json", 'r') as f:
   typ = {
     "title":"Medientyp",
     "ref":"mediatype",
-    "items":sorted(set(mediaTyp))
+    "items":sorted(set(mediaTyp)),
+    "orConnection":false
   }
   sty = {
     "title":"Stil",
    "ref":"style",
-    "items":sorted(set(mediaSty))
+    "items":sorted(set(mediaSty)),
+    "orConnection":true
   }
   lic = {
     "title":"Lizenz",
     "ref":"licence",
-    "items":sorted(set(mediaLic))
+    "items":sorted(set(mediaLic)),
+    "orConnection":true
   }
   mediaFilter.extend((typ, sty, lic))
   

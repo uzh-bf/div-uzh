@@ -40,7 +40,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
     return (
       <>
         {buildFilterTab(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
-        <TileGrid filter={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
+        <TileGrid selectedData={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
                   message="Oops... leider konnten wir kein passendes Medium für dich finden!"/>
       </>
     )
@@ -50,17 +50,17 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
     return (
       <>
         {buildFilterTab(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
-        <TileGrid filter={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
+        <TileGrid selectedData={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
                   message="Oops... leider konnten wir kein passendes Werkzeug für dich finden!"/>
       </>
     )
   }
 
-  function buildFilterTab(classes, data, filter, setFilter) {
+  function buildFilterTab(classes, filterSettings, selectedData, setFilter) {
     return (
       <Box className={classes.root} marginBottom="1em">
         <Collapse in={expandFilter}>
-          {buildFilterBox(classes, data, filter, setFilter)}
+          {buildFilterBox(classes, filterSettings, selectedData, setFilter)}
         </Collapse>
         <Button onClick={() => setExpandFilter(!expandFilter)} style={{
           width: "100%",
@@ -72,25 +72,25 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
     )
   }
 
-  function buildFilterBox(classes, data, filter, setFilter) {
+  function buildFilterBox(classes, filterSettings, selectedData, setFilter) {
     return (
       <Box padding="1em 1em 1em 1em">
         <Box width="100%" align="right">
-          <Button disabled={filter.length < 1} onClick={() => setFilter([])}><ClearOutlinedIcon
+          <Button disabled={selectedData.length < 1} onClick={() => setFilter([])}><ClearOutlinedIcon
             style={{ marginRight: "10px" }}/> Filter löschen</Button>
         </Box>
         <Grid container mx="auto" spacing={3}>
           {
             getFilterColumns(
-              data,
-              filter,
-              text => {
-                let filterCopy = [...filter]
-                filterCopy.push(text)
+              filterSettings,
+              selectedData,
+              identifier => {
+                let filterCopy = [...selectedData]
+                filterCopy.push(identifier)
                 setFilter(filterCopy)
               },
-              text => {
-                setFilter(filter.filter(fil => fil !== text))
+              name => {
+                setFilter(selectedData.filter(fil => fil.name !== name))
               },
             )
           }
@@ -106,11 +106,11 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
     }
   }
 
-  function getFilterColumns(data, selectedData, add, remove) {
+  function getFilterColumns(filterSettings, selectedData, add, remove) {
     const columns = []
-    data.edges.forEach(({ node }) =>
+    filterSettings.edges.forEach(({ node }) =>
       columns.push(<Grid item xs={12} sm={6} md={4} lg={3} key={node.title}>
-        <Column title={node.title} items={node.items} add={add} remove={remove}
+        <Column category={node} add={add} remove={remove}
                 selected={selectedData}/>
       </Grid>),
     )
