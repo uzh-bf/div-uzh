@@ -56,10 +56,8 @@ function PageFooter() {
             </Typography>
             <br/>
             <Typography>
-              Das Projekt "Digitale Visualisierung zur Verbesserung der
-              Hochschullehre" wurde durch das UZH Institut für Banking und
-              Finance (IBF) durchgeführt. Swissuniversities hat das Projekt
-              mitfinanziert.
+              Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für
+              Banking und Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.
             </Typography>
           </Grid>
           <Grid item xs={12} sm={6} md={4} lg={3}>
