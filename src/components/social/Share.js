@@ -9,7 +9,7 @@ import React from "react"
 import { SocialIcon } from "react-social-icons"
 
 export default function Social() {
-  let url = window ? window.location.href : ""
+  let url = typeof window !== "undefined" ? window.location.href : ""
   return (
     <>
       <EmailShareButton url={url}>
