@@ -1,5 +1,5 @@
 import React from "react"
-import { Box, NoSsr } from "@material-ui/core"
+import { Box } from "@material-ui/core"
 import { ThemeProvider } from "@material-ui/styles"
 import { createMuiTheme } from "@material-ui/core/styles"
 import "../styles/fonts.css"
@@ -89,7 +89,6 @@ const theme = createMuiTheme({
 
 function DefaultLayout({children, background, tag}) {
   return (
-    <NoSsr>
       <ThemeProvider theme={theme}>
         <Box flexDirection="column" display="flex" height="100%">
           <Box margin="auto" width={{ xs: "95%", md: "80%", sm: "80%", lg: "1260px" }}>
@@ -109,7 +108,6 @@ function DefaultLayout({children, background, tag}) {
         </Box>
         <ScrollToTop/>
       </ThemeProvider>
-    </NoSsr>
   );
 }
 

@@ -5,7 +5,7 @@ import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
-import ContentRow from "../components/ContentRow"
+import ContentRow from "../components/content/ContentRow"
 import { pickColor } from "../lib/colorPicker"
 import { Grid, Typography } from "@material-ui/core"
 
