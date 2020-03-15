@@ -13,8 +13,8 @@ export default function Social(props) {
   let url = typeof window !== "undefined" ? window.location.href : ""
   return (
     <>
-      <EmailShareButton url={url} subject={"Digitale Visualisierung - " + name}
-                        body={"Im Werkzeugkasten zum Thema Digitale Visualisierung habe ich folgendes nützliches Tool entdeckt: " + name + "\nDas wäre doch etwas für die nächste Visualisierung.\n"}>
+      <EmailShareButton url={url} subject={"Digitale Visualisierung - " + name} separator={"\n"}
+                        body={"Im Werkzeugkasten zum Thema Digitale Visualisierung habe ich folgendes nützliches Tool entdeckt.\nDas wäre doch etwas für die nächste Visualisierung."}>
         {shareIcon("email")}
       </EmailShareButton>
 
@@ -32,7 +32,7 @@ export default function Social(props) {
         {shareIcon("twitter")}
       </TwitterShareButton>
 
-      <WhatsappShareButton url={url}
+      <WhatsappShareButton url={url} separator={"\n"}
                            title={"Das wäre doch etwas für die nächste Visualisierung: Digitale Visualisierung - " + name}>
         {shareIcon("whatsapp")}
       </WhatsappShareButton>
