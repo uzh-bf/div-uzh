@@ -17,7 +17,7 @@ export default function Content(props) {
       </Box>
       {alignLink(generateLink(data.link, pickColor(data.name)), isMobile)}
       <br/>
-      {alignLink(<Share/>, isMobile)}
+      {alignLink(<Share name={data.name} summary={data.descshort}/>, isMobile)}
       <Box marginTop="40px">
         <Img fluid={screenshot.childImageSharp.fluid}/>
       </Box>

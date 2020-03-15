@@ -8,27 +8,32 @@ import {
 import React from "react"
 import { SocialIcon } from "react-social-icons"
 
-export default function Social() {
+export default function Social(props) {
+  let name = props.name
   let url = typeof window !== "undefined" ? window.location.href : ""
   return (
     <>
-      <EmailShareButton url={url}>
+      <EmailShareButton url={url} subject={"Digitale Visualisierung - " + name}
+                        body={"Im Werkzeugkasten zum Thema Digitale Visualisierung habe ich folgendes nützliches Tool entdeckt: " + name + "\nDas wäre doch etwas für die nächste Visualisierung.\n"}>
         {shareIcon("email")}
       </EmailShareButton>
 
-      <FacebookShareButton url={url}>
+      <FacebookShareButton url={url} quote={"Digitale Visualisierung - " + name} hashtag={"visualization"}>
         {shareIcon("facebook")}
       </FacebookShareButton>
 
-      <LinkedinShareButton url={url}>
+      <LinkedinShareButton url={url} title={"Digitale Visualisierung - " + name} summary={props.summary}
+                           source={"Digitale Visualisierung"}>
         {shareIcon("linkedin")}
       </LinkedinShareButton>
 
-      <TwitterShareButton url={url}>
+      <TwitterShareButton url={url} title={"Digitale Visualisierung - " + name} via={"uzh_ibf"}
+                          hashtags={["visualization", "datavisualization"]} related={["uzh_ibf"]}>
         {shareIcon("twitter")}
       </TwitterShareButton>
 
-      <WhatsappShareButton url={url}>
+      <WhatsappShareButton url={url}
+                           title={"Das wäre doch etwas für die nächste Visualisierung: Digitale Visualisierung - " + name}>
         {shareIcon("whatsapp")}
       </WhatsappShareButton>
     </>
