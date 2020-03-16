@@ -27,8 +27,8 @@ export default function Social(props) {
         {shareIcon("linkedin")}
       </LinkedinShareButton>
 
-      <TwitterShareButton url={url} title={"Digitale Visualisierung - " + name} via={"uzh_ibf"}
-                          hashtags={["visualization", "datavisualization"]} related={["uzh_ibf"]}>
+      <TwitterShareButton url={url} title={"Digitale Visualisierung - " + name} via={"uzh_bf"}
+                          hashtags={["visualization", "datavisualization"]} related={["uzh_bf"]}>
         {shareIcon("twitter")}
       </TwitterShareButton>
 
