@@ -6,28 +6,32 @@ import FormLabel from "@material-ui/core/FormLabel"
 import FormControl from "@material-ui/core/FormControl"
 
 function Column(props) {
-  let title = props.title
-  let items = props.items
+  let category = props.category
   return (
     <FormControl style={{ paddingLeft: "0.5em" }}>
-      <FormLabel style={{ color: "black" }}>{title}</FormLabel>
+      <FormLabel style={{ color: "black" }}>{category.title}</FormLabel>
       <FormGroup>
-        {getCheckboxes(items, props.selected, props.add, props.remove)}
+        {getCheckboxes(category, props.selected, props.add, props.remove)}
       </FormGroup>
     </FormControl>
   )
 }
 
-function getCheckboxes(items, selected, add, remove) {
+function getCheckboxes(category, selected, add, remove) {
   let columns = []
-  items.forEach(name => {
-      columns.push(
-        <FormControlLabel
-          control={
-            <Checkbox checked={selected ? selected.some(i => i === name) : false}
-                      onChange={(e) => e.target.checked ? add(name) : remove(name)}/>
-          }
-          label={name}
+  category.items.forEach(name => {
+    columns.push(
+      <FormControlLabel
+        control={
+          <Checkbox checked={selected ? selected.some(sel => sel.name === name) : false}
+                    onChange={(e) => e.target.checked ? add({
+                      "name": name,
+                      "ref": category.ref,
+                      "orConnection": category.orConnection,
+                    }) : remove(name)}
+          />
+        }
+        label={name}
         />,
       )
     },

@@ -8,7 +8,8 @@
       "Videos"
     ],
     "ref": "mediatype",
-    "title": "Medientyp"
+    "title": "Medientyp",
+    "orConnection": false
   },
   {
     "items": [
@@ -17,7 +18,8 @@
       "Modern"
     ],
     "ref": "style",
-    "title": "Stil"
+    "title": "Stil",
+    "orConnection": true
   },
   {
     "items": [
@@ -25,6 +27,7 @@
       "Kostenpflichtig"
     ],
     "ref": "licence",
-    "title": "Lizenz"
+    "title": "Lizenz",
+    "orConnection": true
   }
 ]

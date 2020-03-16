@@ -1,30 +1,27 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby"
-import Img from "gatsby-image"
-import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 //components
 import DefaultLayout from "../components/DefaultLayout"
-import ContentRow from "../components/ContentRow"
+import ContentRow from "../components/content/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
-import { pickColor } from "../lib/colorPicker"
-import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
+import Content from "../components/content/Content"
+import SocialMetadata from "../components/social/SocialMetadata"
 
 function Media({ data }) {
   let media = data.allSitePage.edges[0].node.context
-  let link = generateLink(media.link, pickColor(media.name))
   let { node } = data.screenshot.edges.find(({ node }) => node.name === media.name)
-
   return (
     <>
       <Helmet>
         <meta charSet="utf-8"/>
         <title>{media.name}</title>
       </Helmet>
+      <SocialMetadata name={media.name} descshort={media.descshort}/>
       <DefaultLayout background="white" tag="Medien">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
-        <ContentRow desc={createDescription(media)} content={createContent(media, node, link, useMobileSizeCheck())}/>
+        <ContentRow desc={createDescription(media)} content={<Content data={media} screenshot={node.screenshot}/>}/>
       </DefaultLayout>
     </>
   )
@@ -42,20 +39,6 @@ function createDescription(media) {
   )
 }
 
-function createContent(media, { screenshot }, link, isMobile) {
-  return (
-    <div>
-      <Box marginBottom="10px">
-        <Typography variant="body1">{media.desclong}</Typography>
-      </Box>
-      {alignLink(link, isMobile)}
-      <Box marginTop="40px">
-        <Img fluid={screenshot.childImageSharp.fluid}/>
-      </Box>
-    </div>
-  )
-}
-
 function createDetail(name, value) {
   return (
     <Box>
@@ -64,24 +47,6 @@ function createDetail(name, value) {
       <br/>
     </Box>
   )
-}
-
-function generateLink(link, color) {
-  return (
-    <Typography variant="subtitle1">
-      <OutboundLink href={link} target="_blank" rel="noopener noreferrer"
-                    style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</OutboundLink>
-    </Typography>
-  )
-}
-
-function alignLink(link, isMobile) {
-  return !isMobile ? (
-      <Box display="flex">
-        <Box flexGrow={1}/>
-        {link}
-      </Box>)
-    : link
 }
 
 export default Media

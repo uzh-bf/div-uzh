@@ -1,6 +1,6 @@
 import React from "react"
 import { Box, Grid } from "@material-ui/core"
-import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
+import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 import Hyphenated from "react-hyphen"
 import de from "hyphenated-de"
 

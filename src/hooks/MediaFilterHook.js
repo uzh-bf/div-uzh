@@ -9,6 +9,7 @@ export const useMediaFilterQuery = () => {
           title
           ref
           items
+          orConnection
         }
       }
     }

@@ -48,6 +48,36 @@ module.exports = {
         },
       },
     },
+    {
+      resolve: "gatsby-plugin-zopfli",
+      options: {
+        extensions: ["css", "html", "js", "svg"],
+      },
+    },
+    {
+      resolve: "gatsby-plugin-seo",
+      options: {
+        siteName: "Digitale Visualisierung",
+        defaultSiteImage: "banner.jpg",
+        siteUrl: "https://www.div.uzh.ch/",
+        locale: "de_DE",
+        globalSchema: `{
+            "@type": "WebSite",
+            "@id": "https://www.div.uzh.ch/",
+            "url": "https://www.div.uzh.ch/",
+            "name": "Digitale Visualisierung",
+            "publisher": {
+              "@id": "https://www.div.uzh.ch/about/"
+            },
+            "image": {
+              "@type": "ImageObject",
+              "@id": "https://www.div.uzh.ch/#banner",
+              "url": "https://www.div.uzh.ch/banner.jpg",
+              "caption": "Digitale Visualisierung"
+            }
+          }`,
+      },
+    },
     `gatsby-plugin-react-helmet`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,

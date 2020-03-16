@@ -8,7 +8,7 @@ import { useMobileSizeCheck } from "../hooks/MobileSizeHook"
 import Hyphenated from "react-hyphen"
 import de from "hyphenated-de"
 import DefaultLayout from "../components/DefaultLayout"
-import ContentRow from "../components/ContentRow"
+import ContentRow from "../components/content/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Grid, Typography } from "@material-ui/core"
 

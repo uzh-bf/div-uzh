@@ -9,6 +9,7 @@ export const useToolsFilterQuery = () => {
           title
           ref
           items
+          orConnection
         }
       }
     }

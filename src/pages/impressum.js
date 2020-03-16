@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
-import ContentRow from "../components/ContentRow"
+import ContentRow from "../components/content/ContentRow"
 import { Typography } from "@material-ui/core"
 
 function Impressum() {
