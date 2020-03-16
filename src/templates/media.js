@@ -7,7 +7,7 @@ import ContentRow from "../components/content/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
 import Content from "../components/content/Content"
-import SEO from "../components/social/SEO"
+import SocialMetadata from "../components/social/SocialMetadata"
 
 function Media({ data }) {
   let media = data.allSitePage.edges[0].node.context
@@ -18,7 +18,7 @@ function Media({ data }) {
         <meta charSet="utf-8"/>
         <title>{media.name}</title>
       </Helmet>
-      <SEO name={media.name} descshort={media.descshort}/>
+      <SocialMetadata name={media.name} descshort={media.descshort}/>
       <DefaultLayout background="white" tag="Medien">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
         <ContentRow desc={createDescription(media)} content={<Content data={media} screenshot={node.screenshot}/>}/>
