@@ -10,7 +10,7 @@ import { SocialIcon } from "react-social-icons"
 
 export default function Social(props) {
   let name = props.name
-  let url = typeof window !== "undefined" ? window.location.href : ""
+  let url = typeof window !== "undefined" ? window.location.href + "/" : ""
   return (
     <>
       <EmailShareButton url={url} subject={"Digitale Visualisierung - " + name} separator={"\n"}
@@ -18,7 +18,7 @@ export default function Social(props) {
         {shareIcon("email")}
       </EmailShareButton>
 
-      <FacebookShareButton url={url} quote={"Digitale Visualisierung - " + name} hashtag={"visualization"}>
+      <FacebookShareButton url={url} quote={""}>
         {shareIcon("facebook")}
       </FacebookShareButton>
 

@@ -7,6 +7,7 @@ import ContentRow from "../components/content/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
 import Content from "../components/content/Content"
+import SEO from "../components/social/SEO"
 
 function Tools({ data }) {
   let tool = data.allSitePage.edges[0].node.context
@@ -17,6 +18,7 @@ function Tools({ data }) {
         <meta charSet="utf-8"/>
         <title>{tool.name}</title>
       </Helmet>
+      <SEO name={tool.name} descshort={tool.descshort}/>
       <DefaultLayout background="white" tag="Werkzeuge">
         <Header squareColor="black" link={tool.link} title={tool.name} subtitle={tool.descshort}/>
         <ContentRow desc={createDescription(tool)} content={<Content data={tool} screenshot={node.screenshot}/>}/>

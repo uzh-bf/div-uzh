@@ -59,19 +59,20 @@ module.exports = {
       options: {
         siteName: "Digitale Visualisierung",
         defaultSiteImage: "banner.jpg",
-        siteUrl: "https://bf-digviz-stage.herokuapp.com",
+        siteUrl: "https://www.div.uzh.ch/",
+        locale: "de_DE",
         globalSchema: `{
             "@type": "WebSite",
-            "@id": "https://bf-digviz-stage.herokuapp.com",
-            "url": "https://bf-digviz-stage.herokuapp.com",
+            "@id": "https://www.div.uzh.ch/",
+            "url": "https://www.div.uzh.ch/",
             "name": "Digitale Visualisierung",
             "publisher": {
-              "@id": "https://www.div.uzh.ch/about"
+              "@id": "https://www.div.uzh.ch/about/"
             },
             "image": {
               "@type": "ImageObject",
-              "@id": "https://bf-digviz-stage.herokuapp.com/#banner",
-              "url": "https://bf-digviz-stage.herokuapp.com/banner.jpg",
+              "@id": "https://www.div.uzh.ch/#banner",
+              "url": "https://www.div.uzh.ch/banner.jpg",
               "caption": "Digitale Visualisierung"
             }
           }`,

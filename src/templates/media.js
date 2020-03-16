@@ -1,40 +1,24 @@
 import React from "react"
 import { Helmet } from "react-helmet"
 import { graphql } from "gatsby"
-import { SEO, useSEO } from "gatsby-plugin-seo"
-import { cleanupURL } from "../lib/urlCleaner"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import ContentRow from "../components/content/ContentRow"
 import Header from "../components/header/ContentHeader"
 import { Box, Typography } from "@material-ui/core"
 import Content from "../components/content/Content"
+import SEO from "../components/social/SEO"
 
 function Media({ data }) {
   let media = data.allSitePage.edges[0].node.context
   let { node } = data.screenshot.edges.find(({ node }) => node.name === media.name)
-  let { siteUrl } = useSEO()
-  let pagePath = cleanupURL(media.name)
   return (
     <>
       <Helmet>
         <meta charSet="utf-8"/>
         <title>{media.name}</title>
       </Helmet>
-      <SEO
-        title={"Digitale Visualisierung - " + media.name}
-        description={media.descshort}
-        pagePath={pagePath}
-        schema={`{
-              "@context": "http://schema.org",
-              "@type": "WebPage",
-              "mainEntity": {
-                "@type": "Organization",
-                "name": "Digitale Visualisierung",
-                "image": "${siteUrl}/banner.jpg"
-              }
-            }`}
-      />
+      <SEO name={media.name} descshort={media.descshort}/>
       <DefaultLayout background="white" tag="Medien">
         <Header squareColor="black" link={media.link} title={media.name} subtitle={media.descshort}/>
         <ContentRow desc={createDescription(media)} content={<Content data={media} screenshot={node.screenshot}/>}/>
