@@ -58,20 +58,20 @@ module.exports = {
       resolve: "gatsby-plugin-seo",
       options: {
         siteName: "Digitale Visualisierung",
-        defaultSiteImage: "/images/banner.jpg",
-        siteUrl: "https://www.div.uzh.ch",
+        defaultSiteImage: "banner.jpg",
+        siteUrl: "https://bf-digviz-stage.herokuapp.com",
         globalSchema: `{
             "@type": "WebSite",
-            "@id": "https://www.div.uzh.ch",
-            "url": "https://www.div.uzh.ch",
+            "@id": "https://bf-digviz-stage.herokuapp.com",
+            "url": "https://bf-digviz-stage.herokuapp.com",
             "name": "Digitale Visualisierung",
             "publisher": {
               "@id": "https://www.div.uzh.ch/about"
             },
             "image": {
               "@type": "ImageObject",
-              "@id": "https://www.div.uzh.ch/banner.jpg",
-              "url": "https://www.div.uzh.ch/banner.jpg",
+              "@id": "https://bf-digviz-stage.herokuapp.com/#banner",
+              "url": "https://bf-digviz-stage.herokuapp.com/banner.jpg",
               "caption": "Digitale Visualisierung"
             }
           }`,
