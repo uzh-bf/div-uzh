@@ -1,0 +1,142 @@
+/* Body Font */
+body {
+    font-family: Arial, Helvetica !important;
+}
+
+/* Section Title */
+.ui.form h2.dividing.header,
+.ui.segment h2.dividing.header,
+h2.dividing.header {
+    font-size: 11px;
+}
+
+/* Label Title */
+.ui.form .field > label,
+.ui.form .grouped.fields > label,
+.ui.form .inline.fields > label,
+.ui.form .inline.fields .field > label,
+.ui.form .inline.fields .field > p,
+.ui.form .inline.field > label,
+.ui.form .labeled.input .label,
+.ui.form .inline.field > p {
+    font-size: 11px;
+    color: rgb(89, 89, 89);
+}
+
+/* Required Fields */
+.required > label::after,
+.required.field .ui.checkbox::after {
+    color: #dc6027 !important;
+}
+
+/* Text */
+p,
+.ui.checkbox,
+.ui.message,
+.ui.form .inline.fields .field > input,
+.ui.form .inline.field > input,
+.ui.form .field > textarea,
+.ui.form input:not([type]),
+.ui.form input[type="date"],
+.ui.form input[type="datetime-local"],
+.ui.form input[type="email"],
+.ui.form input[type="file"],
+.ui.form input[type="number"],
+.ui.form input[type="password"],
+.ui.form input[type="search"],
+.ui.form input[type="tel"],
+.ui.form input[type="time"],
+.ui.form input[type="text"],
+.ui.form input[type="url"],
+.ui.selection.dropdown,
+.ui.selection.dropdown .menu > .item,
+.ui.form ::-webkit-input-placeholder,
+.ui.segment {
+    font-size: 10px;
+}
+
+/* Dropdown Specific */
+.ui.selection.dropdown .menu > .item {
+    padding: .67861429em 2.6em .67861429em 1em;
+}
+
+.ui.form .field > .selection.dropdown {
+    color: black !important;
+}
+
+/* Multiple select dropdown specific */
+.ui.label.transition {
+    border-radius: 0.3rem;
+    background-color: #e8e8e8;
+}
+
+.ui.dropdown.multiple {
+    max-width: 85%;
+    min-height: 34px;
+}
+
+.ui.inline.dropdown > .text {
+    font-weight: 100;
+}
+
+/* Label */
+.label {
+    font-size: 1px;
+}
+
+/* Grid specific */
+.ui.form .ui.grid > .row > .column {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+#questionnaireColumn {
+    padding-left: 0;
+    padding-right: 1.5rem;
+}
+
+.ui.form .ui.grid > .row {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.ui.form .inline.fields {
+    margin-bottom: 0 !important;
+}
+
+/* Message Formatting */
+#messageTable {
+    width: 120px;
+}
+
+/* Fields */
+@media only screen and (max-width: 767px) {
+    .ui.form .fields > .eight.wide.field, .ui.form .fields > .eleven.wide.field,
+    .ui.form .fields > .fifteen.wide.field, .ui.form .fields > .five.wide.field,
+    .ui.form .fields > .four.wide.field, .ui.form .fields > .fourteen.wide.field,
+    .ui.form .fields > .nine.wide.field, .ui.form .fields > .seven.wide.field,
+    .ui.form .fields > .six.wide.field, .ui.form .fields > .sixteen.wide.field,
+    .ui.form .fields > .ten.wide.field, .ui.form .fields > .thirteen.wide.field,
+    .ui.form .fields > .three.wide.field, .ui.form .fields > .twelve.wide.field,
+    .ui.form .fields > .two.wide.field, .ui.form .five.fields > .field,
+    .ui.form .five.fields > .fields, .ui.form .four.fields > .field,
+    .ui.form .four.fields > .fields, .ui.form .three.fields > .field,
+    .ui.form .three.fields > .fields, .ui.form .two.fields > .field,
+    .ui.form .two.fields > .fields {
+        margin-bottom: 0.8rem;
+    }
+}
+
+/* Captcha Styling */
+.g-recaptcha {
+    color: green !important;
+}
+
+
+.message-to-user p {
+    font-size: 12px;
+}
+
+.signature p {
+    font-size: 11px;
+}

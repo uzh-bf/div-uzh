@@ -78,6 +78,14 @@ module.exports = {
           }`,
       },
     },
+    {
+      resolve: "gatsby-plugin-static-folders",
+      options: {
+        folders: [
+          "./contact",
+        ],
+      },
+    },
     `gatsby-plugin-react-helmet`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
