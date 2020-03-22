@@ -16,7 +16,7 @@ export default function SimpleDialog(props) {
           Kennst du eine nützliches Tool, hast du Fragen zum Projekt oder Probleme mit der Website?<br/>
           Schreib uns eine Nachricht und wir melden uns bei dir.
         </DialogContentText>
-        <form method="post" action="https://div-contact.ibf-devops.ch/contact">
+        <form method="post" action="https://div-contact.ibf-devops.ch/">
           <Grid container direction={"column"} mx={"auto"} spacing={1}>
             <Grid item><TextField required fullWidth variant="filled" id="name" name="name" label="Name"/></Grid>
             <Grid item><TextField required fullWidth variant="filled" id="email" name="email" label="Email"
