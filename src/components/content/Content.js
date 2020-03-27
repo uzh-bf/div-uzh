@@ -27,7 +27,7 @@ export default function Content(props) {
   function generateLink(link, color) {
     return (
       <Typography variant="subtitle1">
-        <OutboundLink href={link} target="_blank" rel="noopener noreferrer"
+        <OutboundLink href={link} rel="noopener noreferrer" target="_blank"
                       style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zur Seite</OutboundLink>
       </Typography>
     )

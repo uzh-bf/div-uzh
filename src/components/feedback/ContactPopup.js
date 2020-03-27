@@ -45,7 +45,7 @@ export default function SimpleDialog(props) {
         props.onClose()
       })
       .catch(function(error) {
-        if (error.response.data.message) {
+        if (error.response && error.response.data.message) {
           setErrorText(error.response.data.message)
         } else {
           setErrorText("E-Mail konnte nicht zugestellt werden. Versuchen Sie es später nochmal.")
