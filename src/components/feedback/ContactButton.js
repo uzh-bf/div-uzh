@@ -1,6 +1,6 @@
 import React from "react"
 import { Button } from "@material-ui/core"
-import MailOutlineIcon from "@material-ui/icons/MailOutline"
+import FeedbackOutlinedIcon from "@material-ui/icons/FeedbackOutlined"
 import ContactPopup from "./ContactPopup"
 
 function ContactButton() {
@@ -10,7 +10,7 @@ function ContactButton() {
     <>
       <Button onClick={() => setOpen(true)} disableElevation variant="contained" color="secondary"
               style={{ borderRadius: 0, height: "60px", width: "60px" }}>
-        <MailOutlineIcon/>
+        <FeedbackOutlinedIcon/>
       </Button>
       <ContactPopup open={open} onClose={() => setOpen(false)}/>
     </>
