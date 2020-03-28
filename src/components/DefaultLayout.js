@@ -6,7 +6,7 @@ import "../styles/fonts.css"
 
 import PageHeader from "./header/PageHeader"
 import PageFooter from "./footer/PageFooter"
-import ScrollToTop from "./scroll/ScrollToTop"
+import ButtonBar from "./footer/ButtonBar"
 
 
 const theme = createMuiTheme({
@@ -107,7 +107,7 @@ function DefaultLayout({children, background, tag}) {
             </Box>
           </Box>
         </Box>
-        <ScrollToTop/>
+        <ButtonBar/>
       </ThemeProvider>
     </NoSsr>
   );

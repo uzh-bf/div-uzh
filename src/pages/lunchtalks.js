@@ -76,7 +76,7 @@ function createTalkContent(rowData, color, isMobile) {
 function generateLink(link, color) {
   return (
     <Typography variant="subtitle1">
-      <a href={link} target="_blank" rel="noopener noreferrer"
+      <a href={link} rel="noopener noreferrer" target="_blank"
          style={{ color: color, textDecoration: "none" }}><b>&gt;</b> Link zum Video</a>
     </Typography>
   )

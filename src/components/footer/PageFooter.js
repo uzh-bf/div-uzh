@@ -1,16 +1,18 @@
-import React from "react"
+import React, { useState } from "react"
 import { Link } from "gatsby"
 
 import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 import uzh_logo from "../../images/footer/uzh.svg"
 import swissuni_logo from "../../images/footer/swissuni.svg"
-import { Box, Divider, Grid, Typography } from "@material-ui/core"
+import { Button, Box, Divider, Grid, Typography } from "@material-ui/core"
+import ContactPopup from "../feedback/ContactPopup"
 
 /**
  * Simple Header of the page with a title, subtitle and the language buttons
  */
 function PageFooter() {
   let linkStyle = { color: "#F088A5", textDecoration: "none" }
+  let [contactOpen, setContactOpen] = useState(false)
   return (
     <Box paddingTop="60px" paddingBottom="20px">
       <Box paddingBottom="20px">
@@ -91,12 +93,13 @@ function PageFooter() {
             Impressum und Datenschutzerklärung
           </Link>
           {" "}|{" "}
-          <a href="mailto:patrick.meyer@bf.uzh.ch?subject=Feedback%20Digitale%20Visualisierung"
-             style={linkStyle}>Kontakt</a>
+          <Typography style={{ color: "#F088A5", textDecoration: "none", display: "inline-block", cursor: "pointer" }}
+                      onClick={() => setContactOpen(true)}>Kontakt</Typography>
         </Typography>
+        <ContactPopup open={contactOpen} onClose={() => setContactOpen(false)}/>
       </Box>
     </Box>
   )
-}// TODO: Remove contact info when there is a form
+}
 
 export default PageFooter
