@@ -32,11 +32,7 @@ export function searchByFilter(selectedData, data) {
     result = result.filter((item, index) => result.indexOf(item) === index) //make sure every hit is unique
   }
 
-  return result.sort(function(a, b) {
-    if (a.name.toLowerCase() < b.name.toLowerCase()) return -1
-    if (a.name.toLowerCase() > b.name.toLowerCase()) return 1
-    return 0
-  })
+  return result
 }
 
 /**
