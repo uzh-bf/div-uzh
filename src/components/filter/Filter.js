@@ -79,9 +79,7 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
     return (
       <Box padding="1em 1em 1em 1em">
         <Box width="100%" align="right">
-          <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
-                  onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
-            style={{ marginRight: "10px" }}/> Filter löschen</Button>
+          <Search value={searchTerm} onChange={setSearchTerm}/>
         </Box>
         <Grid container mx="auto" spacing={3}>
           {
@@ -100,7 +98,9 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
           }
         </Grid>
         <Box width="100%" align="right">
-          <Search value={searchTerm} onChange={setSearchTerm}/>
+          <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
+                  onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
+            style={{ marginRight: "10px" }}/> Filter löschen</Button>
         </Box>
       </Box>
     )

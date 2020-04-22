@@ -1,10 +1,10 @@
 import React from "react"
 
 import IconButton from "@material-ui/core/IconButton"
-import Input from "@material-ui/core/Input"
 import InputAdornment from "@material-ui/core/InputAdornment"
 import SearchIcon from "@material-ui/icons/Search"
 import ClearOutlinedIcon from "@material-ui/icons/ClearOutlined"
+import TextField from "@material-ui/core/TextField"
 
 
 export default function Search(props) {
@@ -13,20 +13,28 @@ export default function Search(props) {
     props.onChange("")
   }
 
+  const checkVisibility = () => {
+    return props.value ? "visible" : "hidden"
+  }
+
   return (
-    <Input
+    <TextField
       id="search"
-      startAdornment={
-        <InputAdornment position="start">
-          <SearchIcon/>
-        </InputAdornment>
-      }
-      endAdornment={
-        <InputAdornment position="end">
-          <IconButton onClick={handleClickClear}>
-            <ClearOutlinedIcon/>
-          </IconButton>
-        </InputAdornment>}
+      label="Suche"
+      InputProps={{
+        startAdornment: (
+          <InputAdornment position="start">
+            <SearchIcon/>
+          </InputAdornment>
+        ),
+        endAdornment: (
+          <InputAdornment position="end">
+            <IconButton onClick={handleClickClear} style={{ visibility: checkVisibility() }}>
+              <ClearOutlinedIcon/>
+            </IconButton>
+          </InputAdornment>
+        ),
+      }}
       value={props.value}
       onChange={e => props.onChange(e.target.value)}
     />
