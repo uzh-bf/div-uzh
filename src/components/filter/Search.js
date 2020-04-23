@@ -7,9 +7,11 @@ import ClearOutlinedIcon from "@material-ui/icons/ClearOutlined"
 import TextField from "@material-ui/core/TextField"
 import Grid from "@material-ui/core/Grid"
 import Box from "@material-ui/core/Box"
+import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 
 
 export default function Search(props) {
+  let isMobile = useMobileSizeCheck()
 
   const handleClickClear = () => {
     props.onChange("")
@@ -19,9 +21,13 @@ export default function Search(props) {
     return props.value ? "visible" : "hidden"
   }
 
+  const checkJustifyContent = () => {
+    return isMobile ? "flex-start" : "flex-end"
+  }
+
   return (
-    <Box>
-      <Grid container spacing={1} alignItems="flex-end" justify={"flex-end"}>
+    <Box marginBottom={"10px"}>
+      <Grid container spacing={1} alignItems="flex-end" justify={checkJustifyContent()}>
         <Grid item>
           <SearchIcon/>
         </Grid>
