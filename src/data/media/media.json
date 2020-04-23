@@ -657,5 +657,59 @@
     "output": [],
     "interactive": "",
     "software": []
+  },
+  {
+    "selection": "Mittel",
+    "pricing": "Kostenlos",
+    "desclong": "Reshot verschmilzt Moderne mit der Gratisdienstleistung von Fotos. Dabei ist das Konzept minimalistisch aber gerade deshalb einfach zu handhaben. Reshot fokussiert sich haupts\u00e4chlich auf Fotografien, welche von Fotografen lizenzfrei zur Verf\u00fcgung gestellt werden. Die Auswahl f\u00e4llt im Vergleich zu den grossen kostenpflichtigen Konkurrenten zwar geringer aus, jedoch weiss Reshot mit einer unglaublichen Qualit\u00e4t an Fotos zu \u00fcberzeugen. Wie bereits erw\u00e4hnt, sind s\u00e4mtliche Fotografien lizenzfrei und kostenlos zum Downloaden und sowohl f\u00fcr kommerzielle Zwecke als auch f\u00fcr den privaten Gebrauch frei verf\u00fcgbar.",
+    "visualization": [],
+    "style": [
+      "Modern"
+    ],
+    "plattform": [],
+    "screenshot": "./reshot.png",
+    "descshort": "Kostenlose, lizenzfreie und trendige Fotografien",
+    "mediatype": [
+      "Fotos"
+    ],
+    "link": "https://www.reshot.com/",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Reshot",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
+  },
+  {
+    "selection": "Klein",
+    "pricing": "Kostenlos",
+    "desclong": "",
+    "visualization": [],
+    "style": [
+      "Klassisch",
+      "Modern",
+      "Ausgefallen"
+    ],
+    "plattform": [],
+    "screenshot": "",
+    "descshort": "Unsere eigenen Icons",
+    "mediatype": [
+      "Icons / Vektorgrafiken"
+    ],
+    "link": "/icons",
+    "licence": [
+      "Kostenlos"
+    ],
+    "licenceuni": "",
+    "name": "Icons",
+    "datalocation": [],
+    "complexity": "",
+    "output": [],
+    "interactive": "",
+    "software": []
   }
 ]

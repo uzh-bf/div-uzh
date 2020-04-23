@@ -34,8 +34,9 @@ export default function Search(props) {
         <Grid item>
           <TextField
             id="search"
-            label="Suche"
+            label="SUCHE"
             size="small"
+            style={{ width: "150px" }}
             InputProps={{
               endAdornment: (
                 <InputAdornment position="end">
