@@ -46,8 +46,7 @@ const theme = createMuiTheme({
     },
     body1: {
       fontSize: "0.9em",
-    }
-    ,
+    },
     body2: {
       fontSize: "1.3em",
     },
@@ -63,6 +62,11 @@ const theme = createMuiTheme({
         color: "black",
         paddingTop: "5px",
         paddingBottom: "5px",
+      },
+    },
+    MuiButton: {
+      root: {
+        borderRadius: 0,
       },
     },
     MuiMenuItem: {
@@ -82,6 +86,11 @@ const theme = createMuiTheme({
       label: {
         fontSize: "0.8em",
         fontWeight: "300",
+      },
+    },
+    MuiOutlinedInput: {
+      root: {
+        borderRadius: 0,
       },
     },
   },

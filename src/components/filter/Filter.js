@@ -68,7 +68,6 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
         <Button onClick={() => setExpandFilter(!expandFilter)} style={{
           width: "100%",
           height: "30px",
-          borderRadius: 0,
         }}>{expandFilter ? <ExpandLessOutlinedIcon/> :
           <ExpandMoreOutlinedIcon/>}</Button>
       </Box>
@@ -78,8 +77,11 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
   function buildFilterBox(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm) {
     return (
       <Box padding="1em 1em 1em 1em">
-        <Box width="100%" align="right">
+        <Box style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-start" }}>
           <Search value={searchTerm} onChange={setSearchTerm}/>
+          <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
+                  onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
+            style={{ marginRight: "10px" }}/> Filter löschen</Button>
         </Box>
         <Grid container mx="auto" spacing={3}>
           {
@@ -97,11 +99,6 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
             )
           }
         </Grid>
-        <Box width="100%" align="right">
-          <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
-                  onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
-            style={{ marginRight: "10px" }}/> Filter löschen</Button>
-        </Box>
       </Box>
     )
   }

@@ -83,11 +83,11 @@ export default function SimpleDialog(props) {
         </DialogContentText>
         <form onSubmit={postMessage}>
           <Grid container direction={"column"} mx={"auto"} spacing={1}>
-            <Grid item><TextField required fullWidth variant="filled" name="name" label="Name" value={name}
+            <Grid item><TextField required fullWidth variant="outlined" name="name" label="Name" value={name}
                                   onChange={e => setName(e.target.value)}/></Grid>
-            <Grid item><TextField required fullWidth variant="filled" name="email" label="E-Mail"
+            <Grid item><TextField required fullWidth variant="outlined" name="email" label="E-Mail"
                                   type="email" value={email} onChange={e => setEmail(e.target.value)}/></Grid>
-            <Grid item><TextField required multiline rowsMax={10} fullWidth variant="filled" name="msg"
+            <Grid item><TextField required multiline rowsMax={10} fullWidth variant="outlined" name="msg"
                                   label="Nachricht" type="text" value={message}
                                   onChange={e => setMessage(e.target.value)}/></Grid>
             <Grid item><Typography color={"error"}>{errorText}</Typography></Grid>

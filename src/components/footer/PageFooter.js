@@ -4,7 +4,7 @@ import { Link } from "gatsby"
 import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 import uzh_logo from "../../images/footer/uzh.svg"
 import swissuni_logo from "../../images/footer/swissuni.svg"
-import { Button, Box, Divider, Grid, Typography } from "@material-ui/core"
+import { Box, Divider, Grid, Typography } from "@material-ui/core"
 import ContactPopup from "../feedback/ContactPopup"
 
 /**

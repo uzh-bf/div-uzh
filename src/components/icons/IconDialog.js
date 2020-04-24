@@ -21,7 +21,7 @@ export const IconTile = (props) => {
   const [open, setOpen] = useState(false)
 
   return (<Box>
-    <Button style={{ borderRadius: 0, width: "100%", paddingTop: "100%", position: "relative" }}
+    <Button style={{ width: "100%", paddingTop: "100%", position: "relative" }}
             onClick={() => setOpen(true)}>
       <Box style={{ position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }}>
         {props.icon.icon()}

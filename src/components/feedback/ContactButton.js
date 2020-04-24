@@ -9,7 +9,7 @@ function ContactButton() {
   return (
     <>
       <Button onClick={() => setOpen(true)} disableElevation variant="contained" color="secondary"
-              style={{ borderRadius: 0, height: "60px", width: "60px" }}>
+              style={{ height: "60px", width: "60px" }}>
         <FeedbackOutlinedIcon/>
       </Button>
       <ContactPopup open={open} onClose={() => setOpen(false)}/>

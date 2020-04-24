@@ -12,14 +12,14 @@ const IconSettings = (props) => {
   return (
     <Grid container spacing={1}>
       <Grid item xs={12}>
-        <TextField fullWidth label="Farbe" value={props.color}
+        <TextField fullWidth label="Farbe" variant="outlined" size="small" margin="dense" value={props.color}
                    onChange={(event) => props.setColor(event.target.value)}/>
       </Grid>
       <Grid item xs={12}>
         <IconColor color={props.color} setColor={props.setColor}/>
       </Grid>
       <Grid item xs={12}>
-        <TextField fullWidth select label="Format" value={props.format}
+        <TextField fullWidth select label="Format" variant="outlined" size="small" margin="dense" value={props.format}
                    onChange={(event) => props.setFormat(event.target.value)}>
           {formats.map((option) => (
             <MenuItem key={option} value={option}>
@@ -29,7 +29,8 @@ const IconSettings = (props) => {
         </TextField>
       </Grid>
       <Grid item xs={12}>
-        <TextField fullWidth select disabled={props.format === "SVG"} label="Grösse" value={props.size}
+        <TextField fullWidth select disabled={props.format === "SVG"} variant="outlined" size="small" margin="dense"
+                   label="Grösse" value={props.size}
                    onChange={(event) => props.setSize(event.target.value)}>
           {sizes.map((option) => (
             <MenuItem key={option} value={option}>
