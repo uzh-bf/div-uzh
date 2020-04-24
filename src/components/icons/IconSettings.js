@@ -12,11 +12,11 @@ const IconSettings = (props) => {
   return (
     <Grid container spacing={1}>
       <Grid item xs={12}>
-        <IconColor color={props.color} setColor={props.setColor}/>
-      </Grid>
-      <Grid item xs={12}>
         <TextField fullWidth label="Farbe" value={props.color}
                    onChange={(event) => props.setColor(event.target.value)}/>
+      </Grid>
+      <Grid item xs={12}>
+        <IconColor color={props.color} setColor={props.setColor}/>
       </Grid>
       <Grid item xs={12}>
         <TextField fullWidth select label="Format" value={props.format}
