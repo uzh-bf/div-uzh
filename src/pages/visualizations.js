@@ -3,10 +3,10 @@ import { Helmet } from "react-helmet"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
-import IconsView from "../components/icons/IconsView"
+import Test from "../components/visualizations/testVis"
 
 function Visualizations() {
-  let title = "Visualizations"
+  let title = "Visualisierungen"
 
   return (
     <>
@@ -14,10 +14,10 @@ function Visualizations() {
         <meta charSet="utf-8"/>
         <title>{title}</title>
       </Helmet>
-      <DefaultLayout background="#fff" tag="Icons">
+      <DefaultLayout background="#fff" tag="Visualisierungen">
         <Header title={title}
-                subtitle="Icon Download test"/>
-        <IconsView/>
+                subtitle="Visualisierungen"/>
+        <Test/>
       </DefaultLayout>
     </>
   )
