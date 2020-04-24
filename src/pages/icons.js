@@ -12,7 +12,7 @@ function Icons() {
     <>
       <Helmet>
         <meta charSet="utf-8"/>
-        <title>Lunchtalks</title>
+        <title>{title}</title>
       </Helmet>
       <DefaultLayout background="#fff" tag="Icons">
         <Header title={title}

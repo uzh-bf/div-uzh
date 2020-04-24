@@ -1,9 +1,9 @@
 import React from "react"
-import { TwitterPicker } from "react-color"
 import Grid from "@material-ui/core/Grid"
 import MenuItem from "@material-ui/core/MenuItem"
 import TextField from "@material-ui/core/TextField"
 import DownloadButton from "./IconDownload"
+import IconColor from "./IconColor"
 
 const formats = ["PNG", "SVG"]
 const sizes = [16, 24, 36, 64, 128, 256, 512]
@@ -12,8 +12,11 @@ const IconSettings = (props) => {
   return (
     <Grid container spacing={1}>
       <Grid item xs={12}>
-        <TwitterPicker color={props.color} onChangeComplete={(color) => props.setColor(color.hex)} triangle={"hide"}
-                       width={"100%"}/>
+        <IconColor color={props.color} setColor={props.setColor}/>
+      </Grid>
+      <Grid item xs={12}>
+        <TextField fullWidth label="Farbe" value={props.color}
+                   onChange={(event) => props.setColor(event.target.value)}/>
       </Grid>
       <Grid item xs={12}>
         <TextField fullWidth select label="Format" value={props.format}

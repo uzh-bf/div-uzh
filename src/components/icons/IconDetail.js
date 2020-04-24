@@ -11,7 +11,7 @@ const IconDetail = (props) => {
 
 
   return (
-    <Grid container spacing={3}>
+    <Grid container spacing={1}>
       <Grid item xs={12} sm={8} md={8} lg={8}>
         {props.icon.icon(color, icon_id)}
       </Grid>
