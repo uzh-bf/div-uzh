@@ -21,33 +21,26 @@ module.exports = {
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        name: `data`,
+        name: `tools`,
         path: `${__dirname}/src/data/tools`,
       },
     },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        name: `data`,
+        name: `media`,
         path: `${__dirname}/src/data/media`,
       },
     },
     {
       resolve: `gatsby-source-filesystem`,
       options: {
-        name: `data`,
+        name: `lunchtalks`,
         path: `${__dirname}/src/data/lunchtalks`,
       },
     },
     `gatsby-transformer-json`,
-    {
-      resolve: `gatsby-plugin-material-ui`,
-      options: {
-        stylesProvider: {
-          injectFirst: true,
-        },
-      },
-    },
+    `gatsby-plugin-material-ui`,
     {
       resolve: "gatsby-plugin-zopfli",
       options: {

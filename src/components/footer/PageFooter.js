@@ -4,7 +4,7 @@ import { Link } from "gatsby"
 import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 import uzh_logo from "../../images/footer/uzh.svg"
 import swissuni_logo from "../../images/footer/swissuni.svg"
-import { Button, Box, Divider, Grid, Typography } from "@material-ui/core"
+import { Box, Divider, Grid, Typography } from "@material-ui/core"
 import ContactPopup from "../feedback/ContactPopup"
 
 /**
@@ -88,7 +88,7 @@ function PageFooter() {
       <Divider/>
       <Box paddingTop="20px">
         <Typography style={{ fontSize: "0.7em" }}>
-          © Universität Zürich | 26.02.2020 |{" "}
+          © Universität Zürich | 01.05.2020 |{" "}
           <Link style={linkStyle} to="/impressum">
             Impressum und Datenschutzerklärung
           </Link>

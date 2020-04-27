@@ -44,7 +44,6 @@ function OwnTabs({ selectedTab, dispatch, tabs, expand }) {
       {
         color: "black",
         justifyContent: "left",
-        borderRadius: 0,
         fontSize: "1.1em",
         height: "55px",
         paddingLeft: "20px",
@@ -53,7 +52,6 @@ function OwnTabs({ selectedTab, dispatch, tabs, expand }) {
       {
         color: "white",
         justifyContent: "left",
-        borderRadius: 0,
         fontSize: "1.1em",
         height: "55px",
         paddingLeft: "20px",

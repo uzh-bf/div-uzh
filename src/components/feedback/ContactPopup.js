@@ -1,17 +1,15 @@
 import React, { useState } from "react"
 import { detect } from "detect-browser"
 import axios from "axios"
-
-import { FileInput } from "./FileInput"
 import Dialog from "@material-ui/core/Dialog"
 import DialogActions from "@material-ui/core/DialogActions"
 import DialogContent from "@material-ui/core/DialogContent"
 import DialogContentText from "@material-ui/core/DialogContentText"
-import DialogTitle from "@material-ui/core/DialogTitle"
 import { Button, Grid, Typography } from "@material-ui/core"
 import TextField from "@material-ui/core/TextField"
 import Checkbox from "@material-ui/core/Checkbox"
 import FormControlLabel from "@material-ui/core/FormControlLabel"
+import DialogTitle from "./CustomDialogHeader"
 
 const site_key = "6Ld9QeQUAAAAAPX2QYBimNhaYmMkY1siqhx2wj5-"
 
@@ -76,7 +74,7 @@ export default function SimpleDialog(props) {
 
   return (
     <Dialog onClose={props.onClose} open={props.open} PaperProps={{ square: true }}>
-      <DialogTitle>Kontakt</DialogTitle>
+      <DialogTitle onClose={props.onClose}>Kontakt</DialogTitle>
       <script src="https://www.google.com/recaptcha/api.js" async defer/>
       <DialogContent>
         <DialogContentText>
@@ -85,11 +83,11 @@ export default function SimpleDialog(props) {
         </DialogContentText>
         <form onSubmit={postMessage}>
           <Grid container direction={"column"} mx={"auto"} spacing={1}>
-            <Grid item><TextField required fullWidth variant="filled" name="name" label="Name" value={name}
+            <Grid item><TextField required fullWidth variant="outlined" name="name" label="Name" value={name}
                                   onChange={e => setName(e.target.value)}/></Grid>
-            <Grid item><TextField required fullWidth variant="filled" name="email" label="E-Mail"
+            <Grid item><TextField required fullWidth variant="outlined" name="email" label="E-Mail"
                                   type="email" value={email} onChange={e => setEmail(e.target.value)}/></Grid>
-            <Grid item><TextField required multiline rowsMax={10} fullWidth variant="filled" name="msg"
+            <Grid item><TextField required multiline rowsMax={10} fullWidth variant="outlined" name="msg"
                                   label="Nachricht" type="text" value={message}
                                   onChange={e => setMessage(e.target.value)}/></Grid>
             <Grid item><Typography color={"error"}>{errorText}</Typography></Grid>

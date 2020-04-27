@@ -6,7 +6,7 @@ function ScrollToTop() {
   let scrollToTop = () => () => window.scrollTo({ top: 0, behavior: "smooth" })
   return (
     <Button onClick={scrollToTop()} disableElevation variant="contained" color="secondary"
-            style={{ borderRadius: 0, height: "60px", width: "60px" }}>
+            style={{ height: "60px", width: "60px" }}>
       <ExpandLessOutlinedIcon/>
     </Button>
   )

@@ -14,7 +14,8 @@ import Column from "./FilterColumn"
 import TileGrid from "../grid/Grid"
 import OwnTabs from "./Tabs"
 
-import { addMedia, addTools } from "../../state/app"
+import { addMedia, addTools, termMedia, termTools } from "../../state/app"
+import Search from "./Search"
 
 const useStyles = makeStyles(() => ({
   root: {
@@ -23,7 +24,7 @@ const useStyles = makeStyles(() => ({
   },
 }))
 
-function Filter({ mediaFilter, toolsFilter, dispatch }) {
+function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
   const [expandFilter, setExpandFilter] = useState(true)
   const classes = useStyles()
 
@@ -39,8 +40,9 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildMediaTab(data) {
     return (
       <>
-        {buildFilterTab(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)))}
+        {buildFilterTab(classes, mediaFilterSettings, mediaFilter, (f) => dispatch(addMedia(f)), mediaTerm, term => dispatch(termMedia(term)))}
         <TileGrid selectedData={mediaFilter} data={data} filterSettings={mediaFilterSettings} chipKey="mediatype"
+                  searchTerm={mediaTerm}
                   message="Oops... leider konnten wir kein passendes Medium für dich finden!"/>
       </>
     )
@@ -49,35 +51,43 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
   function buildToolsTab(data) {
     return (
       <>
-        {buildFilterTab(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)))}
+        {buildFilterTab(classes, toolsFilterSettings, toolsFilter, (f) => dispatch(addTools(f)), toolsTerm, term => dispatch(termTools(term)))}
         <TileGrid selectedData={toolsFilter} data={data} filterSettings={toolsFilterSettings} chipKey="visualization"
+                  searchTerm={toolsTerm}
                   message="Oops... leider konnten wir kein passendes Werkzeug für dich finden!"/>
       </>
     )
   }
 
-  function buildFilterTab(classes, filterSettings, selectedData, setFilter) {
+  function buildFilterTab(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm) {
     return (
       <Box className={classes.root} marginBottom="1em">
         <Collapse in={expandFilter}>
-          {buildFilterBox(classes, filterSettings, selectedData, setFilter)}
+          {buildFilterBox(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm)}
         </Collapse>
         <Button onClick={() => setExpandFilter(!expandFilter)} style={{
           width: "100%",
           height: "30px",
-          borderRadius: 0,
         }}>{expandFilter ? <ExpandLessOutlinedIcon/> :
           <ExpandMoreOutlinedIcon/>}</Button>
       </Box>
     )
   }
 
-  function buildFilterBox(classes, filterSettings, selectedData, setFilter) {
+  function buildFilterBox(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm) {
     return (
       <Box padding="1em 1em 1em 1em">
-        <Box width="100%" align="right">
-          <Button disabled={selectedData.length < 1} onClick={() => setFilter([])}><ClearOutlinedIcon
-            style={{ marginRight: "10px" }}/> Filter löschen</Button>
+        <Box padding="1em 0 1.5em 0">
+          <Grid container justify="space-between" alignItems="flex-start">
+            <Grid container xs={6} justify={"flex-start"}>
+              <Search value={searchTerm} onChange={setSearchTerm}/>
+            </Grid>
+            <Grid container xs={6} justify={"flex-end"}>
+              <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
+                      onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
+                style={{ marginRight: "10px" }}/> Filter löschen</Button>
+            </Grid>
+          </Grid>
         </Box>
         <Grid container mx="auto" spacing={3}>
           {
@@ -95,7 +105,6 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
             )
           }
         </Grid>
-
       </Box>
     )
   }
@@ -104,6 +113,11 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
     if (!expandFilter) { //don't want to trigger a re-render, might not be necessary
       setExpandFilter(true)
     }
+  }
+
+  function resetFilter(setFilter, setSearchTerm) {
+    setFilter([])
+    setSearchTerm("")
   }
 
   function getFilterColumns(filterSettings, selectedData, add, remove) {
@@ -121,5 +135,7 @@ function Filter({ mediaFilter, toolsFilter, dispatch }) {
 
 export default connect(state => ({
   mediaFilter: state.app.mediaFilter,
+  mediaTerm: state.app.mediaTerm,
   toolsFilter: state.app.toolsFilter,
+  toolsTerm: state.app.toolsTerm,
 }), null)(Filter)

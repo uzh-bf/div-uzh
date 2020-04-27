@@ -35,7 +35,7 @@ function createContent(data, title, isMobile) {
   return data.edges.map(({ node }) => (
       <ContentRow key={node.title} desc={createTalkDesc(node)}
                   content={createTalkContent(node, pickColor(title), isMobile)}/>
-    ),
+    )
   )
 }
 

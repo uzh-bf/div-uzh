@@ -67,6 +67,10 @@ function getLinkItems() {
       link: "/",
     },
     {
+      key: "Icons",
+      link: "/icons",
+    },
+    {
       key: "Lunchtalks",
       link: "/lunchtalks",
     },
