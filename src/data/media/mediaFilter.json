@@ -5,11 +5,12 @@
       "Icons / Vektorgrafiken",
       "Musik",
       "Schriften",
+      "Soundeffekte",
       "Videos"
     ],
+    "orConnection": false,
     "ref": "mediatype",
-    "title": "Medientyp",
-    "orConnection": false
+    "title": "Medientyp"
   },
   {
     "items": [
@@ -17,17 +18,17 @@
       "Klassisch",
       "Modern"
     ],
+    "orConnection": true,
     "ref": "style",
-    "title": "Stil",
-    "orConnection": true
+    "title": "Stil"
   },
   {
     "items": [
       "Kostenlos",
       "Kostenpflichtig"
     ],
+    "orConnection": true,
     "ref": "licence",
-    "title": "Lizenz",
-    "orConnection": true
+    "title": "Lizenz"
   }
 ]

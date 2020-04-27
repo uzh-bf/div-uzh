@@ -4,13 +4,9 @@ import InputAdornment from "@material-ui/core/InputAdornment"
 import SearchIcon from "@material-ui/icons/Search"
 //import ClearOutlinedIcon from "@material-ui/icons/ClearOutlined"
 import TextField from "@material-ui/core/TextField"
-import Grid from "@material-ui/core/Grid"
-import Box from "@material-ui/core/Box"
-import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 
 
 export default function Search(props) {
-  let isMobile = useMobileSizeCheck()
 
 //  const handleClickClear = () => {
 //    props.onChange("")
@@ -20,40 +16,30 @@ export default function Search(props) {
 //    return props.value ? "visible" : "hidden"
 //  }
 
-  const checkJustifyContent = () => {
-    return isMobile ? "flex-start" : "flex-end"
-  }
-
   return (
-    <Box marginBottom={"10px"}>
-      <Grid container spacing={1} alignItems="flex-end" justify={checkJustifyContent()}>
-        <Grid item>
-          <TextField
-            id="search"
-            placeholder={"SUCHE"}
-            style={{ width: "11em", marginRight: "2em" }}
-            value={props.value}
-            onChange={e => props.onChange(e.target.value)}
-            variant={"outlined"}
-            size={"small"}
-            InputProps={{
-              startAdornment: (
-                <InputAdornment position={"start"}>
-                  <SearchIcon/>
-                </InputAdornment>
-              ),
-              //      endAdornment: (
-              //        <InputAdornment position="end">
-              //          <IconButton onClick={handleClickClear} size={"small"} style={{ visibility: checkVisibility() }}>
-              //            <ClearOutlinedIcon/>
-              //          </IconButton>
-              //        </InputAdornment>
-              //      ),
-            }}
-          />
-        </Grid>
-      </Grid>
-    </Box>
+    <TextField
+      id="search"
+      placeholder={"SUCHE"}
+      style={{ width: "12em" }}
+      value={props.value}
+      onChange={e => props.onChange(e.target.value)}
+      variant={"outlined"}
+      size={"small"}
+      InputProps={{
+        startAdornment: (
+          <InputAdornment position={"start"}>
+            <SearchIcon/>
+          </InputAdornment>
+        ),
+        //      endAdornment: (
+        //        <InputAdornment position="end">
+        //          <IconButton onClick={handleClickClear} size={"small"} style={{ visibility: checkVisibility() }}>
+        //            <ClearOutlinedIcon/>
+        //          </IconButton>
+        //        </InputAdornment>
+        //      ),
+      }}
+    />
   )
 }
 

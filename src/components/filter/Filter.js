@@ -77,11 +77,17 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
   function buildFilterBox(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm) {
     return (
       <Box padding="1em 1em 1em 1em">
-        <Box padding="1em 0 1em 0" style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-start" }}>
-          <Search value={searchTerm} onChange={setSearchTerm}/>
-          <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
-                  onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
-            style={{ marginRight: "10px" }}/> Filter löschen</Button>
+        <Box padding="1em 0 1.5em 0">
+          <Grid container justify="space-between" alignItems="flex-start">
+            <Grid container xs={6} justify={"flex-start"}>
+              <Search value={searchTerm} onChange={setSearchTerm}/>
+            </Grid>
+            <Grid container xs={6} justify={"flex-end"}>
+              <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
+                      onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon
+                style={{ marginRight: "10px" }}/> Filter löschen</Button>
+            </Grid>
+          </Grid>
         </Box>
         <Grid container mx="auto" spacing={3}>
           {
