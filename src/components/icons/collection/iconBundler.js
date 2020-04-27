@@ -13,7 +13,7 @@ import {
 } from "./iconCollection"
 
 export function getBundle() {
-  return [
+  let icons = [
     createIconSupplier("Bücher", (color, id) => <BuecherIcon fill={color} id={id}/>),
     createIconSupplier("Einzelarbeit", (color, id) => <EinzelarbeitIcon fill={color} id={id}/>),
     createIconSupplier("Gruppenarbeit", (color, id) => <GruppenarbeitIcon fill={color} id={id}/>),
@@ -25,9 +25,25 @@ export function getBundle() {
     createIconSupplier("Studium", (color, id) => <StudiumIcon fill={color} id={id}/>),
     createIconSupplier("Hauptgebäude", (color, id) => <HauptgebaeudeIcon fill={color} id={id}/>),
   ]
+
+  return icons.sort(compare)
 }
 
 function createIconSupplier(name, supplier) {
   return { name: name, icon: supplier }
+}
+
+function compare(a, b) {
+  // Use toUpperCase() to ignore character casing
+  const iconA = a.name.toUpperCase()
+  const iconB = b.name.toUpperCase()
+
+  let comparison = 0
+  if (iconA > iconB) {
+    comparison = 1
+  } else if (iconA < iconB) {
+    comparison = -1
+  }
+  return comparison
 }
 
