@@ -126,8 +126,8 @@ with open("media.json", 'r') as f:
         json.dump(mediaFilter, f)
 
     item = {}
-    item["name"] = "Icons"
-    item["descshort"] = "Unsere eigenen Icons"
+    item["name"] = "UZH Icons"
+    item["descshort"] = "Icons für den Einsatz in der Lehre und Forschung"
     item["desclong"] = ""
     item["datalocation"] = []
     item["licenceuni"] = ""
