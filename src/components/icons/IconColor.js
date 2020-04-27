@@ -3,7 +3,8 @@ import Grid from "@material-ui/core/Grid"
 import Box from "@material-ui/core/Box"
 import CardActionArea from "@material-ui/core/CardActionArea"
 
-const colors = ["#FF6900", "#FCB900", "#7BDCB5", "#00D084", "#8ED1FC", "#0693E3", "#ABB8C3", "#EB144C"]
+const colors = ["#A3ADB7", "#FEDE00", "#DC6027", "#C00000", "#91C34A", "#2A7F62", "#0B82A0", "#0028A5"]
+
 
 const IconColor = (props) => {
   return (

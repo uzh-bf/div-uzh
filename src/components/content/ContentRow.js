@@ -1,10 +1,10 @@
 import React from "react"
-import { Box, Grid } from "@material-ui/core"
+import { Box, Grid, Typography } from "@material-ui/core"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 import Hyphenated from "react-hyphen"
 import de from "hyphenated-de"
 
-function ContentRow(props) {
+const ContentRow = (props) => {
   return (
     <Box marginTop="40px">
       <Grid container mx="auto" spacing={3}>
@@ -21,6 +21,11 @@ function ContentRow(props) {
       </Grid>
     </Box>
   )
+}
+
+export const TextContentRow = (props) => {
+  return (<ContentRow desc={<Typography variant="body1"><b>{props.desc}</b></Typography>}
+                      content={<Typography variant="body1">{props.content}</Typography>}/>)
 }
 
 export default ContentRow

@@ -4,9 +4,7 @@ import MenuItem from "@material-ui/core/MenuItem"
 import TextField from "@material-ui/core/TextField"
 import DownloadButton from "./IconDownload"
 import IconColor from "./IconColor"
-
-const formats = ["PNG", "SVG"]
-const sizes = [16, 24, 36, 64, 128, 256, 512]
+import { formats, sizes } from "./IconDetail"
 
 const IconSettings = (props) => {
   return (

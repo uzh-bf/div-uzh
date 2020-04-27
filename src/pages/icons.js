@@ -16,7 +16,7 @@ function Icons() {
       </Helmet>
       <DefaultLayout background="#fff" tag="Icons">
         <Header title={title}
-                subtitle="Icon Download test"/>
+                subtitle="Icons für den Einsatz in der Lehre und Forschung"/>
         <IconsView/>
       </DefaultLayout>
     </>

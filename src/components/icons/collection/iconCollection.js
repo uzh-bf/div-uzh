@@ -1,7 +1,7 @@
 import React from "react"
 
 export const BuecherIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#0000000"
   const id = props.id || "buecher"
 
   return (
@@ -22,7 +22,7 @@ export const BuecherIcon = (props) => {
 }
 
 export const EinzelarbeitIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "einzelarbeit"
 
   return (
@@ -40,7 +40,7 @@ export const EinzelarbeitIcon = (props) => {
 }
 
 export const ForschungIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "forschung"
 
   return (
@@ -69,7 +69,7 @@ export const ForschungIcon = (props) => {
 }
 
 export const GruppenarbeitIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "gruppenarbeit"
 
   return (
@@ -90,7 +90,7 @@ export const GruppenarbeitIcon = (props) => {
 }
 
 export const MitarbeitendeIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "mitarbeitende"
 
   return (
@@ -114,7 +114,7 @@ export const MitarbeitendeIcon = (props) => {
 }
 
 export const ProfessorenIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "professoren"
 
   return (
@@ -140,7 +140,7 @@ export const ProfessorenIcon = (props) => {
 }
 
 export const StiftIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "professoren"
 
   return (
@@ -154,7 +154,7 @@ export const StiftIcon = (props) => {
 }
 
 export const StudierendeIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "studierende"
 
   return (
@@ -186,7 +186,7 @@ export const StudierendeIcon = (props) => {
 }
 
 export const StudiumIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "studium"
 
   return (
@@ -230,7 +230,7 @@ export const StudiumIcon = (props) => {
 }
 
 export const HauptgebaeudeIcon = (props) => {
-  const fill = props.fill || "#000"
+  const fill = props.fill || "#00000"
   const id = props.id || "hauptgebaeude"
 
   return (

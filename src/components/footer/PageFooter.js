@@ -88,7 +88,7 @@ function PageFooter() {
       <Divider/>
       <Box paddingTop="20px">
         <Typography style={{ fontSize: "0.7em" }}>
-          © Universität Zürich | 26.02.2020 |{" "}
+          © Universität Zürich | 01.05.2020 |{" "}
           <Link style={linkStyle} to="/impressum">
             Impressum und Datenschutzerklärung
           </Link>
