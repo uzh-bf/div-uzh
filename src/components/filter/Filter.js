@@ -77,7 +77,7 @@ function Filter({ mediaFilter, mediaTerm, toolsFilter, toolsTerm, dispatch }) {
   function buildFilterBox(classes, filterSettings, selectedData, setFilter, searchTerm, setSearchTerm) {
     return (
       <Box padding="1em 1em 1em 1em">
-        <Box style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-start" }}>
+        <Box padding="1em 0 1em 0" style={{ display: "flex", justifyContent: "flex-end", alignItems: "flex-start" }}>
           <Search value={searchTerm} onChange={setSearchTerm}/>
           <Button disabled={(selectedData.length <= 0 && searchTerm === "")}
                   onClick={() => resetFilter(setFilter, setSearchTerm)}><ClearOutlinedIcon

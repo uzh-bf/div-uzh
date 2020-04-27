@@ -31,7 +31,7 @@ export default function Search(props) {
           <TextField
             id="search"
             placeholder={"SUCHE"}
-            style={{ width: "200px", marginRight: "20px" }}
+            style={{ width: "11em", marginRight: "2em" }}
             value={props.value}
             onChange={e => props.onChange(e.target.value)}
             variant={"outlined"}
