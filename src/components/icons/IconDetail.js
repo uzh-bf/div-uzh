@@ -4,7 +4,7 @@ import Grid from "@material-ui/core/Grid"
 
 export const icon_id = "open_icon"
 export const formats = ["PNG", "SVG"]
-export const sizes = [16, 24, 36, 64, 128, 256, 512]
+export const sizes = [16, 24, 32, 64, 128, 256, 512]
 
 const IconDetail = (props) => {
   const [size, setSize] = useState(256)
