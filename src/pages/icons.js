@@ -4,9 +4,11 @@ import { Helmet } from "react-helmet"
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"
 import IconsView from "../components/icons/IconsView"
+import SocialMetadata from "../components/social/SocialMetadata"
 
 function Icons() {
   let title = "Icons"
+  let subtitle = "Icons für den Einsatz in der Lehre und Forschung"
 
   return (
     <>
@@ -14,9 +16,9 @@ function Icons() {
         <meta charSet="utf-8"/>
         <title>{title}</title>
       </Helmet>
-      <DefaultLayout background="#fff" tag="Icons">
-        <Header title={title}
-                subtitle="Icons für den Einsatz in der Lehre und Forschung"/>
+      <SocialMetadata name={title} descshort={subtitle}/>
+      <DefaultLayout background="#fff" tag={title}>
+        <Header title={title} subtitle={subtitle}/>
         <IconsView/>
       </DefaultLayout>
     </>
