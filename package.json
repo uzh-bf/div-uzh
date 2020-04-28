@@ -53,6 +53,7 @@
     "xmlhttprequest": "^1.8.0"
   },
   "devDependencies": {
+    "gatsby-plugin-remove-trailing-slashes": "^2.3.0",
     "prettier": "^1.19.1",
     "react-social-icons": "^4.1.0"
   }
