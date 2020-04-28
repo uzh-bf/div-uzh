@@ -50,11 +50,11 @@
     "update": "^0.7.4",
     "vega": "^5.10.1",
     "vega-lite": "^4.11.0",
-    "xmlhttprequest": "^1.8.0"
+    "xmlhttprequest": "^1.8.0",
+    "gatsby-plugin-remove-trailing-slashes": "^2.3.0",
+    "react-social-icons": "^4.1.0"
   },
   "devDependencies": {
-    "gatsby-plugin-remove-trailing-slashes": "^2.3.0",
-    "prettier": "^1.19.1",
-    "react-social-icons": "^4.1.0"
+    "prettier": "^1.19.1"
   }
 }
