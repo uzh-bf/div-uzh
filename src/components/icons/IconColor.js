@@ -3,7 +3,7 @@ import Grid from "@material-ui/core/Grid"
 import Box from "@material-ui/core/Box"
 import CardActionArea from "@material-ui/core/CardActionArea"
 
-const colors = ["#FFFFFF", "#A3ADB7", "#FEDE00", "#DC6027", "#C00000", "#91C34A", "#2A7F62", "#0B82A0", "#0028A5", "#000000"]
+const colors = ["#FFFFFF", "#FEDE00", "#DC6027", "#C00000", "#A3ADB7", "#91C34A", "#2A7F62", "#0B82A0", "#0028A5", "#000000"]
 
 //white gets a special border so it can be seen
 const getStyleByColor = (color) => {
