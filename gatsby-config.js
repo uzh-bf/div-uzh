@@ -74,6 +74,5 @@ module.exports = {
     `gatsby-plugin-react-helmet`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    `gatsby-plugin-remove-trailing-slashes`,
   ]
 }
