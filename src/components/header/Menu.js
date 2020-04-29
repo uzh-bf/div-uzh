@@ -68,7 +68,7 @@ function getLinkItems() {
     },
     {
       key: "Icons",
-      link: "/icons",
+      link: "/uzh_icons",
     },
     {
       key: "Lunchtalks",

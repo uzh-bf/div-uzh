@@ -19,11 +19,12 @@ const IconsView = () => {
       <TextContentRow key={"Desc"} desc={"Über die Icons"}
                       content={
                         <>
-                          Die Icons wurden von Petra Dollinger der Abteilung Visuelle Gestaltung der Zentralen
-                          Informatik der Universität Zürich für das Projekt “Digitale Visualisierung zur Verbesserung
-                          der Hochschullehre” gestaltet. Das Copyright liegt bei Universität Zürich, Zentrale
-                          Informatik, MELS/SIVIC und muss bei einem Einsatz ausserhalb der Lehre und Forschung an der
-                          Universität Zürich angegeben werden.
+                          Das Copyright der Icons liegt bei der Universität Zürich, Zentrale Informatik, MELS/SIVIC und
+                          muss bei ei­ner Verwendung ausserhalb der Lehre und Forschung an der Universität Zürich
+                          angegeben werden.
+                          <br/>
+                          Die Icons wur­den von Petra Dollinger, MELS/SIVIC für das Projekt "Digitale Visualisierung zur
+                          Verbesserung der Hochschullehre" gestaltet.
                           <br/>
                           <br/>
                           Im Verlauf des Jahres 2020 werden noch weitere Icons hinzukommen. Alle Icons können im SVG-
