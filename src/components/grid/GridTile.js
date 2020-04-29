@@ -6,7 +6,7 @@ import { pickColor } from "../../lib/colorPicker"
 
 function GridTile (props) {
   let data = props.data
-  let link = data.name === "UZH Icons" ? "/icons" : "/" + cleanupURL(data.name) // unseren custom Tile nicht auf eine generierte seite schicken
+  let link = data.name === "UZH Icons" ? "/uzh_icons" : "/" + cleanupURL(data.name) // unseren custom Tile nicht auf eine generierte seite schicken
   return (
     <Link to={link} style={{ textDecoration: "none" }}>
       <Grow in={true} mountOnEnter unmountOnExit>

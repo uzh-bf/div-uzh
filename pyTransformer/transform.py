@@ -132,7 +132,7 @@ with open("media.json", 'r') as f:
     item["datalocation"] = []
     item["licenceuni"] = ""
     item["licence"] = ["Kostenlos"]
-    item["link"] = "/icons"
+    item["link"] = ""
     item["visualization"] = []
     item["output"] = []
     item["mediatype"] = ["Icons / Vektorgrafiken"]
