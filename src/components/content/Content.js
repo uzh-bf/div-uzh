@@ -5,13 +5,14 @@ import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 import Share from "../social/Share"
 import { pickColor } from "../../lib/colorPicker"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
+import "react-medium-image-zoom/dist/styles.css"
 
 export default function Content(props) {
   let data = props.data
   let screenshot = props.screenshot
   let isMobile = useMobileSizeCheck()
   return (
-    <div>
+    <Box>
       <Box marginBottom="10px">
         <Typography variant="body1">{data.desclong}</Typography>
       </Box>
@@ -19,9 +20,9 @@ export default function Content(props) {
       <br/>
       {alignLink(<Share name={data.name} summary={data.descshort}/>, isMobile)}
       <Box marginTop="40px">
-        <Img fluid={screenshot.childImageSharp.fluid}/>
+        <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
       </Box>
-    </div>
+    </Box>
   )
 
   function generateLink(link, color) {
