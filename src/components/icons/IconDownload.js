@@ -6,7 +6,7 @@ import Box from "@material-ui/core/Box"
 
 const downloadIcon = (name, color, format, size) => {
   if (format === "SVG") {
-    saveSvgAsPng.saveSvg(document.getElementById(icon_id), name.toLowerCase() + "_icon.svg")
+    saveSvgAsPng.saveSvg(document.getElementById(icon_id), name.toLowerCase() + "_icon.svg", { excludeCss: true }) //wenn css nicht excluded wird, ist die komplette css data von der ganzen page im file
   } else {
     saveSvgAsPng.saveSvgAsPng(document.getElementById(icon_id), name.toLowerCase() + "_icon.png", { scale: size / 512 })
   }
