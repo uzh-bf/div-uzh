@@ -5,7 +5,7 @@ import Box from "@material-ui/core/Box"
 
 export const icon_id = "open_icon"
 export const formats = ["PNG", "SVG"]
-export const sizes = [16, 24, 32, 64, 128, 256, 512]
+export const sizes = [16, 24, 32, 64, 128, 256, 512, 1024]
 
 const IconDetail = (props) => {
   const [size, setSize] = useState(256)
