@@ -11,7 +11,7 @@ const ImageZoom = (props) => {
     <Modal open={props.open} onClose={props.onClose}
            style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
       <Zoom in={props.open}>
-        <Box style={{ width: "90%" }}>
+        <Box width={"80%"} maxWidth={"1600px"}>
           <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={props.onClose}>
             <CloseIcon/>
           </IconButton>
