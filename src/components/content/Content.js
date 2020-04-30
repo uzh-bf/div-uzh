@@ -1,13 +1,17 @@
 import { Box, Typography } from "@material-ui/core"
 import Img from "gatsby-image"
-import React from "react"
+import React, { useState } from "react"
 import { OutboundLink } from "gatsby-plugin-gtag-outbound"
 import Share from "../social/Share"
 import { pickColor } from "../../lib/colorPicker"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 import "react-medium-image-zoom/dist/styles.css"
+import Modal from "@material-ui/core/Modal"
+import IconButton from "@material-ui/core/IconButton"
+import CloseIcon from "@material-ui/icons/Close"
 
-export default function Content(props) {
+const Content = (props) => {
+  const [open, setOpen] = useState(false)
   let data = props.data
   let screenshot = props.screenshot
   let isMobile = useMobileSizeCheck()
@@ -19,9 +23,18 @@ export default function Content(props) {
       {alignLink(generateLink(data.link, pickColor(data.name)), isMobile)}
       <br/>
       {alignLink(<Share name={data.name} summary={data.descshort}/>, isMobile)}
-      <Box marginTop="40px">
+      <Box marginTop="40px" style={{ cursor: "pointer" }} onClick={() => setOpen(true)}>
         <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
       </Box>
+      <Modal open={open} onClose={() => setOpen(false)}
+             style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <Box style={{ width: "80%" }}>
+          <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={() => setOpen(false)}>
+            <CloseIcon/>
+          </IconButton>
+          <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
+        </Box>
+      </Modal>
     </Box>
   )
 
@@ -43,3 +56,5 @@ export default function Content(props) {
       : link
   }
 }
+
+export default Content
