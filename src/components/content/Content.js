@@ -9,6 +9,7 @@ import "react-medium-image-zoom/dist/styles.css"
 import Modal from "@material-ui/core/Modal"
 import IconButton from "@material-ui/core/IconButton"
 import CloseIcon from "@material-ui/icons/Close"
+import Zoom from "@material-ui/core/Zoom"
 
 const Content = (props) => {
   const [open, setOpen] = useState(false)
@@ -28,14 +29,16 @@ const Content = (props) => {
       </Box>
       <Modal open={open} onClose={() => setOpen(false)}
              style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <Box style={{ width: "90%" }}>
-          <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={() => setOpen(false)}>
-            <CloseIcon/>
-          </IconButton>
-          <Box onClick={() => setOpen(false)}>
-            <Img style={{ cursor: "zoom-out" }} alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
+        <Zoom in={open}>
+          <Box style={{ width: "90%" }}>
+            <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={() => setOpen(false)}>
+              <CloseIcon/>
+            </IconButton>
+            <Box onClick={() => setOpen(false)}>
+              <Img style={{ cursor: "zoom-out" }} alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
+            </Box>
           </Box>
-        </Box>
+        </Zoom>
       </Modal>
     </Box>
   )
