@@ -6,10 +6,7 @@ import Share from "../social/Share"
 import { pickColor } from "../../lib/colorPicker"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
 import "react-medium-image-zoom/dist/styles.css"
-import Modal from "@material-ui/core/Modal"
-import IconButton from "@material-ui/core/IconButton"
-import CloseIcon from "@material-ui/icons/Close"
-import Zoom from "@material-ui/core/Zoom"
+import ImageZoom from "./ImageZoom"
 
 const Content = (props) => {
   const [open, setOpen] = useState(false)
@@ -27,19 +24,7 @@ const Content = (props) => {
       <Box marginTop="40px" style={{ cursor: "zoom-in" }} onClick={() => setOpen(true)}>
         <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
       </Box>
-      <Modal open={open} onClose={() => setOpen(false)}
-             style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <Zoom in={open}>
-          <Box style={{ width: "90%" }}>
-            <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={() => setOpen(false)}>
-              <CloseIcon/>
-            </IconButton>
-            <Box onClick={() => setOpen(false)}>
-              <Img style={{ cursor: "zoom-out" }} alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
-            </Box>
-          </Box>
-        </Zoom>
-      </Modal>
+      <ImageZoom open={open} onClose={() => setOpen(false)} screenshot={screenshot}/>
     </Box>
   )
 
