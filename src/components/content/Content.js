@@ -1,7 +1,7 @@
 import { Box, Typography } from "@material-ui/core"
 import Img from "gatsby-image"
 import React, { useState } from "react"
-import { OutboundLink } from "gatsby-plugin-gtag-outbound"
+import { OutboundLink } from "gatsby-plugin-google-gtag"
 import Share from "../social/Share"
 import { pickColor } from "../../lib/colorPicker"
 import { useMobileSizeCheck } from "../../hooks/MobileSizeHook"
