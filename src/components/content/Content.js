@@ -23,16 +23,18 @@ const Content = (props) => {
       {alignLink(generateLink(data.link, pickColor(data.name)), isMobile)}
       <br/>
       {alignLink(<Share name={data.name} summary={data.descshort}/>, isMobile)}
-      <Box marginTop="40px" style={{ cursor: "pointer" }} onClick={() => setOpen(true)}>
+      <Box marginTop="40px" style={{ cursor: "zoom-in" }} onClick={() => setOpen(true)}>
         <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
       </Box>
       <Modal open={open} onClose={() => setOpen(false)}
              style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <Box style={{ width: "80%" }}>
+        <Box style={{ width: "90%" }}>
           <IconButton style={{ position: "absolute", right: "5px", top: "5px" }} onClick={() => setOpen(false)}>
             <CloseIcon/>
           </IconButton>
-          <Img alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
+          <Box onClick={() => setOpen(false)}>
+            <Img style={{ cursor: "zoom-out" }} alt={"screenshot"} fluid={screenshot.childImageSharp.fluid}/>
+          </Box>
         </Box>
       </Modal>
     </Box>
