@@ -8,14 +8,14 @@ const path = require(`path`)
 module.exports = {
   plugins: [
     {
-      resolve: `gatsby-plugin-gtag-outbound`,
+      resolve: `gatsby-plugin-google-gtag`,
       options: {
-        // The property ID; the tracking code won't be generated without it
-        trackingId: "UA-33258666-22",
-        // Defines where to place the tracking script - `true` in the head and `false` in the body
-        head: false,
-        // Setting this parameter is optional
-        anonymize: true,
+        trackingIds: ["UA-33258666-22"],
+        pluginConfig: {
+          head: false,
+          respectDNT: true,
+          anonymize: true,
+        },
       },
     },
     {

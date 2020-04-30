@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 import { Link } from "gatsby"
 
-import { OutboundLink } from "gatsby-plugin-gtag-outbound"
+import { OutboundLink } from "gatsby-plugin-google-gtag"
 import uzh_logo from "../../images/footer/uzh.svg"
 import swissuni_logo from "../../images/footer/swissuni.svg"
 import { Box, Divider, Grid, Typography } from "@material-ui/core"

@@ -1,7 +1,7 @@
 import React, { useState } from "react"
 import { Helmet } from "react-helmet"
 import { Link } from "gatsby"
-import { OutboundLink } from "gatsby-plugin-gtag-outbound"
+import { OutboundLink } from "gatsby-plugin-google-gtag"
 //components
 import DefaultLayout from "../components/DefaultLayout"
 import Header from "../components/header/ContentHeader"

@@ -1,16 +1,16 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from "react"
 
-export const useMobileSizeCheck = () => {
-  const [windowWidth, setWindowWidth] = useState(getWindowWidth());
+export const useMobileSizeCheck = () => { // TODO: replace this with material ui
+  const [windowWidth, setWindowWidth] = useState(getWindowWidth())
 
   useEffect(() => {
     function handleResize() {
-      setWindowWidth(getWindowWidth());
+      setWindowWidth(getWindowWidth())
     }
 
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
+    window.addEventListener("resize", handleResize)
+    return () => window.removeEventListener("resize", handleResize)
+  }, [])
 
   if (windowWidth <= 959) {
     return true;
