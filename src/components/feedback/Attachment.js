@@ -38,7 +38,7 @@ const Attachment = (props) => {
                disabled
                variant="outlined"
                name="attachement"
-               label="Screenshot"
+               label="Screenshot/Anhang"
                value={props.file ? props.file.name : ""}
                onChange={() => {
                }}
