@@ -10,6 +10,7 @@ import TextField from "@material-ui/core/TextField"
 import Checkbox from "@material-ui/core/Checkbox"
 import FormControlLabel from "@material-ui/core/FormControlLabel"
 import DialogTitle from "./CustomDialogHeader"
+import Attachment from "./Attachment"
 
 const site_key = "6Ld9QeQUAAAAAPX2QYBimNhaYmMkY1siqhx2wj5-"
 
@@ -18,6 +19,7 @@ export default function SimpleDialog(props) {
   const [email, setEmail] = useState("")
   const [message, setMessage] = useState("")
   const [confirmation, setConfirmation] = useState(true)
+  const [file, setFile] = useState(null)
   const [errorText, setErrorText] = useState("")
 
   const resetState = () => {
@@ -25,6 +27,7 @@ export default function SimpleDialog(props) {
     setEmail("")
     setMessage("")
     setConfirmation(true)
+    setFile(null)
     setErrorText("")
   }
 
@@ -33,7 +36,7 @@ export default function SimpleDialog(props) {
     let formData = createData()
     axios({
       method: "post",
-      url: "https://div-contact.ibf-devops.ch/",
+      url: "http://localhost:3000",
       data: formData,
       headers: { "Content-Type": "multipart/form-data" },
     })
@@ -59,6 +62,9 @@ export default function SimpleDialog(props) {
     formData.append("message", message)
     formData.append("meta", detectSystem())
     formData.append("confirmation", confirmation.toString()) //hacky
+    if (file) {
+      formData.append("attachment", file)
+    }
     return formData
   }
 
@@ -90,6 +96,7 @@ export default function SimpleDialog(props) {
             <Grid item><TextField required multiline rowsMax={10} fullWidth variant="outlined" name="msg"
                                   label="Nachricht" type="text" value={message}
                                   onChange={e => setMessage(e.target.value)}/></Grid>
+            <Grid item><Attachment file={file} setFile={(file) => setFile(file)} setError={setErrorText}/></Grid>
             <Grid item><Typography color={"error"}>{errorText}</Typography></Grid>
           </Grid>
           <DialogActions>
