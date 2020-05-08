@@ -36,7 +36,7 @@ export default function SimpleDialog(props) {
     let formData = createData()
     axios({
       method: "post",
-      url: "http://localhost:3000",
+      url: "https://div-contact.ibf-devops.ch/",
       data: formData,
       headers: { "Content-Type": "multipart/form-data" },
     })
