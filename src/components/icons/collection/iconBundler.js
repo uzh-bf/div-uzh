@@ -1,12 +1,20 @@
 import React from "react"
 import {
   BankIcon,
+  BaumIcon,
+  BergIcon,
   BuecherIcon,
   ComputerIcon,
+  DatenanalyseIcon,
   DefinitionIcon,
   DigitalisierungIcon,
   EinzelarbeitIcon,
+  EvaluationUmfrageIcon,
+  ExperimentIcon,
+  FeuerIcon,
+  FlussIcon,
   ForschungIcon,
+  GehirnIcon,
   GeldIcon,
   GruppenarbeitIcon,
   HauptgebaeudeIcon,
@@ -14,8 +22,10 @@ import {
   LaptopIcon,
   LernzieleIcon,
   MitarbeitendeIcon,
+  NetzwerkIcon,
   ProfessorenIcon,
   ProzessIcon,
+  RechtssetzungIcon,
   SmartphoneIcon,
   StadtIcon,
   StiftIcon,
@@ -24,6 +34,8 @@ import {
   TabletIcon,
   UnternehmenIcon,
   VorlesungIcon,
+  WasserIcon,
+  WifiIcon,
 } from "./iconCollection"
 
 export function getBundle() {
@@ -52,6 +64,18 @@ export function getBundle() {
     createIconSupplier("Tablet", (color, id) => <TabletIcon fill={color} id={id}/>),
     createIconSupplier("Unternehmen", (color, id) => <UnternehmenIcon fill={color} id={id}/>),
     createIconSupplier("Vorlesung", (color, id) => <VorlesungIcon fill={color} id={id}/>),
+    createIconSupplier("Baum", (color, id) => <BaumIcon fill={color} id={id}/>),
+    createIconSupplier("Berg", (color, id) => <BergIcon fill={color} id={id}/>),
+    createIconSupplier("Datenanalyse", (color, id) => <DatenanalyseIcon fill={color} id={id}/>),
+    createIconSupplier("Evaluation: Umfrage", (color, id) => <EvaluationUmfrageIcon fill={color} id={id}/>),
+    createIconSupplier("Experiment", (color, id) => <ExperimentIcon fill={color} id={id}/>),
+    createIconSupplier("Feuer", (color, id) => <FeuerIcon fill={color} id={id}/>),
+    createIconSupplier("Fluss", (color, id) => <FlussIcon fill={color} id={id}/>),
+    createIconSupplier("Gehirn", (color, id) => <GehirnIcon fill={color} id={id}/>),
+    createIconSupplier("Netzwerk", (color, id) => <NetzwerkIcon fill={color} id={id}/>),
+    createIconSupplier("Rechtssetzung", (color, id) => <RechtssetzungIcon fill={color} id={id}/>),
+    createIconSupplier("Wasser", (color, id) => <WasserIcon fill={color} id={id}/>),
+    createIconSupplier("Wifi-Symbol", (color, id) => <WifiIcon fill={color} id={id}/>),
   ]
 
   return icons.sort(compare)

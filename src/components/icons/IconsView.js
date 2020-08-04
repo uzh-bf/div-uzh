@@ -27,8 +27,7 @@ const IconsView = () => {
                           Verbesserung der Hochschullehre" gestaltet.
                           <br/>
                           <br/>
-                          Im Verlauf des Jahres 2020 werden noch weitere Icons hinzukommen. Alle Icons können im SVG-
-                          und PNG-Format in diversen Farben heruntergeladen werden.
+                          Alle Icons können im SVG- und PNG-Format in diversen Farben heruntergeladen werden.
                         </>
                       }/>
       <TextContentRow key={"Grid"} desc={"Die Icons"} content={<IconsGrid/>}/>
