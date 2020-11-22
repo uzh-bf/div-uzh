@@ -31,12 +31,12 @@ deploy_staging:
   only:
     - dev
 
-# deploy_prod:
-#   stage: deploy
-#   image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
-#   script:
-#     - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
-#   only:
-#     - master
-#   needs:
-#     - build_layout
+deploy_prod:
+  stage: deploy
+  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
+  script:
+    - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
+  only:
+    - master
+  needs:
+    - build
