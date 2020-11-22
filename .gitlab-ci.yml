@@ -1,10 +1,10 @@
 stages:
-  - staging
   - build
+  - deploy
 
 build:
   stage: build
-  image: cr.gitlab.uzh.ch/uzh-bf/devops/docker-runner-node-alpine:docker-19.03.3-node-12
+  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:12.19.1
   # This folder is cached between builds
   # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
   cache:
@@ -13,13 +13,16 @@ build:
   script:
     - npm install
     - ./node_modules/.bin/gatsby build
-    - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
   only:
     - master
+  artifacts:
+    paths:
+      - public/
+    expire_in: 1 day
 
-staging:
-  stage: staging
-  image: ruby:latest
+deploy_staging:
+  stage: deploy
+  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/ruby:2.7.2
   script:
     - apt-get update -qy
     - apt-get install -y ruby-dev
@@ -28,4 +31,12 @@ staging:
   only:
     - dev
 
-
+# deploy_prod:
+#   stage: deploy
+#   image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
+#   script:
+#     - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
+#   only:
+#     - master
+#   needs:
+#     - build_layout
