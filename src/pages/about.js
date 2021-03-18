@@ -129,6 +129,13 @@ function About() {
           </Grid>
           <Grid item xs={12} sm={6} md={4} lg={4}>
             <Typography variant="body1">
+              <b>Jannick Sicher</b>
+              <br/>
+              Projektleitung (Phase III)
+            </Typography>
+          </Grid>
+          <Grid item xs={12} sm={6} md={4} lg={4}>
+            <Typography variant="body1">
               <b>Patrick Meyer</b>
               <br/>
               Projektleitung (Phase I und II)
@@ -157,9 +164,23 @@ function About() {
           </Grid>
           <Grid item xs={12} sm={6} md={4} lg={4}>
             <Typography variant="body1">
-              <b>Julian Müller</b>
+              <b>Marius Quiblier</b>
               <br/>
               Projektmitarbeiter
+            </Typography>
+          </Grid>
+          <Grid item xs={12} sm={6} md={4} lg={4}>
+            <Typography variant="body1">
+              <b>Melina Camin</b>
+              <br/>
+              Projektmitarbeiterin
+            </Typography>
+          </Grid>
+          <Grid item xs={12} sm={6} md={4} lg={4}>
+            <Typography variant="body1">
+              <b>Julian Müller</b>
+              <br/>
+              Ehemaliger Projektmitarbeiter
             </Typography>
           </Grid>
         </Grid>
