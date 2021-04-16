@@ -21,6 +21,8 @@ build:
     expire_in: 1 day
 
 deploy_staging:
+  tags:
+    - shared
   stage: deploy
   image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/ruby:2.7.2
   script:
@@ -32,6 +34,8 @@ deploy_staging:
     - dev
 
 deploy_prod:
+  tags:
+    - shared
   stage: deploy
   image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
   script:
