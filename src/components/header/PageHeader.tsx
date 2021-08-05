@@ -1,11 +1,11 @@
-import { Box, Button, Chip, Typography } from '@material-ui/core'
+import { Box, Chip, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
+import { useMobileSizeCheck } from '../../hooks/MobileSizeHook'
+import LanguageButtons from './LanguageButtons'
 import PageMenu from './Menu'
 
-/**
- * Simple Header of the page with a title, subtitle and the language buttons
- */
+// Simple Header of the page with a title, subtitle and the language buttons
 interface HeaderProps {
   tag: string
   language: string
@@ -36,65 +36,51 @@ const Header = ({
     regex = regexDE
   }
 
-  const styling = (language: string) => {
-    if (window.location.pathname.match(regex) != null) {
-      //@ts-ignore
-      return window.location.pathname.match(regex)[0] === '/' + language
-        ? '0 1px 0 0 white'
-        : ''
-    } else {
-      return ''
-    }
-  }
+  const isMobile = useMobileSizeCheck()
 
   return (
-    <Box marginTop="40px">
-      <Box display="flex" marginBottom="10px">
-        <Chip
-          style={{ borderRadius: '8px' }}
-          label={tag}
-          variant="outlined"
-          color="primary"
+    <>
+      <Box marginTop="40px">
+        <Box display="flex" marginBottom="10px">
+          <Chip
+            style={{ borderRadius: '8px' }}
+            label={tag}
+            variant="outlined"
+            color="primary"
+          />
+          <Box flexGrow={1} />
+          <PageMenu language={language} isMobile={isMobile} />
+        </Box>
+        <Box display="flex">
+          <Link href="/">
+            <a style={{ textDecoration: 'none' }}>
+              <Typography variant="h1" color="primary">
+                {title}
+              </Typography>
+            </a>
+          </Link>
+          <Box flexGrow={1} />
+          <LanguageButtons
+            linkDE={linkDE}
+            linkEN={linkEN}
+            regex={regex}
+            show={!isMobile}
+          />
+        </Box>
+        <Typography variant="subtitle1" color="primary">
+          {subtitle}
+        </Typography>
+        <Box flexGrow={1} />
+      </Box>
+      <div style={{ float: 'right', marginTop: 20 }}>
+        <LanguageButtons
+          linkDE={linkDE}
+          linkEN={linkEN}
+          regex={regex}
+          show={isMobile}
         />
-        <Box flexGrow={1} />
-        <PageMenu language={language} />
-      </Box>
-      <Box display="flex">
-        <Link href="/">
-          <a style={{ textDecoration: 'none' }}>
-            <Typography variant="h1" color="primary">
-              {title}
-            </Typography>
-          </a>
-        </Link>
-        <Box flexGrow={1} />
-        <Link href={linkDE}>
-          <Button color="primary">
-            <div
-              style={{
-                boxShadow: styling('de'),
-              }}
-            >
-              de
-            </div>
-          </Button>
-        </Link>
-        <Link href={linkEN}>
-          <Button color="primary">
-            <div
-              style={{
-                boxShadow: styling('en'),
-              }}
-            >
-              en
-            </div>
-          </Button>
-        </Link>
-      </Box>
-      <Typography variant="subtitle1" color="primary">
-        {subtitle}
-      </Typography>
-    </Box>
+      </div>
+    </>
   )
 }
 

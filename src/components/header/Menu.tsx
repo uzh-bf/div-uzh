@@ -2,12 +2,12 @@ import { Box, Button, Drawer, MenuItem, Typography } from '@material-ui/core'
 import MenuIcon from '@material-ui/icons/Menu'
 import Link from 'next/link'
 import React from 'react'
-import { useMobileSizeCheck } from '../../hooks/MobileSizeHook'
 
 interface PageMenuProps {
   language: string
+  isMobile: boolean
 }
-const PageMenu = ({ language }: PageMenuProps) => {
+const PageMenu = ({ language, isMobile }: PageMenuProps) => {
   let linkItems = []
 
   if (language === 'en') {
@@ -26,7 +26,6 @@ const PageMenu = ({ language }: PageMenuProps) => {
     ]
   }
 
-  const isMobile = useMobileSizeCheck()
   const [open, setOpen] = React.useState(false)
 
   const toggleDrawer = (open: any) => (event: any) => {
