@@ -1,7 +1,7 @@
 backend:
   name: gitlab
   repo: uzh-bf/tc/vis/div
-  branch: Framework
+  branch: dev
   auth_type: pkce
   app_id: fefa660e29b0e1ef559a879a55e43374d07f3db04d7affe067c8dab829d703f7
   api_root: https://gitlab.uzh.ch/api/v4
