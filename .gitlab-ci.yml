@@ -22,7 +22,7 @@ build:
 
 deploy_staging:
   stage: deploy
-  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:14.15.1-alpine
+  image: node:16-alpine
   script:
     - npx vercel --prod
   only:
