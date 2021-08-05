@@ -31,7 +31,7 @@ const IconsView = ({ language }: IconsViewProps) => {
     description = (
       <TextContentRow
         key={'Desc'}
-        desc={'Über die Icons'}
+        desc={'About the Icons'}
         content={
           <>
             The copyright of the icons is held by the University of Zurich,
