@@ -1,0 +1,27 @@
+[
+  {
+    "items": [
+      "Fotos",
+      "Icons / Vektorgrafiken",
+      "Musik",
+      "Schriften",
+      "Soundeffekte",
+      "Videos"
+    ],
+    "orConnection": false,
+    "ref": "mediatype",
+    "title": "Medientyp"
+  },
+  {
+    "items": ["Ausgefallen", "Klassisch", "Modern"],
+    "orConnection": true,
+    "ref": "style",
+    "title": "Stil"
+  },
+  {
+    "items": ["Kostenlos", "Kostenpflichtig"],
+    "orConnection": true,
+    "ref": "licence",
+    "title": "Lizenz"
+  }
+]

@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background: url(../public/background_fade.png) no-repeat;
+  background-size: cover;
+  background-color: #f5e1e3;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+div[role='group'][tabindex] {
+  height: 100%;
+}

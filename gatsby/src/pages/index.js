@@ -1,0 +1,20 @@
+import React from 'react'
+import { Helmet } from 'react-helmet'
+import Filter from '../components/filter/Filter'
+import DefaultLayout from '../components/DefaultLayout'
+
+function Index() {
+  return (
+    <>
+      <Helmet>
+        <meta charSet="utf-8" />
+        <title>Digitale Visualisierung</title>
+      </Helmet>
+      <DefaultLayout background="transparent" tag="Werkzeugkasten">
+        <Filter />
+      </DefaultLayout>
+    </>
+  )
+}
+
+export default Index

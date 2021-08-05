@@ -1,0 +1,406 @@
+backend:
+  name: gitlab
+  repo: uzh-bf/tc/vis/div
+  branch: Framework
+  auth_type: pkce
+  app_id: fefa660e29b0e1ef559a879a55e43374d07f3db04d7affe067c8dab829d703f7
+  api_root: https://gitlab.uzh.ch/api/v4
+  base_url: https://gitlab.uzh.ch
+  auth_endpoint: oauth/authorize
+
+local_backend: true
+site_url: https://div-uzh.vercel.app
+media_folder: public/assets
+public_folder: /assets
+
+i18n:
+  structure: multiple_files
+  locales: [de, en]
+  default_locale: de
+
+collections:
+  - label: Blogposts
+    i18n: true
+    name: blogposts
+    folder: content/blogposts/
+    extension: mdx
+    format: frontmatter
+    identifier_field: slug
+    create: true
+    fields:
+      - { label: Title, name: title, widget: string, i18n: true }
+      - { label: Subtitle, name: subtitle, widget: string, i18n: true }
+      - { label: Name, name: name, widget: string, i18n: true }
+      - { label: Company, name: company, widget: string, i18n: true }
+      - { label: Link, name: link, widget: string, i18n: true }
+      - { label: Image, name: image, widget: image, i18n: true }
+      - { label: Content, name: body, widget: markdown, i18n: true }
+      - {
+          label: Order,
+          name: order,
+          widget: number,
+          required: false,
+          min: 0,
+          i18n: true,
+        }
+
+  - label: Simple Sites
+    i18n: true
+    name: simpleSites
+    folder: content/simplesites
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - { label: Title, name: title, widget: string, i18n: true }
+      - { label: Subtitle, name: subtitle, widget: string, i18n: true }
+      - label: Text Blocks
+        name: textBlocks
+        widget: list
+        collapsed: true
+        i18n: true
+        fields:
+          - label: Title
+            name: title
+            widget: string
+          - label: Position on Site
+            name: order
+            widget: number
+            min: 0
+            value_type: 'int'
+          - label: Content
+            name: content
+            widget: markdown
+      - label: 3 Column Blocks
+        name: multiColumnBlocks
+        widget: list
+        collapsed: true
+        i18n: true
+        fields:
+          - label: Title
+            name: title
+            widget: string
+          - label: Position on Site
+            name: order
+            widget: number
+            min: 0
+            value_type: 'int'
+          - label: Elements Content (exactly 3)
+            name: elements_content
+            widget: list
+            min: 3
+            max: 3
+            collapsed: true
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Link, name: link, widget: string, required: false }
+              - { label: Description, name: description, widget: markdown }
+      - label: Grid Block
+        name: gridBlocks
+        widget: list
+        collapsed: true
+        i18n: true
+        fields:
+          - label: Title
+            name: title
+            widget: string
+          - label: Position on Site
+            name: order
+            widget: number
+            min: 0
+            value_type: 'int'
+          - label: Grid Elements
+            name: gridElements
+            widget: list
+            collapsed: true
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Description, name: description, widget: string }
+      - label: Show Contact Hint
+        name: showContactHint
+        widget: select
+        optional: true
+        default: 'false'
+        i18n: true
+        hint: Setting is independent for both languages by implementation, but identical settings are recommended for convenience.
+        options:
+          - { label: 'Show hint for Contact Form', value: 'true' }
+          - { label: "Don't show hint for Contact Form", value: 'false' }
+      - label: Show Back Button
+        name: showBackButton
+        widget: select
+        default: 'false'
+        i18n: true
+        hint: Setting is independent for both languages by implementation, but identical settings are recommended for convenience.
+        options:
+          - { label: 'Show Back Button on this site', value: 'true' }
+          - { label: "Don't show Back Button on this site", value: 'false' }
+
+  - label: Media Filter Categories
+    i18n: true
+    name: mediaFilterCategories
+    folder: content/mediafiltercategories
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name (not displayed)
+        name: name
+        widget: string
+        i18n: true
+        hint: 'The name has to be identical for both languages. Otherwise the filtering attributes have to be added for each language separately. CAUTION: When changing the name, all relations have to be manually adapted as well!'
+      - label: Display Name
+        name: display_name
+        widget: string
+        i18n: true
+      - label: Main filter category (Max. 1)
+        name: mainfilter
+        widget: boolean
+        default: false
+        i18n: false
+      - label: OR Connection
+        name: orConnection
+        widget: boolean
+        hint: 'The name has to be identical for both languages. Otherwise the filtering attributes have to be added for each language separately. CAUTION: When changing the name, all relations have to be manually adapted as well!'
+        default: false
+        i18n: false
+
+  - label: Media Filter
+    i18n: true
+    name: mediaFilters
+    folder: content/mediafilter
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name (not displayed)
+        name: name
+        widget: string
+        i18n: true
+        hint: 'The name has to be identical for both languages. Otherwise the filtering attributes have to be added for each language separately. CAUTION: When changing the name, all relations have to be manually adapted as well!'
+      - label: Display Name
+        name: display_name
+        widget: string
+        i18n: true
+      - label: Filter Category
+        name: filterCategory
+        widget: relation
+        collection: mediaFilterCategories
+        value_field: name
+        search_fields: [name]
+        display_fields: [name]
+
+  - label: Tool Filter Categories
+    i18n: true
+    name: toolFilterCategories
+    folder: content/toolfiltercategories
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name (not displayed)
+        name: name
+        widget: string
+        i18n: true
+        hint: 'The name has to be identical for both languages. Otherwise the filtering attributes have to be added for each language separately. CAUTION: When changing the name, all relations have to be manually adapted as well!'
+      - label: Display Name
+        name: display_name
+        widget: string
+        i18n: true
+      - label: Main filter category (Max. 1)
+        name: mainfilter
+        widget: boolean
+        default: false
+        i18n: false
+      - label: OR Connection
+        name: orConnection
+        widget: boolean
+        hint: Only one single checked attribute has to apply to a grid tile (OR connection true). Otherwise, all attributes have to apply (OR connection false)
+        default: false
+        i18n: false
+
+  - label: Tool Filter
+    i18n: true
+    name: toolFilters
+    folder: content/toolfilter
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name (not displayed)
+        name: name
+        widget: string
+        i18n: true
+        hint: The name has to be identical for both languages. Otherwise the filtering attributes have to be added for each language separately
+      - label: Display Name
+        name: display_name
+        widget: string
+        i18n: true
+      - label: Filter Category
+        name: filterCategory
+        widget: relation
+        collection: toolFilterCategories
+        value_field: name
+        search_fields: [name]
+        display_fields: [name]
+
+  - label: Media Pages
+    i18n: true
+    name: mediaPages
+    folder: content/mediapages
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name
+        name: title
+        widget: string
+        i18n: true
+      - label: Short Description
+        name: subtitle
+        widget: string
+        i18n: true
+      - label: Media type
+        name: mediatype
+        widget: string
+        i18n: true
+      - label: Style
+        name: style
+        widget: select
+        i18n: true
+        multiple: false
+        options:
+          - { label: Ausgefallen, value: Ausgefallen }
+          - { label: Klassisch, value: Klassisch }
+          - { label: Modern, value: Modern }
+          - { label: Nonstandard, value: Nonstandard }
+          - { label: Classic, value: Classic }
+      - label: Selection
+        name: selection
+        widget: string
+        i18n: true
+      - label: Pricing
+        name: pricing
+        widget: string
+        i18n: true
+      - label: License
+        name: license
+        widget: select
+        i18n: true
+        multiple: false
+        options:
+          - { label: Kostenlos, value: Kostenlos }
+          - { label: Kostenpflichtig, value: Kostenpflichtig }
+          - { label: Free, value: Free }
+          - { label: With Costs, value: With Costs }
+      - label: Link
+        name: link
+        widget: string
+        i18n: true
+      - label: Screenshot
+        name: image
+        widget: image
+        i18n: true
+      - label: Text
+        name: body
+        widget: markdown
+        i18n: true
+      - label: Filter Attributes
+        name: filterAttributes
+        widget: relation
+        i18n: true
+        collection: mediaFilters
+        value_field: name
+        search_fields: [filterCategory, name]
+        display_fields: [filterCategory, name]
+        multiple: true
+        min: 1
+        options_length: 100
+
+  - label: Tool Pages
+    i18n: true
+    name: toolPages
+    folder: content/toolpages
+    extension: mdx
+    format: frontmatter
+    identifier_field: name
+    create: true
+    fields:
+      - label: Name
+        name: title
+        widget: string
+        i18n: true
+      - label: Short Description
+        name: subtitle
+        widget: string
+        i18n: true
+      - label: Complexity
+        name: complexity
+        widget: string
+        i18n: true
+      - label: Platforms
+        name: platforms
+        widget: select
+        i18n: true
+        multiple: true
+        options:
+          - { label: macOS, value: macOS }
+          - { label: Windows, value: Windows }
+          - { label: Linux, value: Linux }
+          - { label: iOS, value: iOS }
+          - { label: Android, value: Android }
+      - label: Pricing
+        name: pricing
+        widget: string
+        i18n: true
+      - label: Interactive Output
+        name: interactiveOutput
+        widget: string
+        i18n: true
+      - label: Campus license
+        name: edulicense
+        widget: string
+        i18n: true
+      - label: Data location
+        name: dataLocation
+        widget: string
+        i18n: true
+      - label: Software type
+        name: softwaretype
+        widget: select
+        i18n: true
+        multiple: true
+        options:
+          - { label: Online-Tool, value: Online-Tool }
+          - { label: Software / App, value: Software / App }
+          - { label: Code-basiert, value: Code-basiert }
+          - { label: Code-based, value: Code-based }
+      - label: Link
+        name: link
+        widget: string
+        i18n: true
+      - label: Screenshot
+        name: image
+        widget: image
+        i18n: true
+      - label: Text
+        name: body
+        widget: markdown
+        i18n: true
+      - label: Filter Attributes
+        name: filterAttributes
+        widget: relation
+        i18n: true
+        collection: toolFilters
+        value_field: name
+        search_fields: [filterCategory, name]
+        display_fields: [filterCategory, name]
+        multiple: true
+        min: 1
+        options_length: 100
