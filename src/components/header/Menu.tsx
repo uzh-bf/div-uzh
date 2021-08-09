@@ -63,25 +63,25 @@ interface DesktopItems {
 }
 const MenuItemsDesktop = ({ linkItems }: DesktopItems) => {
   return linkItems.map((item: any) => (
-    <Box marginLeft="20px" key={item.key}>
-      <MenuItem
-        style={{
-          boxShadow:
-            window.location.pathname === item.link ||
-            window.location.pathname === '/en' + item.link ||
-            window.location.pathname === '/de' + item.link ||
-            ((window.location.pathname === '/de' || // trailing slash is omitted by the browser, if the language prefix is present
-              window.location.pathname === '/en') &&
-              item.link === '/')
-              ? '0 1px 0 0 white'
-              : '',
-        }}
-      >
-        <Link href={item.link}>
+    <Link href={item.link}>
+      <Box marginLeft="20px" key={item.key}>
+        <MenuItem
+          style={{
+            boxShadow:
+              window.location.pathname === item.link ||
+              window.location.pathname === '/en' + item.link ||
+              window.location.pathname === '/de' + item.link ||
+              ((window.location.pathname === '/de' || // trailing slash is omitted by the browser, if the language prefix is present
+                window.location.pathname === '/en') &&
+                item.link === '/')
+                ? '0 1px 0 0 white'
+                : '',
+          }}
+        >
           <Typography color="primary">{item.key}</Typography>
-        </Link>
-      </MenuItem>
-    </Box>
+        </MenuItem>
+      </Box>
+    </Link>
   ))
 }
 
@@ -92,20 +92,20 @@ interface MobileItems {
 
 const MenuItemsMobile = ({ linkItems, toggleDrawer }: MobileItems) => {
   return linkItems.map((item: any) => (
-    <Box key={item.key}>
-      <MenuItem
-        onClick={toggleDrawer(false)}
-        style={{
-          color: 'black',
-          boxShadow:
-            window.location.pathname == item.link ? '0 1px 0 0 black' : '',
-        }}
-      >
-        <Link href={item.link}>
+    <Link href={item.link}>
+      <Box key={item.key}>
+        <MenuItem
+          onClick={toggleDrawer(false)}
+          style={{
+            color: 'black',
+            boxShadow:
+              window.location.pathname == item.link ? '0 1px 0 0 black' : '',
+          }}
+        >
           <Typography>{item.key}</Typography>
-        </Link>
-      </MenuItem>
-    </Box>
+        </MenuItem>
+      </Box>
+    </Link>
   ))
 }
 
