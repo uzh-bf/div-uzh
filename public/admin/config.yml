@@ -1,6 +1,6 @@
 backend:
   name: gitlab
-  repo: uzh-bf/tc/vis/div
+  repo: uzh-bf/tc/vis/div-uzh
   branch: dev
   auth_type: pkce
   app_id: e37c77830b484be3fb93e1e81b46151393e8e6dce0c87ba692b50a57f432effc
