@@ -7,6 +7,7 @@ module.exports = withImages({
     // your project has ESLint errors.
     ignoreDuringBuilds: true,
   },
+  compress: true,
   async rewrites() {
     return [
       {
