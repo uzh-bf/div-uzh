@@ -14,7 +14,7 @@ interface ShareProps {
   language: string
 }
 const Social = ({ name, summary, language }: ShareProps) => {
-  let url = typeof window !== 'undefined' ? window.location.href + '/' : ''
+  const url = typeof window !== 'undefined' ? window.location.href + '/' : ''
   let shareButtons: any
 
   if (language === 'en') {

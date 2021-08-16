@@ -14,7 +14,7 @@ const Header = ({
   language,
   showBackButton = 'false',
 }: HeaderProps) => {
-  let color = pickColor(title)
+  const color = pickColor(title)
   return (
     <Box marginBottom="30px">
       <BackButton showButton={showBackButton} language={language} />

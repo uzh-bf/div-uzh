@@ -1,9 +1,10 @@
-import React from 'react'
 import { Button } from '@material-ui/core'
 import ExpandLessOutlinedIcon from '@material-ui/icons/ExpandLessOutlined'
+import React from 'react'
 
 const ScrollToTopComponent = () => {
-  let scrollToTop = () => () => window.scrollTo({ top: 0, behavior: 'smooth' })
+  const scrollToTop = () => () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   return (
     <Button
       onClick={scrollToTop()}

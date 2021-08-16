@@ -17,10 +17,10 @@ function GridTile({
   filterCategories,
   language,
 }: GridTileProps) {
-  let mainCategory = filterCategories.filter(
+  const mainCategory = filterCategories.filter(
     (categories: any) => categories.mainfilter === true
   )
-  let chips = filterContent
+  const chips = filterContent
     .filter(
       (filterItem: any) => filterItem.filterCategory == mainCategory[0].name
     )

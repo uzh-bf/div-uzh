@@ -8,7 +8,7 @@ interface IconsGridProps {
   language: string
 }
 const IconsGrid = ({ language }: IconsGridProps) => {
-  let icons = getBundle()
+  const icons = getBundle()
   return (
     <Grid container>
       {icons.map((icon) => (

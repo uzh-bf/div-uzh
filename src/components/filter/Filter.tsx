@@ -226,9 +226,7 @@ function Filter({
             filterContent,
             selectedData,
             (identifier: any) => {
-              const filterCopy = [...selectedData]
-              filterCopy.push(identifier)
-              setFilter(filterCopy)
+              setFilter([...selectedData, identifier])
             },
             (name: any) => {
               setFilter(selectedData.filter((fil: any) => fil.name !== name))
@@ -279,7 +277,7 @@ function getFilterColumns(
       )
       // main filter category is displayed in front of the others (which are ordered alphabetically)
     } else {
-      let temp = (
+      columns = [
         <Grid item xs={12} sm={6} md={4} lg={3} key={category.name}>
           <Column
             category={category}
@@ -289,10 +287,9 @@ function getFilterColumns(
             selected={selectedData}
             classes={classes}
           />
-        </Grid>
-      )
-
-      columns = [temp, ...columns]
+        </Grid>,
+        ...columns,
+      ]
     }
   })
   return columns

@@ -7,7 +7,7 @@ interface PageFooterProps {
   language: string
 }
 const PageFooter = ({ language }: PageFooterProps) => {
-  let [contactOpen, setContactOpen] = useState(false)
+  const [contactOpen, setContactOpen] = useState(false)
 
   let partnerTitle = ''
   let projectTitle = ''

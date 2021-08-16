@@ -15,14 +15,14 @@ export function searchByFilter(selectedData: any, data: any) {
   if (selectedData.length > 0) {
     let findings: any[]
     findings = []
-    let searches = createSearchParams(selectedData)
+    const searches = createSearchParams(selectedData)
 
     searches.forEach((search: any) => {
       const postIndex = new JsSearch.Search('title')
       postIndex.addIndex('filterAttributes')
       postIndex.addDocuments(data)
-      let selectedFilters = search.map((item: any) => item.name).join('&')
-      let finding = postIndex.search(selectedFilters)
+      const selectedFilters = search.map((item: any) => item.name).join('&')
+      const finding = postIndex.search(selectedFilters)
       findings.push(finding)
     })
 
@@ -36,12 +36,12 @@ export function searchByFilter(selectedData: any, data: any) {
 
 function createSearchParams(selectedData: any) {
   function cartesian(...args: any[]) {
-    var result: any[]
+    let result: any[]
     result = []
 
     function helper(arr: any, i: number) {
       args[i].forEach((element: any) => {
-        var a = arr.slice(0) // clone arr
+        let a = arr.slice(0) // clone arr
         a.push(element)
         if (i == args.length - 1) result.push(a)
         else helper(a, i + 1)
@@ -58,10 +58,10 @@ function createSearchParams(selectedData: any) {
     }, {})
   }
 
-  let andConnections = selectedData.filter(
+  const andConnections = selectedData.filter(
     (selection: any) => !selection.orConnection
   )
-  let orConnections = selectedData.filter(
+  const orConnections = selectedData.filter(
     (selection: any) => selection.orConnection
   )
 

@@ -15,7 +15,7 @@ interface ContentProps {
 }
 const Content = ({ frontMatter, source, language }: ContentProps) => {
   const [open, setOpen] = useState(false)
-  let isMobile = useMobileSizeCheck()
+  const isMobile = useMobileSizeCheck()
   const components = {}
   let linkText: string
   if (language === 'en') {

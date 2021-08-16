@@ -10,7 +10,7 @@ interface ButtonBarProps {
 }
 const ButtonBar = ({ language }: ButtonBarProps) => {
   const [visible, setVisible] = useState(false)
-  let toggleVisibility = () => {
+  const toggleVisibility = () => {
     window.pageYOffset > 300 ? setVisible(true) : setVisible(false)
   }
 
