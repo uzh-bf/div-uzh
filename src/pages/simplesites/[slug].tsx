@@ -1,6 +1,5 @@
 import { Grid, Typography } from '@material-ui/core'
 import Head from 'next/head'
-import Link from 'next/link'
 import React, { useState } from 'react'
 import ContentRow from '../../components/content/ContentRow'
 import DefaultLayout, { theme } from '../../components/DefaultLayout'
@@ -236,18 +235,17 @@ export const ColumnBlock = ({ content, color }: BlockContentProps) => {
       <Grid item key={content.title + 'content'}>
         <div style={theme.typography.body1}>
           <ParsedText content={content.description} color={color} />
-          <Link href={'../' + content.link}>
-            <a
-              style={{
-                color: color,
-                textDecoration: 'none',
-                cursor: 'pointer',
-                fontSize: 17,
-              }}
-            >
-              <b>&gt;</b> Link
-            </a>
-          </Link>
+          <a
+            href={content.link}
+            style={{
+              color: color,
+              textDecoration: 'none',
+              cursor: 'pointer',
+              fontSize: 17,
+            }}
+          >
+            <b>&gt;</b> Link
+          </a>
         </div>
       </Grid>
     )
