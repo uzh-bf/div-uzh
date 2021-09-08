@@ -2,7 +2,6 @@ import { Box, Chip, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
 import { useMobileSizeCheck } from '../../hooks/MobileSizeHook'
-import LanguageButtons from './LanguageButtons'
 import PageMenu from './Menu'
 
 // Simple Header of the page with a title, subtitle and the language buttons
@@ -49,7 +48,14 @@ const Header = ({
             color="primary"
           />
           <Box flexGrow={1} />
-          <PageMenu language={language} isMobile={isMobile} />
+          <PageMenu
+            language={language}
+            isMobile={isMobile}
+            linkDE={linkDE}
+            linkEN={linkEN}
+            regexDE={regexDE}
+            regexEN={regexEN}
+          />
         </Box>
         <Box display="flex">
           <Link href="/">
@@ -60,26 +66,12 @@ const Header = ({
             </a>
           </Link>
           <Box flexGrow={1} />
-          <LanguageButtons
-            linkDE={linkDE}
-            linkEN={linkEN}
-            regex={regex}
-            show={!isMobile}
-          />
         </Box>
         <Typography variant="subtitle1" color="primary">
           {subtitle}
         </Typography>
         <Box flexGrow={1} />
       </Box>
-      <div style={{ float: 'right', marginTop: 20 }}>
-        <LanguageButtons
-          linkDE={linkDE}
-          linkEN={linkEN}
-          regex={regex}
-          show={isMobile}
-        />
-      </div>
     </>
   )
 }

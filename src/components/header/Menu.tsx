@@ -2,13 +2,26 @@ import { Box, Button, Drawer, MenuItem, Typography } from '@material-ui/core'
 import MenuIcon from '@material-ui/icons/Menu'
 import Link from 'next/link'
 import React from 'react'
+import LanguageButtons from './LanguageButtons'
 
 interface PageMenuProps {
   language: string
   isMobile: boolean
+  linkDE: string
+  linkEN: string
+  regexDE: RegExp
+  regexEN: RegExp
 }
-const PageMenu = ({ language, isMobile }: PageMenuProps) => {
+const PageMenu = ({
+  linkDE,
+  linkEN,
+  regexDE,
+  regexEN,
+  language,
+  isMobile,
+}: PageMenuProps) => {
   let linkItems = []
+  let regex = new RegExp('')
 
   if (language === 'en') {
     linkItems = [
@@ -17,6 +30,7 @@ const PageMenu = ({ language, isMobile }: PageMenuProps) => {
       { key: 'Lunchtalks', link: '/en/lunchtalks' },
       { key: 'About div', link: '/en/about' },
     ]
+    regex = regexEN
   } else {
     linkItems = [
       { key: 'Werkzeugkasten', link: '/de' },
@@ -24,6 +38,7 @@ const PageMenu = ({ language, isMobile }: PageMenuProps) => {
       { key: 'Lunchtalks', link: '/de/lunchtalks' },
       { key: 'Über div', link: '/de/about' },
     ]
+    regex = regexDE
   }
 
   const [open, setOpen] = React.useState(false)
@@ -42,6 +57,13 @@ const PageMenu = ({ language, isMobile }: PageMenuProps) => {
     return (
       <Box display="flex">
         <MenuItemsDesktop linkItems={linkItems} />
+        <LanguageButtons
+          linkDE={linkDE}
+          linkEN={linkEN}
+          regex={regex}
+          language={language}
+          isMobile={isMobile}
+        />
       </Box>
     )
   } else {
@@ -52,6 +74,18 @@ const PageMenu = ({ language, isMobile }: PageMenuProps) => {
         </Button>
         <Drawer anchor="right" open={open} onClose={toggleDrawer(false)}>
           <MenuItemsMobile linkItems={linkItems} toggleDrawer={toggleDrawer} />
+          <div
+            style={{ float: 'right', marginTop: 20 }}
+            onClick={toggleDrawer(false)}
+          >
+            <LanguageButtons
+              linkDE={linkDE}
+              linkEN={linkEN}
+              regex={regex}
+              language={language}
+              isMobile={isMobile}
+            />
+          </div>
         </Drawer>
       </div>
     )

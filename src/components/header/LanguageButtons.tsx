@@ -1,4 +1,4 @@
-import { Button } from '@material-ui/core'
+import { Box, MenuItem, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
 
@@ -6,53 +6,83 @@ interface LanguageButtonsProps {
   linkDE: string
   linkEN: string
   regex: RegExp
-  show: boolean
+  language: string
+  isMobile: boolean
 }
 const LanguageButtons = ({
   linkDE,
   linkEN,
   regex,
-  show,
+  language,
+  isMobile,
 }: LanguageButtonsProps) => {
-  const styling = (language: string) => {
-    if (window.location.pathname.match(regex) != null) {
-      //@ts-ignore
-      return window.location.pathname.match(regex)[0] === '/' + language
-        ? '0 1px 0 0 white'
-        : ''
-    } else {
-      return ''
-    }
-  }
-  if (show) {
+  const link = language === 'de' ? linkEN : linkDE
+
+  if (!isMobile) {
     return (
       <>
-        <Link href={linkDE}>
-          <Button color="primary">
-            <div
-              style={{
-                boxShadow: styling('de'),
-              }}
-            >
-              de
-            </div>
-          </Button>
-        </Link>
-        <Link href={linkEN}>
-          <Button color="primary">
-            <div
-              style={{
-                boxShadow: styling('en'),
-              }}
-            >
-              en
-            </div>
-          </Button>
+        <Link href={link}>
+          <Box marginLeft="20px" key={link}>
+            <MenuItem>
+              <Typography
+                className="mb-4"
+                color="primary"
+                style={{
+                  boxShadow: window.location.pathname.includes('de')
+                    ? '0px 26.5px white'
+                    : '',
+                }}
+              >
+                DE{' '}
+              </Typography>
+              <Typography color="primary"> / </Typography>
+              <Typography
+                color="primary"
+                style={{
+                  boxShadow: window.location.pathname.includes('en')
+                    ? '0px 26.5px white'
+                    : '',
+                }}
+              >
+                {' '}
+                EN
+              </Typography>
+            </MenuItem>
+          </Box>
         </Link>
       </>
     )
   } else {
-    return <></>
+    return (
+      <Link href={link}>
+        <Box key={link}>
+          <MenuItem>
+            <Typography
+              className="mb-4 text-black"
+              style={{
+                boxShadow: window.location.pathname.includes('de')
+                  ? '0px 1px 0 0 black'
+                  : '',
+              }}
+            >
+              DE{' '}
+            </Typography>
+            <Typography className="text-black"> / </Typography>
+            <Typography
+              className="text-black"
+              style={{
+                boxShadow: window.location.pathname.includes('en')
+                  ? '0px 1px 0 0 black'
+                  : '',
+              }}
+            >
+              {' '}
+              EN
+            </Typography>
+          </MenuItem>
+        </Box>
+      </Link>
+    )
   }
 }
 
