@@ -42,7 +42,7 @@ const PageFooter = ({ language }: PageFooterProps) => {
     projectDesc =
       'Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für Banking und Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.'
     linkNames = ['Werkzeugkasten', 'Icons', 'Lunchtalks', 'Über div']
-    linkValues = ['/', '/uzh_icons', '/lunchtalks', '/about']
+    linkValues = ['/de', '/de/uzh_icons', '/de/lunchtalks', '/de/about']
     uzhText = 'Universität Zürich'
     impressumLink = 'Impressum und Datenschutzerklärung'
     linkURL = '/de/impressum'
