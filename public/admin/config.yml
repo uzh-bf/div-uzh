@@ -3,13 +3,13 @@ backend:
   repo: uzh-bf/tc/vis/div-uzh
   branch: dev
   auth_type: pkce
-  app_id: a7f044f4d78b732adba0e3696873ba68364db8f79e9213789579344ee4b8eea3
+  app_id: a5cbf34f5cf3f8ec1050db100fa6c2911f22b59e3453ee7e6e178f2ea6a39573
   api_root: https://gitlab.uzh.ch/api/v4
   base_url: https://gitlab.uzh.ch
   auth_endpoint: oauth/authorize
 
 local_backend: true
-site_url: https://www.div.uzh.ch
+site_url: https://div-uzh.vercel.app
 media_folder: public/assets
 public_folder: /assets
 
