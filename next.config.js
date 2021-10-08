@@ -1,5 +1,4 @@
-const withImages = require('next-images')
-module.exports = withImages({
+module.exports = {
   reactStrictMode: false,
   eslint: {
     dirs: ['components', 'hooks', 'lib', 'pages'],
@@ -8,6 +7,7 @@ module.exports = withImages({
     ignoreDuringBuilds: true,
   },
   compress: true,
+  trailingSlash: true,
   async rewrites() {
     return [
       {
@@ -65,4 +65,4 @@ module.exports = withImages({
       },
     ]
   },
-})
+}
