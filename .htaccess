@@ -1,8 +1,12 @@
-Redirect 302 /de/impressum/ /de/simplesites/impressum.html
-Redirect 302 /en/impressum/ /en/simplesites/impressum.html
-Redirect 302 /de/about/ /de/simplesites/ueber-das-projekt.html
-Redirect 302 /en/about/ /en/simplesites/ueber-das-projekt.html
-Redirect 302 /de/impressum /de/simplesites/impressum.html
-Redirect 302 /en/impressum /en/simplesites/impressum.html
-Redirect 302 /de/about /de/simplesites/ueber-das-projekt.html
-Redirect 302 /en/about /en/simplesites/ueber-das-projekt.html
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    RewriteRule ^en/about$ /en/simplesites/ueber-das-projekt.html [L]
+    RewriteRule ^en/about/$ /en/simplesites/ueber-das-projekt.html [L]
+    RewriteRule ^de/about$ /de/simplesites/ueber-das-projekt.html [L]
+    RewriteRule ^de/about/$ /de/simplesites/ueber-das-projekt.html [L]
+    RewriteRule ^en/impressum$ /en/simplesites/impressum.html [L]
+    RewriteRule ^en/impressum/$ /en/simplesites/impressum.html [L]
+    RewriteRule ^de/impressum$ /de/simplesites/impressum.html [L]
+    RewriteRule ^de/impressum/$ /de/simplesites/impressum.html [L]
+</IfModule>
