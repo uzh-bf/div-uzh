@@ -9,4 +9,8 @@
     RewriteRule ^en/impressum/$ /en/simplesites/impressum.html [L]
     RewriteRule ^de/impressum$ /de/simplesites/impressum.html [L]
     RewriteRule ^de/impressum/$ /de/simplesites/impressum.html [L]
+    RewriteRule ^de$ /de.html [L]
+    RewriteRule ^en$ /en.html [L]
+    RewriteRule ^de/$ /de.html [L]
+    RewriteRule ^en/$ /en.html [L]
 </IfModule>
