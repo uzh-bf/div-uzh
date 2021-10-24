@@ -13,4 +13,5 @@
     RewriteRule ^en$ /en.html [L]
     RewriteRule ^de/$ /de.html [L]
     RewriteRule ^en/$ /en.html [L]
+    RewriteRule ^$ /de [R=302,L]
 </IfModule>
