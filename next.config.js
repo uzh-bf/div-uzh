@@ -7,7 +7,7 @@ module.exports = {
     ignoreDuringBuilds: true,
   },
   compress: true,
-  trailingSlash: true,
+  trailingSlash: false,
   async rewrites() {
     return [
       {
