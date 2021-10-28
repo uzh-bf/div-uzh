@@ -4,39 +4,36 @@ stages:
 
 build:
   stage: build
-  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:12.19.1
-  # This folder is cached between builds
-  # http://docs.gitlab.com/ce/ci/yaml/README.html#cache
+  # image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:14.15.1-alpine
+  image: node:16-alpine
+  script:
+    - npm install
+    - npm run build
+    - npm run export
   cache:
     paths:
       - node_modules/
-  script:
-    - npm install
-    - ./node_modules/.bin/gatsby build
   only:
     - master
   artifacts:
     paths:
-      - public/
+      - out/
     expire_in: 1 day
 
 deploy_staging:
   stage: deploy
-  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/ruby:2.7.2
+  image: node:16-alpine
   script:
-    - apt-get update -qy
-    - apt-get install -y ruby-dev
-    - gem install dpl
-    - dpl --provider=heroku --app=$HEROKU_APP_STAGING --api-key=$HEROKU_API_KEY
+    - npx vercel --prod --token=$VERCEL_TOKEN --confirm --scope uzh-bf
   only:
     - dev
 
-deploy_prod:
-  stage: deploy
-  image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
-  script:
-    - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete public/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
-  only:
-    - master
-  needs:
-    - build
+# deploy_prod:
+#   stage: deploy
+#   image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/transfer:latest
+#   script:
+#     - lftp -e "set sftp:auto-confirm yes; mirror --reverse --verbose --delete out/ public_html/; quit;" sftp://$USERNAME:$PASSWORD@$HOST
+#   only:
+#     - master
+#   needs:
+#     - build
