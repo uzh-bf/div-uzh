@@ -10,6 +10,7 @@ build:
     - npm install
     - npm run build
     - npm run export
+    - rm -r out/admin
   cache:
     paths:
       - node_modules/
