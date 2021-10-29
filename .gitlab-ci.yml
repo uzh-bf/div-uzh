@@ -10,7 +10,7 @@ build:
     - npm install
     - npm run build
     - npm run export
-    - rm -r out/admin
+    - rm -r /builds/uzh-bf/tc/vis/div-uzh/out/admin
   cache:
     paths:
       - node_modules/
