@@ -18,12 +18,12 @@ const Illustrations = ({ language }: IllustrationsProps) => {
     subtitle = 'Description Text'
     blockContent = [
       {
-        title: 'Illustrations Photoshop',
+        title: 'Drawn Icons',
         content:
-          'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'Page',
-        link: './illustrations/photoshop',
+          'The Teaching Center produced over 100 individualized illustrations on Photoshop for each chapter of the courses offered since October 2020. They are intended to help contextualize the material learned and to start with an initial differentiation of the chapters.',
+        imgSrc: '/assets/illustrations_drawnicons_1.jpg',
+        buttonText: 'Icons',
+        link: './illustrations/drawn-icons',
         imgContain: true,
         newTab: false,
       },
@@ -83,12 +83,12 @@ const Illustrations = ({ language }: IllustrationsProps) => {
     subtitle = 'Beschreibung Text'
     blockContent = [
       {
-        title: 'Illustrationen Photoshop',
+        title: 'Gezeichnete Icons',
         content:
-          'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'Page',
-        link: './illustrations/photoshop',
+          'Das Teaching Center fertigte seit Oktober 2020 über 100 individualisierte Illustrationen auf Photoshop für die einzelnen Kapitel der angebotenen Kurse an. Sie sollen helfen, den erlernten Stoff zu kontextualisieren und bei einer ersten Unterscheidung der Kapitel anzusetzen.',
+        imgSrc: '/assets/illustrations_drawnicons_1.jpg',
+        buttonText: 'Icons',
+        link: './illustrations/drawn-icons',
         imgContain: true,
         newTab: false,
       },

@@ -35,16 +35,16 @@ module.exports = {
         destination: '/en/simplesites/ueber-das-projekt',
       },
       {
-        source: '/illustrations/photoshop',
-        destination: '/simplesites/illustrationen-photoshop',
+        source: '/illustrations/drawn-icons',
+        destination: '/simplesites/drawn-icons',
       },
       {
-        source: '/de/illustrations/photoshop',
-        destination: '/de/simplesites/illustrationen-photoshop',
+        source: '/de/illustrations/drawn-icons',
+        destination: '/de/simplesites/drawn-icons',
       },
       {
-        source: '/en/illustrations/photoshop',
-        destination: '/en/simplesites/illustrationen-photoshop',
+        source: '/en/illustrations/drawn-icons',
+        destination: '/en/simplesites/drawn-icons',
       },
       {
         source: '/illustrations/r-markdown',
@@ -93,8 +93,8 @@ module.exports = {
         permanent: false,
       },
       {
-        source: '/illustrations/photoshop',
-        destination: '/de/illustrations/photoshop',
+        source: '/illustrations/drawn-icons',
+        destination: '/de/illustrations/drawn-icons',
         permanent: false,
       },
       {
