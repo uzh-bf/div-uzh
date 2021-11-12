@@ -24,6 +24,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'PAGE LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Interactive animation with R-markdown',
@@ -32,6 +33,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'PAGE LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Vector based icons',
@@ -40,6 +42,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Icons',
         link: './uzh_icons',
+        imgContain: true,
       },
       {
         title: 'Interactive animation with H5P',
@@ -48,6 +51,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Animated video with Doodly',
@@ -56,6 +60,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Animated video with Animaker',
@@ -64,6 +69,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
     ]
   } else {
@@ -77,6 +83,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'PAGE LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Interaktive Animation mit R-Markdown',
@@ -85,6 +92,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'PAGE LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Vektorbasierte Icons',
@@ -93,6 +101,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Icons',
         link: './uzh_icons',
+        imgContain: true,
       },
       {
         title: 'Interaktive Animation mit H5P',
@@ -101,6 +110,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Animiertes Video mit Doodly',
@@ -109,6 +119,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
       {
         title: 'Animiertes Video mit Animaker',
@@ -117,6 +128,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'VIDEO / CONTENT LINK',
         link: './nowhere',
+        imgContain: true,
       },
     ]
   }
@@ -151,6 +163,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
                 imgSrc={block.imgSrc}
                 buttonText={block.buttonText}
                 link={block.link}
+                imgContain={block.imgContain}
               />
             }
           />

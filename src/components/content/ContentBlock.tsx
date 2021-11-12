@@ -1,5 +1,6 @@
 import { Button } from '@material-ui/core'
 import ArrowForwardIcon from '@material-ui/icons/ArrowForward'
+import clsx from 'clsx'
 import React from 'react'
 
 interface ContentBlock {
@@ -8,6 +9,7 @@ interface ContentBlock {
   imgSrc: string
   buttonText: string
   link: string
+  imgContain: boolean
 }
 
 const ContentBlock = ({
@@ -16,6 +18,7 @@ const ContentBlock = ({
   imgSrc,
   buttonText,
   link,
+  imgContain,
 }: ContentBlock) => {
   return (
     <div className="py-4 -mt-8 md:py-4">
@@ -35,7 +38,10 @@ const ContentBlock = ({
         <div className="items-center flex-1 hidden w-1/2 md:flex justify-items-center">
           <img
             alt="ALT TODO"
-            className="w-full h-full opacity-90"
+            className={clsx(
+              'w-full h-full opacity-90',
+              imgContain ? 'object-contain' : 'object-cover'
+            )}
             src={imgSrc}
           />
         </div>
