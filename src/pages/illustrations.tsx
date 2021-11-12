@@ -38,10 +38,10 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         newTab: false,
       },
       {
-        title: 'Vector based icons',
+        title: 'Vector-based icons',
         content:
-          'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+          'A basic set of vector-based icons has been designed for simplified representations in script and eLearning. Together with the toolbox, these should enable lecturers and their collaborators to visualize an existing idea.',
+        imgSrc: '/assets/illustrations_vectorbased_icons.png',
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,
@@ -105,8 +105,8 @@ const Illustrations = ({ language }: IllustrationsProps) => {
       {
         title: 'Vektorbasierte Icons',
         content:
-          'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+          'Für vereinfachte Darstellungen in Skript und eLearning wurde ein Grundbestand an vektorbasierten Icons entworfen. Zusammen mit dem Werkzeugkasten, sollen diese den Dozierenden und deren Mitarbeitenden ermöglichen, eine bestehende Idee zu visualisieren.',
+        imgSrc: '/assets/illustrations_vectorbased_icons.png',
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,

@@ -30,7 +30,9 @@ const ContentBlock = ({
         <div className="flex-1 w-1/2">
           <div className="p-4 md:p-8">
             <Typography variant="h2">{title}</Typography>
-            {content && <p className="mt-4 prose md:prose-lg">{content}</p>}
+            {content && (
+              <p className="mt-4 mb-1 prose md:prose-lg">{content}</p>
+            )}
             <Typography variant="subtitle1">
               <a
                 href={link}
