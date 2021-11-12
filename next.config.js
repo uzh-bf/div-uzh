@@ -15,6 +15,14 @@ module.exports = {
         destination: '/simplesites/impressum',
       },
       {
+        source: '/de/impressum',
+        destination: '/de/simplesites/impressum',
+      },
+      {
+        source: '/en/impressum',
+        destination: '/en/simplesites/impressum',
+      },
+      {
         source: '/about',
         destination: '/simplesites/ueber-das-projekt',
       },
@@ -27,12 +35,16 @@ module.exports = {
         destination: '/en/simplesites/ueber-das-projekt',
       },
       {
-        source: '/de/impressum',
-        destination: '/de/simplesites/impressum',
+        source: '/illustrations/photoshop',
+        destination: '/simplesites/illustrationen-photoshop',
       },
       {
-        source: '/en/impressum',
-        destination: '/en/simplesites/impressum',
+        source: '/de/illustrations/photoshop',
+        destination: '/de/simplesites/illustrationen-photoshop',
+      },
+      {
+        source: '/en/illustrations/photoshop',
+        destination: '/en/simplesites/illustrationen-photoshop',
       },
     ]
   },
@@ -66,6 +78,11 @@ module.exports = {
       {
         source: '/illustrations',
         destination: '/de/illustrations',
+        permanent: false,
+      },
+      {
+        source: '/illustrations/photoshop',
+        destination: '/de/illustrations/photoshop',
         permanent: false,
       },
     ]
