@@ -25,6 +25,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Page',
         link: './illustrations/photoshop',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Interactive animation with R-markdown',
@@ -34,6 +35,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Page',
         link: './illustrations/r-markdown',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Vector based icons',
@@ -43,6 +45,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Interactive animation with H5P',
@@ -50,8 +53,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
       {
         title: 'Animated video with Doodly',
@@ -59,8 +63,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
       {
         title: 'Animated video with Animaker',
@@ -68,8 +73,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
     ]
   } else {
@@ -84,6 +90,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Page',
         link: './illustrations/photoshop',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Interaktive Animation mit R-Markdown',
@@ -93,6 +100,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Page',
         link: './illustrations/r-markdown',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Vektorbasierte Icons',
@@ -102,6 +110,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,
+        newTab: false,
       },
       {
         title: 'Interaktive Animation mit H5P',
@@ -109,8 +118,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
       {
         title: 'Animiertes Video mit Doodly',
@@ -118,8 +128,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
       {
         title: 'Animiertes Video mit Animaker',
@@ -127,8 +138,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
         buttonText: 'Link',
-        link: './nowhere',
+        link: 'https://www.uzh.ch/de.html',
         imgContain: true,
+        newTab: true,
       },
     ]
   }
@@ -164,6 +176,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
                 buttonText={block.buttonText}
                 link={block.link}
                 imgContain={block.imgContain}
+                newTab={block.newTab}
               />
             }
           />

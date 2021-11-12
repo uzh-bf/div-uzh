@@ -10,6 +10,7 @@ interface ContentBlock {
   buttonText: string
   link: string
   imgContain: boolean
+  newTab: boolean
 }
 
 const ContentBlock = ({
@@ -19,6 +20,7 @@ const ContentBlock = ({
   buttonText,
   link,
   imgContain,
+  newTab,
 }: ContentBlock) => {
   const color = pickColor(title)
 
@@ -36,7 +38,7 @@ const ContentBlock = ({
               <a
                 href={link}
                 rel="noopener noreferrer"
-                target="_blank"
+                target={newTab ? '_blank' : ''}
                 style={{ color: color, textDecoration: 'none' }}
               >
                 <b>&gt;</b> {buttonText}
