@@ -164,23 +164,25 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           showBackButton="false"
           language={language}
         />
-        {blockContent.map((block) => (
-          <ContentRow
-            key={block.title}
-            desc={''}
-            content={
-              <ContentBlock
-                title={block.title}
-                content={block.content}
-                imgSrc={block.imgSrc}
-                buttonText={block.buttonText}
-                link={block.link}
-                imgContain={block.imgContain}
-                newTab={block.newTab}
-              />
-            }
-          />
-        ))}
+        <div className="-mt-8">
+          {blockContent.map((block) => (
+            <ContentRow
+              key={block.title}
+              desc={''}
+              content={
+                <ContentBlock
+                  title={block.title}
+                  content={block.content}
+                  imgSrc={block.imgSrc}
+                  buttonText={block.buttonText}
+                  link={block.link}
+                  imgContain={block.imgContain}
+                  newTab={block.newTab}
+                />
+              }
+            />
+          ))}
+        </div>
       </DefaultLayout>
     </>
   )

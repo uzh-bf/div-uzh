@@ -25,10 +25,7 @@ const ContentBlock = ({
   const color = pickColor(title)
 
   return (
-    <div
-      className="border-2 border-solid rounded-md -mt-14 md:-mt-8"
-      style={{ borderColor: color }}
-    >
+    <div className="-mt-8 rounded-md md:-mt-0">
       <div className="flex flex-row max-w-6xl m-auto md:min-h-[350px] shadow-md">
         <div className="flex-1 w-1/2">
           <div className="p-4 md:p-8">
