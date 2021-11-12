@@ -17,6 +17,8 @@
     RewriteRule ^lunchtalks/$ /de/lunchtalks [R=302,L]
     RewriteRule ^uzh_icons$ /de/uzh_icons [R=302,L]
     RewriteRule ^lunchtalks$ /de/lunchtalks [R=302,L]
+    RewriteRule ^illustrations/$ /de/illustrations [R=302,L]
+    RewriteRule ^illustrations$ /de/illustrations [R=302,L]
     RewriteRule ^de$ /de.html [L]
     RewriteRule ^en$ /en.html [L]
     RewriteRule ^de/$ /de.html [L]

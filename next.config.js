@@ -63,6 +63,11 @@ module.exports = {
         destination: '/de/impressum',
         permanent: false,
       },
+      {
+        source: '/illustrations',
+        destination: '/de/illustrations',
+        permanent: false,
+      },
     ]
   },
 }

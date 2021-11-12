@@ -27,6 +27,7 @@ const PageMenu = ({
     linkItems = [
       { key: 'Toolbox', link: '/en' },
       { key: 'Icons', link: '/en/uzh_icons' },
+      { key: 'Illustrations', link: '/en/illustrations' },
       { key: 'Lunchtalks', link: '/en/lunchtalks' },
       { key: 'About div', link: '/en/about' },
     ]
@@ -35,6 +36,7 @@ const PageMenu = ({
     linkItems = [
       { key: 'Werkzeugkasten', link: '/de' },
       { key: 'Icons', link: '/de/uzh_icons' },
+      { key: 'Illustrationen', link: '/de/illustrations' },
       { key: 'Lunchtalks', link: '/de/lunchtalks' },
       { key: 'Über div', link: '/de/about' },
     ]
