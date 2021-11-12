@@ -35,18 +35,6 @@ module.exports = {
         destination: '/en/simplesites/ueber-das-projekt',
       },
       {
-        source: '/illustrations/drawn-icons',
-        destination: '/simplesites/drawn-icons',
-      },
-      {
-        source: '/de/illustrations/drawn-icons',
-        destination: '/de/simplesites/drawn-icons',
-      },
-      {
-        source: '/en/illustrations/drawn-icons',
-        destination: '/en/simplesites/drawn-icons',
-      },
-      {
         source: '/illustrations/r-markdown',
         destination: '/simplesites/interaktive-animationen-mit-r-markdown',
       },
