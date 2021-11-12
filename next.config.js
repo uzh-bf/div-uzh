@@ -46,6 +46,18 @@ module.exports = {
         source: '/en/illustrations/photoshop',
         destination: '/en/simplesites/illustrationen-photoshop',
       },
+      {
+        source: '/illustrations/r-markdown',
+        destination: '/simplesites/interaktive-animationen-mit-r-markdown',
+      },
+      {
+        source: '/de/illustrations/r-markdown',
+        destination: '/de/simplesites/interaktive-animationen-mit-r-markdown',
+      },
+      {
+        source: '/en/illustrations/r-markdown',
+        destination: '/en/simplesites/interaktive-animationen-mit-r-markdown',
+      },
     ]
   },
   async redirects() {
@@ -83,6 +95,11 @@ module.exports = {
       {
         source: '/illustrations/photoshop',
         destination: '/de/illustrations/photoshop',
+        permanent: false,
+      },
+      {
+        source: '/illustrations/r-markdown',
+        destination: '/de/illustrations/r-markdown',
         permanent: false,
       },
     ]
