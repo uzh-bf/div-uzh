@@ -35,6 +35,7 @@ module.exports = {
         destination: '/en/simplesites/ueber-das-projekt',
       },
       {
+        // TODO: change this logic similar to drawn-icons if separate page is created
         source: '/illustrations/r-markdown',
         destination: '/simplesites/interaktive-animationen-mit-r-markdown',
       },
@@ -86,6 +87,7 @@ module.exports = {
         permanent: false,
       },
       {
+        // TODO: change this entry similar to drawn-icons above, if a separate page is created
         source: '/illustrations/r-markdown',
         destination: '/de/illustrations/r-markdown',
         permanent: false,

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 
 export const useMobileSizeCheck = () => {
-  // TODO: replace this with material ui
   const [windowWidth, setWindowWidth] = useState(getWindowWidth())
 
   useEffect(() => {

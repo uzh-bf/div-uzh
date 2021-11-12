@@ -47,7 +47,7 @@ const ContentBlock = ({
         </div>
         <div className="items-center flex-1 hidden w-1/2 md:flex justify-items-center">
           <img
-            alt="ALT TODO"
+            alt={`image for ${title}`}
             className={clsx(
               'w-full h-full opacity-90',
               imgContain ? 'object-contain' : 'object-cover'
