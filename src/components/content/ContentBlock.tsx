@@ -1,7 +1,7 @@
-import { Button } from '@material-ui/core'
-import ArrowForwardIcon from '@material-ui/icons/ArrowForward'
+import { Typography } from '@material-ui/core'
 import clsx from 'clsx'
 import React from 'react'
+import { pickColor } from '../../lib/colorPicker'
 
 interface ContentBlock {
   title: string
@@ -20,19 +20,28 @@ const ContentBlock = ({
   link,
   imgContain,
 }: ContentBlock) => {
+  const color = pickColor(title)
+
   return (
-    <div className="py-4 -mt-8 md:py-4">
+    <div
+      className="border-2 border-solid rounded-md -mt-14 md:-mt-8"
+      style={{ borderColor: color }}
+    >
       <div className="flex flex-row max-w-6xl m-auto md:min-h-[350px] shadow-md">
-        <div className="flex-1 w-1/2 bg-uzh-gray-20">
-          <div className="p-8 md:p-16">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl">{title}</h1>
+        <div className="flex-1 w-1/2">
+          <div className="p-4 md:p-8">
+            <Typography variant="h2">{title}</Typography>
             {content && <p className="mt-4 prose md:prose-lg">{content}</p>}
-            <a href={link} rel="noopener noreferrer" target="_blank">
-              <Button className="mt-4" onClick={() => null}>
-                <ArrowForwardIcon className="mr-1" />
-                {buttonText}
-              </Button>
-            </a>
+            <Typography variant="subtitle1">
+              <a
+                href={link}
+                rel="noopener noreferrer"
+                target="_blank"
+                style={{ color: color, textDecoration: 'none' }}
+              >
+                <b>&gt;</b> {buttonText}
+              </a>
+            </Typography>
           </div>
         </div>
         <div className="items-center flex-1 hidden w-1/2 md:flex justify-items-center">

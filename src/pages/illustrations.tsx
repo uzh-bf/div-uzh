@@ -22,7 +22,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'PAGE LINK',
+        buttonText: 'Page',
         link: './nowhere',
         imgContain: true,
       },
@@ -31,7 +31,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'PAGE LINK',
+        buttonText: 'Page',
         link: './nowhere',
         imgContain: true,
       },
@@ -49,7 +49,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
@@ -58,7 +58,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
@@ -67,7 +67,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
@@ -81,7 +81,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'PAGE LINK',
+        buttonText: 'Page',
         link: './nowhere',
         imgContain: true,
       },
@@ -90,7 +90,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'PAGE LINK',
+        buttonText: 'Page',
         link: './nowhere',
         imgContain: true,
       },
@@ -108,7 +108,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
@@ -117,7 +117,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
@@ -126,7 +126,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         content:
           'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '/assets/3_animationserstellung.jpg',
-        buttonText: 'VIDEO / CONTENT LINK',
+        buttonText: 'Link',
         link: './nowhere',
         imgContain: true,
       },
