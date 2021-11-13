@@ -18,16 +18,18 @@ const H5PAnimations = ({ language }: Props) => {
 
   if (language === 'en') {
     title = 'Interactive animation with H5P'
-    subtitle = 'TODO'
+    subtitle = 'Animations for use in teaching and research'
     descTitle = 'Description'
-    descContent = 'TODO'
-    contentTitle = 'TODO'
+    descContent =
+      'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content'
+    contentTitle = 'Example'
   } else {
     title = 'Interaktive Animation mit H5P'
-    subtitle = 'TODO'
+    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
     descTitle = 'Beschreibung'
-    descContent = 'TODO'
-    contentTitle = 'TODO'
+    descContent =
+      'Das Tea­ching Cen­ter entwickelte interaktive Dateien, in denen die Studenten das Gelernte anwenden konnten. Die H5P Animationen dienen somit der Anwendung und der Vertierfung der Lerninhalte.'
+    contentTitle = 'Beispiel'
   }
 
   const color = pickColor(title)

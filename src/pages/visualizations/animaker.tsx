@@ -75,6 +75,7 @@ const Animaker = ({ language }: Props) => {
           }
           key={'animakerScreenshots'}
         />
+        {/* // TODO: add videos */}
         <ContactPopup
           open={contactOpen}
           onClose={() => setContactOpen(false)}
