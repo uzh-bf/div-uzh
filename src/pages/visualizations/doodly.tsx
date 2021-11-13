@@ -1,8 +1,7 @@
-import { Typography } from '@material-ui/core'
 import Head from 'next/head'
 import React, { useState } from 'react'
-import ContentRow from '../../components/content/ContentRow'
-import DefaultLayout, { theme } from '../../components/DefaultLayout'
+import TextBlock from '../../components/content/TextBlock'
+import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
 import { pickColor } from '../../lib/colorPicker'
@@ -22,13 +21,13 @@ const Doodly = ({ language }: Props) => {
     subtitle = 'TODO'
     descTitle = 'TODO'
     descContent = 'TODO'
-    contentTitle = 'Icons'
+    contentTitle = 'TODO'
   } else {
     title = 'Animiertes Video mit Doodly'
     subtitle = 'TODO'
     descTitle = 'TODO'
     descContent = 'TODO'
-    contentTitle = 'Icons'
+    contentTitle = 'TODO'
   }
 
   const color = pickColor(title)
@@ -72,24 +71,6 @@ const Doodly = ({ language }: Props) => {
         />
       </DefaultLayout>
     </>
-  )
-}
-
-interface BlockProps {
-  color: string
-  title: string
-  content: any
-}
-export const TextBlock = ({ title, content }: BlockProps) => {
-  return (
-    <ContentRow
-      desc={
-        <Typography variant="body1">
-          <b>{title}</b>
-        </Typography>
-      }
-      content={<div style={theme.typography.body1}>{content}</div>}
-    />
   )
 }
 
