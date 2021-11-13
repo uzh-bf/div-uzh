@@ -19,16 +19,18 @@ const Doodly = ({ language }: Props) => {
 
   if (language === 'en') {
     title = 'Animated video with Doodly'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
+    subtitle = 'Animations for use in teaching and research'
+    descTitle = 'Description'
+    descContent =
+      'In cooperation with the lecturers, the Teaching Center animated parts of the lecture Corporate Finance. The animations serve to provide an overview of more complex sections.'
     contentTitle = 'Screenshots'
     videosTitle = 'Videos'
   } else {
     title = 'Animiertes Video mit Doodly'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
+    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
+    descTitle = 'Beschreibung'
+    descContent =
+      'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center Teilbereiche der Vorlesung Corporate Finance. Die Animationen dienen zur Überblicksverschaffung bei komplexeren Teilbereichen.'
     contentTitle = 'Screenshots'
     videosTitle = 'Videos'
   }

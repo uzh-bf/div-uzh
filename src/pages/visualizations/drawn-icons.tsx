@@ -18,15 +18,17 @@ const DrawnIcons = ({ language }: Props) => {
 
   if (language === 'en') {
     title = 'Drawn Icons'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
+    subtitle = 'Visualizations for simplified knowledge transfer'
+    descTitle = 'Description'
+    descContent =
+      'In cooperation with the lecturers, the Teaching Center created concepts for a visual accompaniment of the learning content. These concepts were then implemented manually.'
     contentTitle = 'Icons'
   } else {
     title = 'Gezeichnete Icons'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
+    subtitle = 'Visualisierungen für eine vereinfachte Wissensvermittlung'
+    descTitle = 'Beschreibung'
+    descContent =
+      'In Zusammenarbeit mit den Dozierenden, erstellte das Teaching Center Konzepte für eine visuelle Begleitung der Lerninhalte. Diese Konzepte wurden anschiessend von Hand umgesetzt.'
     contentTitle = 'Icons'
   }
 

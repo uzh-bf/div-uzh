@@ -18,16 +18,18 @@ const Animaker = ({ language }: Props) => {
 
   if (language === 'en') {
     title = 'Animated video with Animaker'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
-    contentTitle = 'TODO'
+    subtitle = 'Animations for use in teaching and research'
+    descTitle = 'Description'
+    descContent =
+      'In cooperation with the lecturers, the Teaching Center animated different learning contents. The interactive form of presentation serves the multimodal acquisition of the content.'
+    contentTitle = 'Screenshots'
   } else {
     title = 'Animiertes Video mit Animaker'
-    subtitle = 'TODO'
-    descTitle = 'TODO'
-    descContent = 'TODO'
-    contentTitle = 'TODO'
+    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
+    descTitle = 'Beschreibung'
+    descContent =
+      'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center unterschiedliche Lerninhalte. Die interaktive Darstellungsform dient der multimodalen Aneignung der Inhalte.'
+    contentTitle = 'Screenshots'
   }
 
   const color = pickColor(title)
@@ -61,7 +63,16 @@ const Animaker = ({ language }: Props) => {
         <TextBlock
           color={color}
           title={contentTitle}
-          content={'CONTENT'}
+          content={
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <div>
+                <img src={'/assets/visualizations_animaker_1.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_2.png'} />
+              </div>
+            </div>
+          }
           key={descTitle}
         />
         <ContactPopup

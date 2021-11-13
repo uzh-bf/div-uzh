@@ -15,7 +15,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
 
   if (language === 'en') {
     title = 'Visualizations'
-    subtitle = 'TODO: Description Text'
+    subtitle = 'Visualizations for simplified knowledge transfer'
     blockContent = [
       {
         title: 'Drawn Icons',
@@ -50,8 +50,8 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Animated video with Animaker',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
+          'The animation program Animaker was used to create an animation that shows the students how the free cash flows of a company are calculated. By visualizing the individual components of the free cash flow, the underlying intuition of the calculation is to be shown.',
+        imgSrc: '/assets/visualizations_animaker_2.png',
         buttonText: 'TODO',
         link: './visualizations/animaker',
         imgContain: true,
@@ -79,8 +79,8 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       },
     ]
   } else {
-    title = 'Visualisierungen'
-    subtitle = 'TODO: Beschreibung Text'
+    title = 'Visualisierung'
+    subtitle = 'Visualisierungen für eine vereinfachte Wissensvermittlung'
     blockContent = [
       {
         title: 'Gezeichnete Icons',
@@ -115,8 +115,8 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Animiertes Video mit Animaker',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
+          'Mit dem Animationsprogramm Animaker wurde eine Animation gestaltet, welche den Studierenden zeigt, wie die Free Cash-Flows eines Unternehmens berechnet werden. Durch die Visualisierung der einzelnen Bestandteile des Free Cash-Flows, soll die zugrundeliegende Intuition der Berechnung aufgezeigt werden.',
+        imgSrc: '/assets/visualizations_animaker_2.png',
         buttonText: 'TODO',
         link: './visualizations/animaker',
         imgContain: true,
