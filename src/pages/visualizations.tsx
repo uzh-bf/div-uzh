@@ -40,10 +40,10 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Animated video with Doodly',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
+          'The cutting and animation program Doodly was used to create introductory videos on topics from the Corporate Finance course. Such introductory videos are intended to simplify the introduction to a topic and to facilitate the integration into already acquired knowledge.',
+        imgSrc: '/assets/visualizations_doodly_1.png',
         buttonText: 'TODO',
-        link: './visualizations/doodly', // TODO
+        link: './visualizations/doodly',
         imgContain: true,
         newTab: false,
       },
@@ -53,7 +53,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './visualizations/animaker', // TODO
+        link: './visualizations/animaker',
         imgContain: true,
         newTab: false,
       },
@@ -105,10 +105,10 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Animiertes Video mit Doodly',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
+          'Auf dem Schneide- und Animationsprogramm Doodly wurden Einführungsvideos zu Themem aus dem Kurs Corporate Finance gestaltet. Durch solche Einführungsvideos soll der Einstieg in ein Thema vereinfacht und die Einordnung in bereits erlerntes Wissen erleichtert werden.',
+        imgSrc: '/assets/visualizations_doodly_1.png',
         buttonText: 'TODO',
-        link: './visualizations/doodly', // TODO
+        link: './visualizations/doodly',
         imgContain: true,
         newTab: false,
       },
@@ -118,7 +118,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './visualizations/animaker', // TODO
+        link: './visualizations/animaker',
         imgContain: true,
         newTab: false,
       },
