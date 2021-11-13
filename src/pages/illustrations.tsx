@@ -15,7 +15,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
 
   if (language === 'en') {
     title = 'Illustrations'
-    subtitle = 'Description Text'
+    subtitle = 'TODO: Description Text'
     blockContent = [
       {
         title: 'Drawn Icons',
@@ -31,7 +31,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Interactive animation with R-markdown',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: './illustrations/r-markdown', // TODO
         imgContain: true,
@@ -50,8 +50,8 @@ const Illustrations = ({ language }: IllustrationsProps) => {
       {
         title: 'Interactive animation with H5P',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+          'Using an interactive H5P animation, students were asked to calculate the value of a company in two different ways. The animation takes the form of a quiz and shows students the intuition behind the calculation methods.',
+        imgSrc: '/assets/illustrations_h5panimations.png',
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -61,7 +61,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Animated video with Doodly',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -71,7 +71,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Animated video with Animaker',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -80,7 +80,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
     ]
   } else {
     title = 'Illustrationen'
-    subtitle = 'Beschreibung Text'
+    subtitle = 'TODO: Beschreibung Text'
     blockContent = [
       {
         title: 'Gezeichnete Icons',
@@ -96,7 +96,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Interaktive Animation mit R-Markdown',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: './illustrations/r-markdown', // TODO
         imgContain: true,
@@ -115,8 +115,8 @@ const Illustrations = ({ language }: IllustrationsProps) => {
       {
         title: 'Interaktive Animation mit H5P',
         content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+          'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
+        imgSrc: '/assets/illustrations_h5panimations.png', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -126,7 +126,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Animiertes Video mit Doodly',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -136,7 +136,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Animiertes Video mit Animaker',
         content:
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '/assets/3_animationserstellung.jpg',
+        imgSrc: '', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
