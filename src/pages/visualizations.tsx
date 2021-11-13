@@ -5,10 +5,10 @@ import ContentRow from '../components/content/ContentRow'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 
-interface IllustrationsProps {
+interface VisualizationsProps {
   language: string
 }
-const Illustrations = ({ language }: IllustrationsProps) => {
+const Visualizations = ({ language }: VisualizationsProps) => {
   let title = ''
   let subtitle = ''
   let blockContent = []
@@ -21,9 +21,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Drawn Icons',
         content:
           'The Teaching Center produced over 100 individualized illustrations on Photoshop for each chapter of the courses offered since October 2020. They are intended to help contextualize the material learned and to start with an initial differentiation of the chapters.',
-        imgSrc: '/assets/illustrations_drawnicons_1.jpg',
+        imgSrc: '/assets/visualizations_drawnicons_1.jpg',
         buttonText: 'Icons',
-        link: './illustrations/drawn-icons',
+        link: './visualizations/drawn-icons',
         imgContain: true,
         newTab: false,
       },
@@ -31,7 +31,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Vector-based icons',
         content:
           'A basic set of vector-based icons has been designed for simplified representations in script and eLearning. Together with the toolbox, these should enable lecturers and their collaborators to visualize an existing idea.',
-        imgSrc: '/assets/illustrations_vectorbased_icons.png',
+        imgSrc: '/assets/visualizations_vectorbased_icons.png',
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,
@@ -43,7 +43,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './illustrations/doodly', // TODO
+        link: './visualizations/doodly', // TODO
         imgContain: true,
         newTab: false,
       },
@@ -53,7 +53,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './illustrations/animaker', // TODO
+        link: './visualizations/animaker', // TODO
         imgContain: true,
         newTab: false,
       },
@@ -61,7 +61,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Interactive animation with H5P',
         content:
           'Using an interactive H5P animation, students were asked to calculate the value of a company in two different ways. The animation takes the form of a quiz and shows students the intuition behind the calculation methods.',
-        imgSrc: '/assets/illustrations_h5panimations.png',
+        imgSrc: '/assets/visualizations_h5panimations.png',
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -86,9 +86,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Gezeichnete Icons',
         content:
           'Das Teaching Center fertigte seit Oktober 2020 über 100 individualisierte Illustrationen auf Photoshop für die einzelnen Kapitel der angebotenen Kurse an. Sie sollen helfen, den erlernten Stoff zu kontextualisieren und bei einer ersten Unterscheidung der Kapitel anzusetzen.',
-        imgSrc: '/assets/illustrations_drawnicons_1.jpg',
+        imgSrc: '/assets/visualizations_drawnicons_1.jpg',
         buttonText: 'Icons',
-        link: './illustrations/drawn-icons',
+        link: './visualizations/drawn-icons',
         imgContain: true,
         newTab: false,
       },
@@ -96,7 +96,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Vektorbasierte Icons',
         content:
           'Für vereinfachte Darstellungen in Skript und eLearning wurde ein Grundbestand an vektorbasierten Icons entworfen. Zusammen mit dem Werkzeugkasten, sollen diese den Dozierenden und deren Mitarbeitenden ermöglichen, eine bestehende Idee zu visualisieren.',
-        imgSrc: '/assets/illustrations_vectorbased_icons.png',
+        imgSrc: '/assets/visualizations_vectorbased_icons.png',
         buttonText: 'Icons',
         link: './uzh_icons',
         imgContain: true,
@@ -108,7 +108,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './illustrations/doodly', // TODO
+        link: './visualizations/doodly', // TODO
         imgContain: true,
         newTab: false,
       },
@@ -118,7 +118,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: './illustrations/animaker', // TODO
+        link: './visualizations/animaker', // TODO
         imgContain: true,
         newTab: false,
       },
@@ -126,7 +126,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         title: 'Interaktive Animation mit H5P',
         content:
           'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
-        imgSrc: '/assets/illustrations_h5panimations.png', // TODO
+        imgSrc: '/assets/visualizations_h5panimations.png', // TODO
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
@@ -188,7 +188,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
   )
 }
 
-export default Illustrations
+export default Visualizations
 export const getStaticProps = () => {
   return { props: { language: 'de' } }
 }

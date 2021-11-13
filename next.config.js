@@ -69,18 +69,18 @@ module.exports = {
         permanent: false,
       },
       {
-        source: '/illustrations/drawn-icons',
-        destination: '/de/illustrations/drawn-icons',
+        source: '/visualizations/drawn-icons',
+        destination: '/de/visualizations/drawn-icons',
         permanent: false,
       },
       {
-        source: '/illustrations/doodly',
-        destination: '/de/illustrations/doodly',
+        source: '/visualizations/doodly',
+        destination: '/de/visualizations/doodly',
         permanent: false,
       },
       {
-        source: '/illustrations/animaker',
-        destination: '/de/illustrations/animaker',
+        source: '/visualizations/animaker',
+        destination: '/de/visualizations/animaker',
         permanent: false,
       },
     ]

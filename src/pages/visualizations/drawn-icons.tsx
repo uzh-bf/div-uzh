@@ -65,34 +65,34 @@ const DrawnIcons = ({ language }: Props) => {
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
-                <img src={'/assets/illustrations_drawnicons_1.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_1.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_2.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_2.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_3.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_3.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_4.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_4.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_5.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_5.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_6.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_6.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_7.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_7.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_8.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_8.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_9.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_9.jpg'} />
               </div>
               <div>
-                <img src={'/assets/illustrations_drawnicons_10.jpg'} />
+                <img src={'/assets/visualizations_drawnicons_10.jpg'} />
               </div>
             </div>
           }
