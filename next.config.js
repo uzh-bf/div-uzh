@@ -73,6 +73,16 @@ module.exports = {
         destination: '/de/illustrations/drawn-icons',
         permanent: false,
       },
+      {
+        source: '/illustrations/doodly',
+        destination: '/de/illustrations/doodly',
+        permanent: false,
+      },
+      {
+        source: '/illustrations/animaker',
+        destination: '/de/illustrations/animaker',
+        permanent: false,
+      },
     ]
   },
 }

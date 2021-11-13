@@ -43,9 +43,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        link: './illustrations/doodly', // TODO
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Animated video with Animaker',
@@ -53,9 +53,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        link: './illustrations/animaker', // TODO
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Interactive animation with H5P',
@@ -75,7 +75,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
-        newTab: false,
+        newTab: true,
       },
     ]
   } else {
@@ -108,9 +108,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        link: './illustrations/doodly', // TODO
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Animiertes Video mit Animaker',
@@ -118,9 +118,9 @@ const Illustrations = ({ language }: IllustrationsProps) => {
           'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
         imgSrc: '', // TODO
         buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        link: './illustrations/animaker', // TODO
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Interaktive Animation mit H5P',
@@ -140,7 +140,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         buttonText: 'TODO',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
-        newTab: false,
+        newTab: true,
       },
     ]
   }
