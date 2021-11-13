@@ -28,16 +28,6 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         newTab: false,
       },
       {
-        title: 'Interactive animation with R-markdown',
-        content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
-        buttonText: 'TODO',
-        link: './illustrations/r-markdown', // TODO
-        imgContain: true,
-        newTab: false,
-      },
-      {
         title: 'Vector-based icons',
         content:
           'A basic set of vector-based icons has been designed for simplified representations in script and eLearning. Together with the toolbox, these should enable lecturers and their collaborators to visualize an existing idea.',
@@ -46,16 +36,6 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         link: './uzh_icons',
         imgContain: true,
         newTab: false,
-      },
-      {
-        title: 'Interactive animation with H5P',
-        content:
-          'Using an interactive H5P animation, students were asked to calculate the value of a company in two different ways. The animation takes the form of a quiz and shows students the intuition behind the calculation methods.',
-        imgSrc: '/assets/illustrations_h5panimations.png',
-        buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
-        imgContain: true,
-        newTab: true,
       },
       {
         title: 'Animated video with Doodly',
@@ -77,6 +57,26 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         imgContain: true,
         newTab: true,
       },
+      {
+        title: 'Interactive animation with H5P',
+        content:
+          'Using an interactive H5P animation, students were asked to calculate the value of a company in two different ways. The animation takes the form of a quiz and shows students the intuition behind the calculation methods.',
+        imgSrc: '/assets/illustrations_h5panimations.png',
+        buttonText: 'TODO',
+        link: 'https://www.uzh.ch/de.html', // TODO
+        imgContain: true,
+        newTab: true,
+      },
+      {
+        title: 'Interactive animation with R-markdown',
+        content:
+          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
+        imgSrc: '', // TODO
+        buttonText: 'TODO',
+        link: 'https://www.uzh.ch/de.html', // TODO
+        imgContain: true,
+        newTab: false,
+      },
     ]
   } else {
     title = 'Illustrationen'
@@ -93,16 +93,6 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         newTab: false,
       },
       {
-        title: 'Interaktive Animation mit R-Markdown',
-        content:
-          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
-        imgSrc: '', // TODO
-        buttonText: 'TODO',
-        link: './illustrations/r-markdown', // TODO
-        imgContain: true,
-        newTab: false,
-      },
-      {
         title: 'Vektorbasierte Icons',
         content:
           'Für vereinfachte Darstellungen in Skript und eLearning wurde ein Grundbestand an vektorbasierten Icons entworfen. Zusammen mit dem Werkzeugkasten, sollen diese den Dozierenden und deren Mitarbeitenden ermöglichen, eine bestehende Idee zu visualisieren.',
@@ -111,16 +101,6 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         link: './uzh_icons',
         imgContain: true,
         newTab: false,
-      },
-      {
-        title: 'Interaktive Animation mit H5P',
-        content:
-          'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
-        imgSrc: '/assets/illustrations_h5panimations.png', // TODO
-        buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
-        imgContain: true,
-        newTab: true,
       },
       {
         title: 'Animiertes Video mit Doodly',
@@ -141,6 +121,26 @@ const Illustrations = ({ language }: IllustrationsProps) => {
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
         newTab: true,
+      },
+      {
+        title: 'Interaktive Animation mit H5P',
+        content:
+          'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
+        imgSrc: '/assets/illustrations_h5panimations.png', // TODO
+        buttonText: 'TODO',
+        link: 'https://www.uzh.ch/de.html', // TODO
+        imgContain: true,
+        newTab: true,
+      },
+      {
+        title: 'Interaktive Animation mit R-Markdown',
+        content:
+          'TODO: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.',
+        imgSrc: '', // TODO
+        buttonText: 'TODO',
+        link: 'https://www.uzh.ch/de.html', // TODO
+        imgContain: true,
+        newTab: false,
       },
     ]
   }

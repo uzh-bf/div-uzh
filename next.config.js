@@ -34,19 +34,6 @@ module.exports = {
         source: '/en/about',
         destination: '/en/simplesites/ueber-das-projekt',
       },
-      {
-        // TODO: change this logic similar to drawn-icons if separate page is created
-        source: '/illustrations/r-markdown',
-        destination: '/simplesites/interaktive-animationen-mit-r-markdown',
-      },
-      {
-        source: '/de/illustrations/r-markdown',
-        destination: '/de/simplesites/interaktive-animationen-mit-r-markdown',
-      },
-      {
-        source: '/en/illustrations/r-markdown',
-        destination: '/en/simplesites/interaktive-animationen-mit-r-markdown',
-      },
     ]
   },
   async redirects() {
@@ -84,12 +71,6 @@ module.exports = {
       {
         source: '/illustrations/drawn-icons',
         destination: '/de/illustrations/drawn-icons',
-        permanent: false,
-      },
-      {
-        // TODO: change this entry similar to drawn-icons above, if a separate page is created
-        source: '/illustrations/r-markdown',
-        destination: '/de/illustrations/r-markdown',
         permanent: false,
       },
     ]
