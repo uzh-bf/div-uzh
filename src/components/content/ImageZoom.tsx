@@ -5,7 +5,6 @@ import Zoom from '@material-ui/core/Zoom'
 import CloseIcon from '@material-ui/icons/Close'
 import React from 'react'
 
-// fluid={props.screenshot.childImageSharp.fluid} removed form image
 interface ImageZoomProps {
   open: boolean
   onClose: any
