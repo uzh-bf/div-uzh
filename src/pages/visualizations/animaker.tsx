@@ -58,7 +58,7 @@ const Animaker = ({ language }: Props) => {
           color={color}
           title={descTitle}
           content={descContent}
-          key={descTitle}
+          key={'animakerDesc'}
         />
         <TextBlock
           color={color}
@@ -73,7 +73,7 @@ const Animaker = ({ language }: Props) => {
               </div>
             </div>
           }
-          key={descTitle}
+          key={'animakerScreenshots'}
         />
         <ContactPopup
           open={contactOpen}

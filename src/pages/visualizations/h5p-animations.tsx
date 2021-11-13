@@ -56,7 +56,7 @@ const H5PAnimations = ({ language }: Props) => {
           color={color}
           title={descTitle}
           content={descContent}
-          key={descTitle}
+          key={'h5pDesc'}
         />
         <TextBlock
           color={color}
@@ -78,7 +78,7 @@ const H5PAnimations = ({ language }: Props) => {
               ></script>
             </>
           }
-          key={descTitle}
+          key={'h5pDemoIframe'}
         />
         <ContactPopup
           open={contactOpen}

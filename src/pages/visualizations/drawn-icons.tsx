@@ -58,7 +58,7 @@ const DrawnIcons = ({ language }: Props) => {
           color={color}
           title={descTitle}
           content={descContent}
-          key={descTitle}
+          key={'drawnIconsDescription'}
         />
         <TextBlock
           color={color}
@@ -97,7 +97,7 @@ const DrawnIcons = ({ language }: Props) => {
               </div>
             </div>
           }
-          key={descTitle}
+          key={'drawnIconsImages'}
         />
         <ContactPopup
           open={contactOpen}

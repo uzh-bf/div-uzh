@@ -65,7 +65,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         buttonText: 'Animation',
         link: './visualizations/h5p-animations',
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Interactive animation with R-markdown',
@@ -130,7 +130,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         buttonText: 'Animation',
         link: './visualizations/h5p-animations',
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
       {
         title: 'Interaktive Animation mit R-Markdown',

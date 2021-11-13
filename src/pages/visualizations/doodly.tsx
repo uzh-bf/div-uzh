@@ -61,7 +61,7 @@ const Doodly = ({ language }: Props) => {
           color={color}
           title={descTitle}
           content={descContent}
-          key={descTitle}
+          key={'doodlyDesc'}
         />
         <TextBlock
           color={color}
@@ -86,7 +86,7 @@ const Doodly = ({ language }: Props) => {
               </div>
             </div>
           }
-          key={descTitle}
+          key={'doodlyVideos'}
         />
         <TextBlock
           color={color}
@@ -101,7 +101,7 @@ const Doodly = ({ language }: Props) => {
               </div>
             </div>
           }
-          key={descTitle}
+          key={'doodlyScreenshots'}
         />
         <ContactPopup
           open={contactOpen}
