@@ -14,7 +14,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
   let blockContent = []
 
   if (language === 'en') {
-    title = 'Illustrations'
+    title = 'Visualizations'
     subtitle = 'TODO: Description Text'
     blockContent = [
       {
@@ -79,7 +79,7 @@ const Illustrations = ({ language }: IllustrationsProps) => {
       },
     ]
   } else {
-    title = 'Illustrationen'
+    title = 'Visualisierungen'
     subtitle = 'TODO: Beschreibung Text'
     blockContent = [
       {

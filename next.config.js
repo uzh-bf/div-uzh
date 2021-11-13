@@ -64,8 +64,8 @@ module.exports = {
         permanent: false,
       },
       {
-        source: '/illustrations',
-        destination: '/de/illustrations',
+        source: '/visualizations',
+        destination: '/de/visualizations',
         permanent: false,
       },
       {
