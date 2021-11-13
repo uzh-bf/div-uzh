@@ -42,7 +42,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'The cutting and animation program Doodly was used to create introductory videos on topics from the Corporate Finance course. Such introductory videos are intended to simplify the introduction to a topic and to facilitate the integration into already acquired knowledge.',
         imgSrc: '/assets/visualizations_doodly_1.png',
-        buttonText: 'TODO',
+        buttonText: 'Demos',
         link: './visualizations/doodly',
         imgContain: true,
         newTab: false,
@@ -107,7 +107,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'Auf dem Schneide- und Animationsprogramm Doodly wurden Einführungsvideos zu Themem aus dem Kurs Corporate Finance gestaltet. Durch solche Einführungsvideos soll der Einstieg in ein Thema vereinfacht und die Einordnung in bereits erlerntes Wissen erleichtert werden.',
         imgSrc: '/assets/visualizations_doodly_1.png',
-        buttonText: 'TODO',
+        buttonText: 'Demos',
         link: './visualizations/doodly',
         imgContain: true,
         newTab: false,

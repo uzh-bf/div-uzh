@@ -15,19 +15,22 @@ const Doodly = ({ language }: Props) => {
   let descTitle = ''
   let descContent = ''
   let contentTitle = ''
+  let videosTitle = ''
 
   if (language === 'en') {
     title = 'Animated video with Doodly'
     subtitle = 'TODO'
     descTitle = 'TODO'
     descContent = 'TODO'
-    contentTitle = 'TODO'
+    contentTitle = 'Screenshots'
+    videosTitle = 'Videos'
   } else {
     title = 'Animiertes Video mit Doodly'
     subtitle = 'TODO'
     descTitle = 'TODO'
     descContent = 'TODO'
-    contentTitle = 'TODO'
+    contentTitle = 'Screenshots'
+    videosTitle = 'Videos'
   }
 
   const color = pickColor(title)
@@ -60,8 +63,42 @@ const Doodly = ({ language }: Props) => {
         />
         <TextBlock
           color={color}
+          title={videosTitle}
+          content={
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <div>
+                <video width="100%" controls={true}>
+                  <source
+                    src="/assets/visualizations_doodly_video_1.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+              <div>
+                <video width="100%" controls={true}>
+                  <source
+                    src="/assets/visualizations_doodly_video_2.mp4#t=0.1"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+            </div>
+          }
+          key={descTitle}
+        />
+        <TextBlock
+          color={color}
           title={contentTitle}
-          content={'CONTENT'}
+          content={
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <div>
+                <img src={'/assets/visualizations_doodly_1.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_doodly_2.png'} />
+              </div>
+            </div>
+          }
           key={descTitle}
         />
         <ContactPopup
