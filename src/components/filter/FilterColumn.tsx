@@ -4,6 +4,7 @@ import FormControlLabel from '@material-ui/core/FormControlLabel'
 import FormGroup from '@material-ui/core/FormGroup'
 import FormLabel from '@material-ui/core/FormLabel'
 import { ThemeProvider } from '@material-ui/core/styles'
+import { push } from '@socialgouv/matomo-next'
 import React from 'react'
 
 interface ColumnProps {
@@ -64,7 +65,7 @@ function Checkboxes({
                   ? selected.some((sel: any) => sel.name === item.name)
                   : false
               }
-              onChange={(e) =>
+              onChange={(e) => {
                 e.target.checked
                   ? add({
                       name: item.name,
@@ -72,7 +73,12 @@ function Checkboxes({
                       filterCategory: item.filterCategory,
                     })
                   : remove(item.name)
-              }
+                push([
+                  'trackEvent',
+                  'Filter Media/Tools',
+                  'Filter ' + item.name + ' changed to ' + e.target.checked,
+                ])
+              }}
             />
           }
           label={item.display_name}
