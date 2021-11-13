@@ -62,8 +62,8 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'Using an interactive H5P animation, students were asked to calculate the value of a company in two different ways. The animation takes the form of a quiz and shows students the intuition behind the calculation methods.',
         imgSrc: '/assets/visualizations_h5panimations.png',
-        buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        buttonText: 'Animation',
+        link: './visualizations/h5p-animations',
         imgContain: true,
         newTab: true,
       },
@@ -127,8 +127,8 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
         imgSrc: '/assets/visualizations_h5panimations.png',
-        buttonText: 'TODO',
-        link: 'https://www.uzh.ch/de.html', // TODO
+        buttonText: 'Animation',
+        link: './visualizations/h5p-animations',
         imgContain: true,
         newTab: true,
       },

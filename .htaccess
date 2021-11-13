@@ -25,6 +25,8 @@
     RewriteRule ^visualizations/doodly$ /de/visualizations/doodly [R=302,L]
     RewriteRule ^visualizations/animaker/$ /de/visualizations/animaker [R=302,L]
     RewriteRule ^visualizations/animaker$ /de/visualizations/animaker [R=302,L]
+    RewriteRule ^visualizations/h5p-animations/$ /de/visualizations/h5p-animations [R=302,L]
+    RewriteRule ^visualizations/h5p-animations$ /de/visualizations/h5p-animations [R=302,L]
     RewriteRule ^de$ /de.html [L]
     RewriteRule ^en$ /en.html [L]
     RewriteRule ^de/$ /de.html [L]

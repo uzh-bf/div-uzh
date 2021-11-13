@@ -83,6 +83,11 @@ module.exports = {
         destination: '/de/visualizations/animaker',
         permanent: false,
       },
+      {
+        source: '/visualizations/h5p-animations',
+        destination: '/de/visualizations/h5p-animations',
+        permanent: false,
+      },
     ]
   },
 }
