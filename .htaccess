@@ -27,6 +27,8 @@
     RewriteRule ^visualizations/animaker$ /de/visualizations/animaker [R=302,L]
     RewriteRule ^visualizations/h5p-animations/$ /de/visualizations/h5p-animations [R=302,L]
     RewriteRule ^visualizations/h5p-animations$ /de/visualizations/h5p-animations [R=302,L]
+    RewriteRule ^visualizations/r-markdown/$ /de/visualizations/r-markdown [R=302,L]
+    RewriteRule ^visualizations/r-markdown$ /de/visualizations/r-markdown [R=302,L]
     RewriteRule ^de$ /de.html [L]
     RewriteRule ^en$ /en.html [L]
     RewriteRule ^de/$ /de.html [L]
@@ -37,5 +39,4 @@
     RewriteRule ^$ /de [R=302,L]
     RewriteCond %{HTTP:Accept-Language} ^(aa|ab|af|am|ar|as|ay|az|ba|be|bh|bi|bn|bo|br|ca|co|cs|cy|da|de|dz|el|en|eo|es|et|eu|fa|fi|fj|fo|fr|fy|ga|gd|gl|gn|gu|ha|hi|hr|hu|hy|ia|ie|ik|in|is|it|iw|ja|ji|jw|ka|kk|kl|km|kn|ko|ks|ku|ky|la|ln|lo|lt|lv|mg|mi|mk|ml|mn|mo|mr|ms|mt|my|na|ne|no|oc|om|or|pa|pl|ps|pt|qu|rm|rn|ro|ru|rw|sa|sd|sg|sh|si|sk|sl|sm|sn|so|sq|sr|ss|st|su|sv|sw|ta|te|tg|th|ti|tk|tl|tn|to|tr|ts|tt|tw|uk|ur|uz|vi|vo|wo|xh|yo|zh|zu|fr|nl) [NC]
     RewriteRule ^$ /en [R=302,L]
-    # TODO: adapt for new pages
 </IfModule>

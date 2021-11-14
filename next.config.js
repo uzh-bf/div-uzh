@@ -88,6 +88,11 @@ module.exports = {
         destination: '/de/visualizations/h5p-animations',
         permanent: false,
       },
+      {
+        source: '/visualizations/r-markdown',
+        destination: '/de/visualizations/r-markdown',
+        permanent: false,
+      },
     ]
   },
 }
