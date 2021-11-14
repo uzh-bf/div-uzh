@@ -15,6 +15,14 @@ module.exports = {
         destination: '/simplesites/impressum',
       },
       {
+        source: '/de/impressum',
+        destination: '/de/simplesites/impressum',
+      },
+      {
+        source: '/en/impressum',
+        destination: '/en/simplesites/impressum',
+      },
+      {
         source: '/about',
         destination: '/simplesites/ueber-das-projekt',
       },
@@ -25,14 +33,6 @@ module.exports = {
       {
         source: '/en/about',
         destination: '/en/simplesites/ueber-das-projekt',
-      },
-      {
-        source: '/de/impressum',
-        destination: '/de/simplesites/impressum',
-      },
-      {
-        source: '/en/impressum',
-        destination: '/en/simplesites/impressum',
       },
     ]
   },
@@ -61,6 +61,36 @@ module.exports = {
       {
         source: '/impressum',
         destination: '/de/impressum',
+        permanent: false,
+      },
+      {
+        source: '/visualizations',
+        destination: '/de/visualizations',
+        permanent: false,
+      },
+      {
+        source: '/vis/drawn-icons',
+        destination: '/de/vis/drawn-icons',
+        permanent: false,
+      },
+      {
+        source: '/vis/doodly',
+        destination: '/de/vis/doodly',
+        permanent: false,
+      },
+      {
+        source: '/vis/animaker',
+        destination: '/de/vis/animaker',
+        permanent: false,
+      },
+      {
+        source: '/vis/h5p-animations',
+        destination: '/de/vis/h5p-animations',
+        permanent: false,
+      },
+      {
+        source: '/visualizations/r-markdown',
+        destination: '/de/visualizations/r-markdown',
         permanent: false,
       },
     ]

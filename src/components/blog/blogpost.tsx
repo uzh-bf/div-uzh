@@ -1,4 +1,5 @@
 import { Box, Grid, Typography } from '@material-ui/core'
+import { push } from '@socialgouv/matomo-next'
 import de from 'hyphenated-de'
 import { MDXRemote } from 'next-mdx-remote'
 import React from 'react'
@@ -128,6 +129,14 @@ const Link = ({ frontMatter, color, language }: LinkProps) => {
         rel="noopener noreferrer"
         target="_blank"
         style={{ color: color, textDecoration: 'none' }}
+        onClick={() =>
+          push([
+            'trackEvent',
+            'Lunchtalks',
+            'Video Link clicked',
+            frontMatter.link,
+          ])
+        }
       >
         <b>&gt;</b> {linkText}
       </a>
