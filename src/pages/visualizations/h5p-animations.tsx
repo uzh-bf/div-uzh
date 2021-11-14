@@ -34,6 +34,11 @@ const H5PAnimations = ({ language }: Props) => {
 
   const color = pickColor(title)
   const [contactOpen, setContactOpen] = useState(false)
+  const styles: React.CSSProperties = {
+    overflow: 'hidden',
+    width: '100%',
+    height: '100%',
+  }
 
   return (
     <>
@@ -64,21 +69,28 @@ const H5PAnimations = ({ language }: Props) => {
           color={color}
           title={contentTitle}
           content={
-            <>
+            <div style={{ position: 'relative', paddingBottom: '56.25%' }}>
               <iframe
                 src="https://ebook01.bf.uzh.ch/h5px/wp-admin/admin-ajax.php?action=h5p_embed&id=40"
-                width="969"
-                height="765"
+                width="100%"
+                height="100%"
+                style={{
+                  position: 'absolute',
+                  top: '0',
+                  left: '0',
+                  width: '100%',
+                  height: '100%',
+                }}
                 frameBorder="0"
                 allowFullScreen={false}
-                scrolling="no"
+                scrolling="yes"
                 title="CF1 - Investitionsarten"
               ></iframe>
               <script
                 src="https://ebook01.bf.uzh.ch/h5px/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js"
                 charSet="UTF-8"
               ></script>
-            </>
+            </div>
           }
           key={'h5pDemoIframe'}
         />
