@@ -71,6 +71,21 @@ const Animaker = ({ language }: Props) => {
               <div>
                 <img src={'/assets/visualizations_animaker_2.png'} />
               </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_3.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_6.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_5.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_4.png'} />
+              </div>
+              <div>
+                <img src={'/assets/visualizations_animaker_7.png'} />
+              </div>
             </div>
           }
           key={'animakerScreenshots'}
