@@ -7,7 +7,7 @@
     "dev:next": "NODE_ENV=development next",
     "build": "next build",
     "start": "next start",
-    "export": "next export && rm -r ./out/admin",
+    "export": "next export && rm -r ./out/admin ./out/visualizations.html ./out/uzh_icons.html ./out/lunchtalks.html ./out/vis/ ./out/simplesites/ ./out/tools/ ./out/media/",
     "check": "npm-run-all --parallel check:ts format:ci lint",
     "check:ts": "tsc",
     "check:fix": "npm-run-all check:ts format lint:fix",
