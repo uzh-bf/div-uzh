@@ -21,7 +21,7 @@ const H5PAnimations = ({ language }: Props) => {
     subtitle = 'Animations for use in teaching and research'
     descTitle = 'Description'
     descContent =
-      'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content'
+      'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content.'
     contentTitle = 'Example'
   } else {
     title = 'Interaktive Animation mit H5P'
@@ -34,11 +34,6 @@ const H5PAnimations = ({ language }: Props) => {
 
   const color = pickColor(title)
   const [contactOpen, setContactOpen] = useState(false)
-  const styles: React.CSSProperties = {
-    overflow: 'hidden',
-    width: '100%',
-    height: '100%',
-  }
 
   return (
     <>
