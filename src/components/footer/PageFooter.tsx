@@ -29,8 +29,20 @@ const PageFooter = ({ language }: PageFooterProps) => {
     structureTitle = 'The Structure'
     projectDesc =
       'The project "Digital Visualization to Improve University Teaching" was realized by the Institute for Banking and Finance at the University of Zurich and financially supported by swissuniversities.'
-    linkNames = ['Toolbox', 'Icons', 'Lunchtalks', 'About div']
-    linkValues = ['/en', '/en/uzh_icons', '/en/lunchtalks', '/en/about']
+    linkNames = [
+      'Toolbox',
+      'Icons',
+      'Visualizations',
+      'Lunchtalks',
+      'About div',
+    ]
+    linkValues = [
+      '/en',
+      '/en/uzh_icons',
+      '/en/visualizations',
+      '/en/lunchtalks',
+      '/en/about',
+    ]
     uzhText = 'University of Zurich'
     impressumLink = 'Legal Notice and Privacy Policy'
     linkURL = '/en/impressum'
@@ -41,8 +53,20 @@ const PageFooter = ({ language }: PageFooterProps) => {
     structureTitle = 'Der Aufbau'
     projectDesc =
       'Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für Banking und Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.'
-    linkNames = ['Werkzeugkasten', 'Icons', 'Lunchtalks', 'Über div']
-    linkValues = ['/de', '/de/uzh_icons', '/de/lunchtalks', '/de/about']
+    linkNames = [
+      'Werkzeugkasten',
+      'Icons',
+      'Visualisierungen',
+      'Lunchtalks',
+      'Über div',
+    ]
+    linkValues = [
+      '/de',
+      '/de/uzh_icons',
+      '/de/visualizations',
+      '/de/lunchtalks',
+      '/de/about',
+    ]
     uzhText = 'Universität Zürich'
     impressumLink = 'Impressum und Datenschutzerklärung'
     linkURL = '/de/impressum'
@@ -142,6 +166,17 @@ const PageFooter = ({ language }: PageFooterProps) => {
                 }}
               >
                 <b>&gt;</b> {linkNames[3]}
+              </Typography>
+            </Link>
+            <Link href={linkValues[4]}>
+              <Typography
+                style={{
+                  color: '#F088A5',
+                  textDecoration: 'none',
+                  cursor: 'pointer',
+                }}
+              >
+                <b>&gt;</b> {linkNames[4]}
               </Typography>
             </Link>
           </Grid>
