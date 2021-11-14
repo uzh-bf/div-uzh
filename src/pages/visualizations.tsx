@@ -75,7 +75,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         buttonText: 'R-Markdown',
         link: './visualizations/r-markdown',
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
     ]
   } else {
@@ -140,7 +140,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         buttonText: 'R-Markdown',
         link: './visualizations/r-markdown',
         imgContain: true,
-        newTab: true,
+        newTab: false,
       },
     ]
   }
