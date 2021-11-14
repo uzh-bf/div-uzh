@@ -71,7 +71,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         title: 'Interactive animation with R-markdown',
         content:
           'For various lectures, an attempt was made to illustrate certain topics using interactive animations. Examples of visualizations are the Mogdiliani Miller Proposition (Corporate Finance) and the Black-Scholes model (Asset Pricing). Similar codes for visualizations can be found in the R Graph Gallery.',
-        imgSrc: '/assets/visualizations_r-markdown.png',
+        imgSrc: '/assets/visualizations_r-markdown.jpg',
         buttonText: 'R-Markdown',
         link: './vis/r-markdown',
         imgContain: true,
@@ -136,7 +136,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         title: 'Interaktive Animation mit R-Markdown',
         content:
           'Für verschiedene Vorlesungen wurde versucht, gewisse Thematiken anhand von interaktiven Animationen zu veranschaulichen. Beispiele dazu sind die Modigliani-Miller Propositionen und das Black-Scholes Modell. Ähnliche Codes für Visualisierungen können in der R Graph Gallery gefunden werden.',
-        imgSrc: '/assets/visualizations_r-markdown.png',
+        imgSrc: '/assets/visualizations_r-markdown.jpg',
         buttonText: 'R-Markdown',
         link: './vis/r-markdown',
         imgContain: true,
