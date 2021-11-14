@@ -71,7 +71,7 @@ const H5PAnimations = ({ language }: Props) => {
           content={
             <div style={{ position: 'relative', paddingBottom: '56.25%' }}>
               <iframe
-                src="https://ebook01.bf.uzh.ch/h5px/wp-admin/admin-ajax.php?action=h5p_embed&id=40"
+                src="https://ebook01.bf.uzh.ch/h5px/wp-admin/admin-ajax.php?action=h5p_embed&id=3"
                 width="100%"
                 height="100%"
                 style={{
