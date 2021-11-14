@@ -52,7 +52,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'The animation program Animaker was used to create an animation that shows the students how the free cash flows of a company are calculated. By visualizing the individual components of the free cash flow, the underlying intuition of the calculation is to be shown.',
         imgSrc: '/assets/visualizations_animaker_2.png',
-        buttonText: 'TODO',
+        buttonText: 'Animaker',
         link: './visualizations/animaker',
         imgContain: true,
         newTab: false,
@@ -72,7 +72,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'For various lectures, an attempt was made to illustrate certain topics using interactive animations. Examples of visualizations are the Mogdiliani Miller Proposition (Corporate Finance) and the Black-Scholes model (Asset Pricing). Similar codes for visualizations can be found in the R Graph Gallery.',
         imgSrc: '/assets/visualizations_r-markdown.png',
-        buttonText: 'TODO',
+        buttonText: 'R-Markdown',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
         newTab: true,
@@ -117,7 +117,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'Mit dem Animationsprogramm Animaker wurde eine Animation gestaltet, welche den Studierenden zeigt, wie die Free Cash-Flows eines Unternehmens berechnet werden. Durch die Visualisierung der einzelnen Bestandteile des Free Cash-Flows, soll die zugrundeliegende Intuition der Berechnung aufgezeigt werden.',
         imgSrc: '/assets/visualizations_animaker_2.png',
-        buttonText: 'TODO',
+        buttonText: 'Animaker',
         link: './visualizations/animaker',
         imgContain: true,
         newTab: false,
@@ -137,7 +137,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         content:
           'Für verschiedene Vorlesungen wurde versucht, gewisse Thematiken anhand von interaktiven Animationen zu veranschaulichen. Beispiele für Veranschaulichungen sind die Mogdiliani Miller Proposition (Corporate Finance) und das Black-Scholes-Modell (Asset Pricing). Ähnliche Codes für Visualisierungen können in der R Graph Gallery gefunden werden.',
         imgSrc: '/assets/visualizations_r-markdown.png',
-        buttonText: 'TODO',
+        buttonText: 'R-Markdown',
         link: 'https://www.uzh.ch/de.html', // TODO
         imgContain: true,
         newTab: true,
