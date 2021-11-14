@@ -66,7 +66,7 @@ const H5PAnimations = ({ language }: Props) => {
           content={
             <>
               <iframe
-                src="https://ebook01.bf.uzh.ch/h5px/wp-admin/admin-ajax.php?action=h5p_embed&id=42"
+                src="https://ebook01.bf.uzh.ch/h5px/wp-admin/admin-ajax.php?action=h5p_embed&id=40"
                 width="969"
                 height="765"
                 frameBorder="0"
