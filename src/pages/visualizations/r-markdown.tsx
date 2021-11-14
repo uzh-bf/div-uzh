@@ -18,15 +18,18 @@ const RMarkdown = ({ language }: Props) => {
 
   if (language === 'en') {
     title = 'Interactive animation with R-markdown'
-    subtitle = 'TODO'
+    subtitle = 'Animations for use in teaching and research'
     descTitle = 'Description'
-    descContent = 'TODO'
+    descContent =
+      'By using interactive animations, the Teaching Center aims to help students consolidate their understanding of complex models. Within concrete numerical examples, they can change individual input factors and thus better recognize the interrelationships.'
     contentTitle = 'Example'
   } else {
     title = 'Interaktive Animation mit R-Markdown'
-    subtitle = 'TODO'
+    subtitle =
+      'Interaktive Animation für den Einsatz in der Lehre und Forschung'
     descTitle = 'Beschreibung'
-    descContent = 'TODO'
+    descContent =
+      'Durch den Einsatz von interaktiven Animationen will das Teaching Center den Studierenden helfen, das Verständnis von komplexen Modellen zu festigen. Innerhalb konkreter Zahlenbeispiele können die Lernenden einzelne Inputfaktoren verändern und die Zusammenhänge so besser erkennen.'
     contentTitle = 'Beispiel'
   }
 
