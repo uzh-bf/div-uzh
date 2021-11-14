@@ -69,23 +69,23 @@ module.exports = {
         permanent: false,
       },
       {
-        source: '/visualizations/drawn-icons',
-        destination: '/de/visualizations/drawn-icons',
+        source: '/vis/drawn-icons',
+        destination: '/de/vis/drawn-icons',
         permanent: false,
       },
       {
-        source: '/visualizations/doodly',
-        destination: '/de/visualizations/doodly',
+        source: '/vis/doodly',
+        destination: '/de/vis/doodly',
         permanent: false,
       },
       {
-        source: '/visualizations/animaker',
-        destination: '/de/visualizations/animaker',
+        source: '/vis/animaker',
+        destination: '/de/vis/animaker',
         permanent: false,
       },
       {
-        source: '/visualizations/h5p-animations',
-        destination: '/de/visualizations/h5p-animations',
+        source: '/vis/h5p-animations',
+        destination: '/de/vis/h5p-animations',
         permanent: false,
       },
       {
