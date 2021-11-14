@@ -105,7 +105,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Animiertes Video mit Doodly',
         content:
-          'Auf dem Schneide- und Animationsprogramm Doodly wurden Einführungsvideos zu Themem aus dem Kurs Corporate Finance gestaltet. Durch solche Einführungsvideos soll der Einstieg in ein Thema vereinfacht und die Einordnung in bereits erlerntes Wissen erleichtert werden.',
+          'Auf dem Schneide- und Animationsprogramm Doodly wurden Einführungsvideos zu Themen aus dem Kurs Corporate Finance gestaltet. Durch solche Einführungsvideos soll der Einstieg in ein Thema vereinfacht und die Einordnung in bereits erlerntes Wissen erleichtert werden.',
         imgSrc: '/assets/visualizations_doodly_1.png',
         buttonText: 'Demos',
         link: './vis/doodly',
@@ -135,7 +135,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Interaktive Animation mit R-Markdown',
         content:
-          'Für verschiedene Vorlesungen wurde versucht, gewisse Thematiken anhand von interaktiven Animationen zu veranschaulichen. Beispiele für Veranschaulichungen sind die Mogdiliani Miller Proposition (Corporate Finance) und das Black-Scholes-Modell (Asset Pricing). Ähnliche Codes für Visualisierungen können in der R Graph Gallery gefunden werden.',
+          'Für verschiedene Vorlesungen wurde versucht, gewisse Thematiken anhand von interaktiven Animationen zu veranschaulichen. Beispiele dazu sind die Modigliani-Miller Propositionen und das Black-Scholes Modell. Ähnliche Codes für Visualisierungen können in der R Graph Gallery gefunden werden.',
         imgSrc: '/assets/visualizations_r-markdown.png',
         buttonText: 'R-Markdown',
         link: './vis/r-markdown',
