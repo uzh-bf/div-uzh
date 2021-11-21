@@ -125,7 +125,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
       {
         title: 'Interaktive Animation mit H5P',
         content:
-          'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
+          'Anhand einer interaktiven H5P Animation wurden die Studierenden aufgefordert den Wert eines Unternehmens auf zwei verschiedene Arten zu berechnen. Die Animation nimmt die Form eines Quizzes an und zeigt den Studierenden die Intuition hinter den Berechnungsmethoden auf.',
         imgSrc: '/assets/visualizations_h5panimations.png',
         buttonText: 'Animation',
         link: './vis/h5p-animations',
