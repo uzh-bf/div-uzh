@@ -1,25 +1,25 @@
 stages:
-  - build
+  # - build
   - deploy
 
-build:
-  stage: build
-  # image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:14.15.1-alpine
-  image: node:16-alpine
-  script:
-    - npm install
-    - npm run build
-    - npm run export
-    - rm -r /builds/uzh-bf/tc/vis/div-uzh/out/admin
-  cache:
-    paths:
-      - node_modules/
-  only:
-    - master
-  artifacts:
-    paths:
-      - out/
-    expire_in: 1 day
+# build:
+#   stage: build
+#   # image: cr.gitlab.uzh.ch/uzh-bf/devops/ci-images/node:14.15.1-alpine
+#   image: node:16-alpine
+#   script:
+#     - npm install
+#     - npm run build
+#     - npm run export
+#     - rm -r out/admin
+#   cache:
+#     paths:
+#       - node_modules/
+#   only:
+#     - master
+#   artifacts:
+#     paths:
+#       - out/
+#     expire_in: 1 day
 
 deploy_staging:
   stage: deploy

@@ -39,8 +39,8 @@ const IconsView = ({ language }: IconsViewProps) => {
             of teaching and research at the University of Zurich.
             <br />
             The icons were developed by Petra Dollinger, MELS/SIVIC for the
-            project "Digital visualization for the improvement of university
-            teaching"
+            project "Digital Visualisation for the Improvement of University
+            Teaching"
             <br />
             <br />
             All icons can be downloaded as SVG and PNG images in various colors.
