@@ -14,7 +14,7 @@ const UZH_Icons = ({ language }: UZHIconsProps) => {
 
   if (language === 'en') {
     title = 'Icons'
-    subtitle = 'Icons for use in teaching and research'
+    subtitle = 'Icons for Teaching and Research Use'
   } else {
     title = 'Icons'
     subtitle = 'Icons für den Einsatz in der Lehre und Forschung'
