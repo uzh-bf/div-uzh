@@ -279,7 +279,7 @@ collections:
           - { label: Ausgefallen, value: Ausgefallen }
           - { label: Klassisch, value: Klassisch }
           - { label: Modern, value: Modern }
-          - { label: Nonstandard, value: Nonstandard }
+          - { label: Striking, value: Striking }
           - { label: Classic, value: Classic }
       - label: Selection
         name: selection
