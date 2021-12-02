@@ -28,7 +28,7 @@ const LanguageButtons = ({
                 className="mb-4"
                 color="primary"
                 style={{
-                  boxShadow: window.location.pathname.includes('de')
+                  boxShadow: window.location.pathname.includes('/de')
                     ? '0px 26.5px white'
                     : '',
                 }}
@@ -39,7 +39,7 @@ const LanguageButtons = ({
               <Typography
                 color="primary"
                 style={{
-                  boxShadow: window.location.pathname.includes('en')
+                  boxShadow: window.location.pathname.includes('/en')
                     ? '0px 26.5px white'
                     : '',
                 }}
@@ -60,7 +60,7 @@ const LanguageButtons = ({
             <Typography
               className="mb-4 text-black"
               style={{
-                boxShadow: window.location.pathname.includes('de')
+                boxShadow: window.location.pathname.includes('/de')
                   ? '0px 1px 0 0 black'
                   : '',
               }}
@@ -71,7 +71,7 @@ const LanguageButtons = ({
             <Typography
               className="text-black"
               style={{
-                boxShadow: window.location.pathname.includes('en')
+                boxShadow: window.location.pathname.includes('/en')
                   ? '0px 1px 0 0 black'
                   : '',
               }}
