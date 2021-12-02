@@ -380,7 +380,7 @@ collections:
           - { label: Online-Tool, value: Online-Tool }
           - { label: Software / App, value: Software / App }
           - { label: Code-basiert, value: Code-basiert }
-          - { label: Code-based, value: Code-based }
+          - { label: Code-Based, value: Code-Based }
       - label: Link
         name: link
         widget: string
