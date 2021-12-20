@@ -21,13 +21,10 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
   if (language === 'en') {
     iconName = icon.nameEN
     disclaimer = (
-      <div className="w-full p-2 mb-4 -mt-4 font-serif text-sm bg-yellow-100 border border-solid rounded-md">
+      <div className="w-full p-2 mb-4 font-serif text-sm bg-yellow-100 border border-solid rounded-md">
         The copyright of the icons is held by the University of Zurich, Central
         Informatics, MELS/SIVIC and must be stated when used outside of teaching
-        and research at the University of Zurich. <br />
-        The icons were developed by Petra Dollinger, MELS/SIVIC for the project
-        &quot;Digital Visualization for the Improvement of University
-        Teaching&quot;
+        and research at the University of Zurich.
       </div>
     )
   } else {
@@ -37,10 +34,6 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
         Das Copyright der Icons liegt bei der Universität Zürich, Zentrale
         Informatik, MELS/SIVIC und muss bei einer Verwendung ausserhalb der
         Lehre und Forschung an der Universität Zürich angegeben werden.
-        <br />
-        Die Icons wurden von Petra Dollinger, MELS/SIVIC für das Projekt
-        &quot;Digitale Visualisierung zur Verbesserung der Hochschullehre&quot;
-        gestaltet.
       </div>
     )
   }
