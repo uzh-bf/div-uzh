@@ -23,7 +23,7 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
     iconName = icon.name
   }
 
-  //white needs a special background
+  // white needs a special background
   return (
     <Grid container spacing={2}>
       <Grid item xs={12} sm={12} md={8} lg={8}>

@@ -35,7 +35,7 @@ interface IconTileProps {
   icon: any
   language: string
 }
-export const IconTile = ({ icon, language }: IconTileProps) => {
+const IconTile = ({ icon, language }: IconTileProps) => {
   const [open, setOpen] = useState(false)
 
   return (
@@ -59,3 +59,5 @@ export const IconTile = ({ icon, language }: IconTileProps) => {
     </Box>
   )
 }
+
+export default IconTile

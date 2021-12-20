@@ -2,7 +2,7 @@ import Grid from '@material-ui/core/Grid'
 import React from 'react'
 import { ElementContentRow, TextContentRow } from '../content/ContentRow'
 import { getBundle } from './collection/iconBundler'
-import { IconTile } from './IconDialog'
+import IconTile from './IconDialog'
 
 interface IconsGridProps {
   language: string
@@ -30,8 +30,8 @@ const IconsView = ({ language }: IconsViewProps) => {
   if (language === 'en') {
     description = (
       <TextContentRow
-        key={'Desc'}
-        desc={'About the Icons'}
+        key="Desc"
+        desc="About the Icons"
         content={
           <>
             The copyright of the icons is held by the University of Zurich,
@@ -52,8 +52,8 @@ const IconsView = ({ language }: IconsViewProps) => {
   } else {
     description = (
       <TextContentRow
-        key={'Desc'}
-        desc={'Über die Icons'}
+        key="Desc"
+        desc="Über die Icons"
         content={
           <>
             Das Copyright der Icons liegt bei der Universität Zürich, Zentrale
@@ -78,7 +78,7 @@ const IconsView = ({ language }: IconsViewProps) => {
     <>
       {description}
       <ElementContentRow
-        key={'Grid'}
+        key="Grid"
         desc={iconGridText}
         content={<IconsGrid language={language} />}
       />
