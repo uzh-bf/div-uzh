@@ -21,7 +21,7 @@ const PageFooter = ({ language }: PageFooterProps) => {
   let impressumLink = ''
   let linkURL = ''
   let contactLink = ''
-  const date = '01.05.2020'
+  const date = new Date()
 
   if (language === 'en') {
     partnerTitle = 'The Partners'
@@ -185,7 +185,7 @@ const PageFooter = ({ language }: PageFooterProps) => {
       <Divider />
       <Box paddingTop="20px">
         <div style={{ fontSize: '0.7em' }}>
-          © {uzhText} | {date} |{' '}
+          © {uzhText} | {date.getFullYear()} |{' '}
           <Link href={linkURL}>
             <a
               style={{

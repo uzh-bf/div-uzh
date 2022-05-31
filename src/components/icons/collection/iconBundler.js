@@ -65,7 +65,7 @@ export function getBundle() {
     createIconSupplier('Professoren', 'Professors', (color, id) => (
       <ProfessorenIcon fill={color} id={id} />
     )),
-    createIconSupplier('Studierende', 'Studnets', (color, id) => (
+    createIconSupplier('Studierende', 'Students', (color, id) => (
       <StudierendeIcon fill={color} id={id} />
     )),
     createIconSupplier('Forschung', 'Research', (color, id) => (
@@ -180,9 +180,11 @@ export function getBundle() {
     createIconSupplier('Forum', 'Forum', (color, id) => (
       <ForumIcon fill={color} id={id} />
     )),
-    createIconSupplier('Forum', 'Forum', (color, id) => (
-      <GameBasedLearningIcon fill={color} id={id} />
-    )),
+    createIconSupplier(
+      'Game-Based Learning',
+      'Game-Based Learning',
+      (color, id) => <GameBasedLearningIcon fill={color} id={id} />
+    ),
     createIconSupplier('Gamification', 'Gamification', (color, id) => (
       <GamificationIcon fill={color} id={id} />
     )),
