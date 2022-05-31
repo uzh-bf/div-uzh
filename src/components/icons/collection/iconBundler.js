@@ -36,6 +36,19 @@ import {
   VorlesungIcon,
   WasserIcon,
   WifiIcon,
+  ArtificialIntelligenceIcon,
+  CloudIcon,
+  FAQIcon,
+  FinanceIcon,
+  ForumIcon,
+  GameBasedLearningIcon,
+  GamificationIcon,
+  PruefungsformPraesenzIcon,
+  PruefungsformRemoteIcon,
+  SustainabilityIcon,
+  UnterrichtsformHybridIcon,
+  UnterrichtsformPraesenzIcon,
+  UnterrichtsformRemoteIcon,
 } from './iconCollection'
 
 export function getBundle() {
@@ -150,6 +163,57 @@ export function getBundle() {
     createIconSupplier('Wifi-Symbol', 'Wifi Symbol', (color, id) => (
       <WifiIcon fill={color} id={id} />
     )),
+    createIconSupplier(
+      'Künstliche Intelligenz',
+      'Artificial Intelligence',
+      (color, id) => <ArtificialIntelligenceIcon fill={color} id={id} />
+    ),
+    createIconSupplier('Cloud', 'Cloud', (color, id) => (
+      <CloudIcon fill={color} id={id} />
+    )),
+    createIconSupplier('FAQ', 'FAQ', (color, id) => (
+      <FAQIcon fill={color} id={id} />
+    )),
+    createIconSupplier('Finance', 'Finance', (color, id) => (
+      <FinanceIcon fill={color} id={id} />
+    )),
+    createIconSupplier('Forum', 'Forum', (color, id) => (
+      <ForumIcon fill={color} id={id} />
+    )),
+    createIconSupplier('Forum', 'Forum', (color, id) => (
+      <GameBasedLearningIcon fill={color} id={id} />
+    )),
+    createIconSupplier('Gamification', 'Gamification', (color, id) => (
+      <GamificationIcon fill={color} id={id} />
+    )),
+    createIconSupplier(
+      'Prüfungsform Präsenz',
+      'Examination Mode Presence',
+      (color, id) => <PruefungsformPraesenzIcon fill={color} id={id} />
+    ),
+    createIconSupplier(
+      'Prüfungsform Remote',
+      'Examination Mode Remote',
+      (color, id) => <PruefungsformRemoteIcon fill={color} id={id} />
+    ),
+    createIconSupplier('Sustainability', 'Sustainability', (color, id) => (
+      <SustainabilityIcon fill={color} id={id} />
+    )),
+    createIconSupplier(
+      'Unterrichtsform Hybrid',
+      'Hybrid Teaching',
+      (color, id) => <UnterrichtsformHybridIcon fill={color} id={id} />
+    ),
+    createIconSupplier(
+      'Unterrichtsform Präsenz',
+      'Presence Teaching',
+      (color, id) => <UnterrichtsformPraesenzIcon fill={color} id={id} />
+    ),
+    createIconSupplier(
+      'Unterrichtsform Remote',
+      'Remote Teaching',
+      (color, id) => <UnterrichtsformRemoteIcon fill={color} id={id} />
+    ),
   ]
 
   return icons.sort(compare)
