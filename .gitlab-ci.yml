@@ -25,7 +25,8 @@ deploy_staging:
   stage: deploy
   image: node:16-alpine
   script:
-    - npx vercel --prod --token=$VERCEL_TOKEN --confirm
+    - apk add git
+    - npx vercel --prod --force --token=$VERCEL_TOKEN --confirm
   only:
     - dev
 
