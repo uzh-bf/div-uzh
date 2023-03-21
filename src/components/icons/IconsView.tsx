@@ -65,12 +65,10 @@ const IconsView = ({ language }: IconsViewProps) => {
               </div>
               <div>
                 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-                  <Image
+                  <img
+                    className="h-[60px]"
                     src={LicenseIMG}
                     alt="CC BY-NC-ND 4.0"
-                    width={150}
-                    height={60}
-                    className="object-contain"
                   />
                 </a>
               </div>
