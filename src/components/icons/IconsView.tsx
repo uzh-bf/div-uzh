@@ -1,7 +1,5 @@
 import Grid from '@material-ui/core/Grid'
-import Image from 'next/image'
 import React from 'react'
-import LicenseIMG from '../../../public/by-nc-nd.png'
 import { ElementContentRow, TextContentRow } from '../content/ContentRow'
 import { getBundle } from './collection/iconBundler'
 import IconTile from './IconDialog'
@@ -66,8 +64,8 @@ const IconsView = ({ language }: IconsViewProps) => {
               <div>
                 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
                   <img
-                    className="h-[60px]"
-                    src={LicenseIMG}
+                    className="w-48"
+                    src="/by-nc-nd.png"
                     alt="CC BY-NC-ND 4.0"
                   />
                 </a>
@@ -114,12 +112,10 @@ const IconsView = ({ language }: IconsViewProps) => {
               </div>
               <div>
                 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-                  <Image
-                    src={LicenseIMG}
+                  <img
+                    className="w-48"
+                    src="/by-nc-nd.png"
                     alt="CC BY-NC-ND 4.0"
-                    width={150}
-                    height={60}
-                    className="object-contain"
                   />
                 </a>
               </div>
