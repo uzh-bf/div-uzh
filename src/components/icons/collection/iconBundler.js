@@ -49,6 +49,9 @@ import {
   UnterrichtsformHybridIcon,
   UnterrichtsformPraesenzIcon,
   UnterrichtsformRemoteIcon,
+  Vorlesung2Icon,
+  Vorlesung3Icon,
+  Vorlesung4Icon,
 } from './iconCollection'
 
 export function getBundle() {
@@ -124,6 +127,15 @@ export function getBundle() {
     )),
     createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
       <VorlesungIcon fill={color} id={id} />
+    )),
+    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+      <Vorlesung2Icon fill={color} id={id} />
+    )),
+    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+      <Vorlesung3Icon fill={color} id={id} />
+    )),
+    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+      <Vorlesung4Icon fill={color} id={id} />
     )),
     createIconSupplier('Baum', 'Tree', (color, id) => (
       <BaumIcon fill={color} id={id} />
