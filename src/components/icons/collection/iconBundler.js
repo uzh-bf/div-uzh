@@ -52,6 +52,10 @@ import {
   Vorlesung2Icon,
   Vorlesung3Icon,
   Vorlesung4Icon,
+  Professoren2Icon,
+  UnterrichtsformHybrid2Icon,
+  UnterrichtsformPraesenz2Icon,
+  UnterrichtsformRemote2Icon,
 } from './iconCollection'
 
 export function getBundle() {
@@ -67,6 +71,9 @@ export function getBundle() {
     )),
     createIconSupplier('Professoren', 'Professors', (color, id) => (
       <ProfessorenIcon fill={color} id={id} />
+    )),
+    createIconSupplier("Professoren'", "Professors'", (color, id) => (
+      <Professoren2Icon fill={color} id={id} />
     )),
     createIconSupplier('Studierende', 'Students', (color, id) => (
       <StudierendeIcon fill={color} id={id} />
@@ -219,14 +226,29 @@ export function getBundle() {
       (color, id) => <UnterrichtsformHybridIcon fill={color} id={id} />
     ),
     createIconSupplier(
+      'Unterrichtsform Hybrid',
+      'Hybrid Teaching',
+      (color, id) => <UnterrichtsformHybrid2Icon fill={color} id={id} />
+    ),
+    createIconSupplier(
       'Unterrichtsform Präsenz',
       'Presence Teaching',
       (color, id) => <UnterrichtsformPraesenzIcon fill={color} id={id} />
     ),
     createIconSupplier(
+      'Unterrichtsform Präsenz',
+      'Presence Teaching',
+      (color, id) => <UnterrichtsformPraesenz2Icon fill={color} id={id} />
+    ),
+    createIconSupplier(
       'Unterrichtsform Remote',
       'Remote Teaching',
       (color, id) => <UnterrichtsformRemoteIcon fill={color} id={id} />
+    ),
+    createIconSupplier(
+      'Unterrichtsform Remote',
+      'Remote Teaching',
+      (color, id) => <UnterrichtsformRemote2Icon fill={color} id={id} />
     ),
   ]
 
