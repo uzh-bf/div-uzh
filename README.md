@@ -2,7 +2,7 @@
 
 ## About this Repository
 
-This repository contains all website data and code corresponding to the "digital visualizations" project at the Teaching Center of the Institute of Banking and Finance (University of Zurich): [www.div.uzh.ch](https://www.div.uzh.ch)
+This repository contains all website data and code corresponding to the "digital visualizations" project at the Teaching Center of the Department Finance (University of Zurich): [www.div.uzh.ch](https://www.div.uzh.ch)
 
 ## Project Structure
 

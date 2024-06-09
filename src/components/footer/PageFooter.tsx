@@ -28,7 +28,7 @@ const PageFooter = ({ language }: PageFooterProps) => {
     projectTitle = 'The Project'
     structureTitle = 'The Structure'
     projectDesc =
-      'The project "Digital Visualization to Improve University Teaching" was realized by the Institute for Banking and Finance at the University of Zurich and financially supported by swissuniversities.'
+      'The project "Digital Visualization to Improve University Teaching" was realized by the Department of Finance at the University of Zurich and financially supported by swissuniversities.'
     linkNames = [
       'Toolbox',
       'Icons',
