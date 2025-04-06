@@ -28,8 +28,7 @@ export function getStaticProps(
     | 'toolfiltercategories'
     | 'toolfilter'
     | 'mediapages'
-    | 'toolpages',
-  multipleLanguages: boolean
+    | 'toolpages'
 ): ({ params }: { params: Record<string, string> }) => Promise<{
   props: {
     source: MDXRemoteSerializeResult
@@ -45,13 +44,7 @@ export function getStaticProps(
   }
 }> {
   return async ({ params }: { params: Record<string, string> }) => {
-    let language = ''
-    if (multipleLanguages === false) {
-      language = DEFAULT_LANG
-    } else {
-      language = params.lang
-    }
-
+    const language = params.lang || DEFAULT_LANG
     const mdxPath = path.join(
       process.cwd(),
       `content/${dir_name ? `${dir_name}/` : ''}${params.slug}.${
@@ -184,14 +177,13 @@ export function getStaticPropsFolders(
     | 'toolfilter'
     | 'mediapages'
     | 'toolpages'
-  )[],
-  dynamicLanguage: boolean // boolean to determine if the language should be obtained from the URL params or not
+  )[]
 ): ({ params }: { params: Record<string, string> }) => Promise<{
   props: StaticPropsFolder
 }> {
   return async ({ params }: { params: Record<string, string> }) => {
     const folderProps: StaticPropsFolder = {
-      language: dynamicLanguage ? params.lang : DEFAULT_LANG,
+      language: params.lang ?? DEFAULT_LANG,
     }
 
     for (const folder of folders) {
@@ -294,6 +286,6 @@ export function getStaticPathsSingleSite() {
 
 export function getStaticPropsLanguage() {
   return async ({ params }: { params: Record<string, string> }) => ({
-    props: { language: params.lang },
+    props: { language: params.lang ?? DEFAULT_LANG },
   })
 }

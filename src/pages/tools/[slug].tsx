@@ -32,9 +32,9 @@ function ToolPage({
         language={language}
       >
         <Header
+          showBackButton
           title={toolpage.title}
           subtitle={toolpage.subtitle}
-          showBackButton="true"
           language={language}
         />
         <ContentRow
@@ -57,6 +57,6 @@ function ToolPage({
   )
 }
 
-export const getStaticProps = Util.getStaticProps('toolpages', false)
+export const getStaticProps = Util.getStaticProps('toolpages')
 export const getStaticPaths = Util.getStaticPaths('toolpages')
 export default ToolPage

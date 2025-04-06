@@ -4,39 +4,25 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import pickColor from '../../lib/colorPicker'
+import { getStaticPropsLanguage } from '../../lib/util'
 
-interface Props {
-  language: string
-}
-const Doodly = ({ language }: Props) => {
-  let title = ''
-  let subtitle = ''
-  let descTitle = ''
-  let descContent = ''
-  let contentTitle = ''
-  let videosTitle = ''
-
-  if (language === 'en') {
-    title = 'Animated video with Doodly'
-    subtitle = 'Animations for use in teaching and research'
-    descTitle = 'Description'
-    descContent =
-      'In cooperation with the lecturers, the Teaching Center animated parts of the lecture Corporate Finance. The animations serve to provide an overview of more complex sections.'
-    contentTitle = 'Screenshots'
-    videosTitle = 'Videos'
-  } else {
-    title = 'Animiertes Video mit Doodly'
-    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
-    descTitle = 'Beschreibung'
-    descContent =
-      'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center Teilbereiche der Vorlesung Corporate Finance. Die Animationen dienen zur Überblicksverschaffung bei komplexeren Teilbereichen.'
-    contentTitle = 'Screenshots'
-    videosTitle = 'Videos'
-  }
-
-  const color = pickColor(title)
+function Doodly({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
+  const title =
+    language === 'en'
+      ? 'Animated video with Doodly'
+      : 'Animiertes Video mit Doodly'
+  const subtitle =
+    language === 'en'
+      ? 'Animations for use in teaching and research'
+      : 'Animationen für den Einsatz in der Lehre und Forschung'
+  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
+  const descContent =
+    language === 'en'
+      ? 'In cooperation with the lecturers, the Teaching Center animated parts of the lecture Corporate Finance. The animations serve to provide an overview of more complex sections.'
+      : 'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center Teilbereiche der Vorlesung Corporate Finance. Die Animationen dienen zur Überblicksverschaffung bei komplexeren Teilbereichen.'
+  const contentTitle = language === 'en' ? 'Screenshots' : 'Screenshots'
+  const videosTitle = language === 'en' ? 'Videos' : 'Videos'
 
   return (
     <>
@@ -52,24 +38,18 @@ const Doodly = ({ language }: Props) => {
         language={language}
       >
         <Header
+          showBackButton
           title={title}
           subtitle={subtitle}
-          showBackButton={'true'}
           language={language}
         />
+        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          color={color}
-          title={descTitle}
-          content={descContent}
-          key={'doodlyDesc'}
-        />
-        <TextBlock
-          color={color}
           title={videosTitle}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
-                <video width="100%" controls={true}>
+                <video controls width="100%">
                   <source
                     src="/assets/visualizations_doodly_video_1.mp4"
                     type="video/mp4"
@@ -77,7 +57,7 @@ const Doodly = ({ language }: Props) => {
                 </video>
               </div>
               <div>
-                <video width="100%" controls={true}>
+                <video controls width="100%">
                   <source
                     src="/assets/visualizations_doodly_video_2.mp4#t=0.1"
                     type="video/mp4"
@@ -86,22 +66,25 @@ const Doodly = ({ language }: Props) => {
               </div>
             </div>
           }
-          key={'doodlyVideos'}
         />
         <TextBlock
-          color={color}
           title={contentTitle}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
-                <img src={'/assets/visualizations_doodly_1.png'} />
+                <img
+                  src="/assets/visualizations_doodly_1.png"
+                  alt="Screenshot of Doodly animation showing Corporate Finance concepts"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_doodly_2.png'} />
+                <img
+                  src="/assets/visualizations_doodly_2.png"
+                  alt="Second screenshot of Doodly animation illustrating Corporate Finance principles"
+                />
               </div>
             </div>
           }
-          key={'doodlyScreenshots'}
         />
         <ContactPopup
           open={contactOpen}
@@ -113,7 +96,5 @@ const Doodly = ({ language }: Props) => {
   )
 }
 
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}
+export const getStaticProps = getStaticPropsLanguage
 export default Doodly

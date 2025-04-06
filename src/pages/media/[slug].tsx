@@ -33,9 +33,9 @@ function MediaPage({
         language={language}
       >
         <Header
+          showBackButton
           title={mediapage.title}
           subtitle={mediapage.subtitle}
-          showBackButton="true"
           language={language}
         />
         <ContentRow
@@ -60,6 +60,6 @@ function MediaPage({
   )
 }
 
-export const getStaticProps = Util.getStaticProps('mediapages', false)
+export const getStaticProps = Util.getStaticProps('mediapages')
 export const getStaticPaths = Util.getStaticPaths('mediapages')
 export default MediaPage

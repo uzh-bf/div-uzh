@@ -4,36 +4,24 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import pickColor from '../../lib/colorPicker'
+import { getStaticPropsLanguage } from '../../lib/util'
 
-interface Props {
-  language: string
-}
-const Animaker = ({ language }: Props) => {
-  let title = ''
-  let subtitle = ''
-  let descTitle = ''
-  let descContent = ''
-  let contentTitle = ''
-
-  if (language === 'en') {
-    title = 'Animated video with Animaker'
-    subtitle = 'Animations for use in teaching and research'
-    descTitle = 'Description'
-    descContent =
-      'In cooperation with the lecturers, the Teaching Center animated different learning contents. The interactive form of presentation serves the multimodal acquisition of the content.'
-    contentTitle = 'Screenshots'
-  } else {
-    title = 'Animiertes Video mit Animaker'
-    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
-    descTitle = 'Beschreibung'
-    descContent =
-      'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center unterschiedliche Lerninhalte. Die interaktive Darstellungsform dient der multimodalen Aneignung der Inhalte.'
-    contentTitle = 'Screenshots'
-  }
-
-  const color = pickColor(title)
+function Animaker({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
+  const title =
+    language === 'en'
+      ? 'Animated video with Animaker'
+      : 'Animiertes Video mit Animaker'
+  const subtitle =
+    language === 'en'
+      ? 'Animations for use in teaching and research'
+      : 'Animationen für den Einsatz in der Lehre und Forschung'
+  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
+  const descContent =
+    language === 'en'
+      ? 'In cooperation with the lecturers, the Teaching Center animated different learning contents. The interactive form of presentation serves the multimodal acquisition of the content.'
+      : 'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center unterschiedliche Lerninhalte. Die interaktive Darstellungsform dient der multimodalen Aneignung der Inhalte.'
+  const contentTitle = language === 'en' ? 'Screenshots' : 'Screenshots'
 
   return (
     <>
@@ -49,46 +37,60 @@ const Animaker = ({ language }: Props) => {
         language={language}
       >
         <Header
+          showBackButton
           title={title}
           subtitle={subtitle}
-          showBackButton={'true'}
           language={language}
         />
+        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          color={color}
-          title={descTitle}
-          content={descContent}
-          key={'animakerDesc'}
-        />
-        <TextBlock
-          color={color}
           title={contentTitle}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
-                <img src={'/assets/visualizations_animaker_1.png'} />
+                <img
+                  src="/assets/visualizations_animaker_1.png"
+                  alt="Animaker visualization example 1"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_2.png'} />
+                <img
+                  src="/assets/visualizations_animaker_2.png"
+                  alt="Animaker visualization example 2"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_3.png'} />
+                <img
+                  src="/assets/visualizations_animaker_3.png"
+                  alt="Animaker visualization example 3"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_6.png'} />
+                <img
+                  src="/assets/visualizations_animaker_6.png"
+                  alt="Animaker visualization example 6"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_5.png'} />
+                <img
+                  src="/assets/visualizations_animaker_5.png"
+                  alt="Animaker visualization example 5"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_4.png'} />
+                <img
+                  src="/assets/visualizations_animaker_4.png"
+                  alt="Animaker visualization example 4"
+                />
               </div>
               <div>
-                <img src={'/assets/visualizations_animaker_7.png'} />
+                <img
+                  src="/assets/visualizations_animaker_7.png"
+                  alt="Animaker visualization example 7"
+                />
               </div>
             </div>
           }
-          key={'animakerScreenshots'}
         />
         <ContactPopup
           open={contactOpen}
@@ -100,7 +102,5 @@ const Animaker = ({ language }: Props) => {
   )
 }
 
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}
+export const getStaticProps = getStaticPropsLanguage
 export default Animaker

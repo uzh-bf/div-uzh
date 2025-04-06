@@ -4,6 +4,7 @@ import ContentBlock from '../components/content/ContentBlock'
 import ContentRow from '../components/content/ContentRow'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
+import { getStaticPropsLanguage } from '../lib/util'
 
 interface VisualizationsProps {
   language: string
@@ -158,17 +159,12 @@ const Visualizations = ({ language }: VisualizationsProps) => {
         tagEN={title}
         language={language}
       >
-        <Header
-          title={title}
-          subtitle={subtitle}
-          showBackButton="false"
-          language={language}
-        />
-        <div className="-mt-8">
+        <Header title={title} subtitle={subtitle} language={language} />
+        <div className="-mt-3">
           {blockContent.map((block) => (
             <ContentRow
               key={block.title}
-              description={''}
+              description=""
               content={
                 <ContentBlock
                   title={block.title}
@@ -188,7 +184,5 @@ const Visualizations = ({ language }: VisualizationsProps) => {
   )
 }
 
+export const getStaticProps = getStaticPropsLanguage
 export default Visualizations
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}

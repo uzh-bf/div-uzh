@@ -98,7 +98,7 @@ const Simplesite = ({
         <Header
           title={title}
           subtitle={subtitle}
-          showBackButton={showBackButton}
+          showBackButton={showBackButton === 'true'}
           language={language}
         />
         {textComponents}
@@ -112,6 +112,6 @@ const Simplesite = ({
   )
 }
 
-export const getStaticProps = Util.getStaticProps('simplesites', false)
+export const getStaticProps = Util.getStaticProps('simplesites')
 export const getStaticPaths = Util.getStaticPaths('simplesites')
 export default Simplesite

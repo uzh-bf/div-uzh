@@ -4,37 +4,21 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import pickColor from '../../lib/colorPicker'
+import { getStaticPropsLanguage } from '../../lib/util'
 
-interface Props {
-  language: string
-}
-const RMarkdown = ({ language }: Props) => {
-  let title = ''
-  let subtitle = ''
-  let descTitle = ''
-  let descContent = ''
-  let contentTitle = ''
-
-  if (language === 'en') {
-    title = 'Interactive animation with R-markdown'
-    subtitle = 'Animations for use in teaching and research'
-    descTitle = 'Description'
-    descContent =
-      'By using interactive animations, the Teaching Center aims to help students consolidate their understanding of complex models. Within concrete numerical examples, they can change individual input factors and thus better recognize the interrelationships.'
-    contentTitle = 'Example'
-  } else {
-    title = 'Interaktive Animation mit R-Markdown'
-    subtitle =
-      'Interaktive Animation für den Einsatz in der Lehre und Forschung'
-    descTitle = 'Beschreibung'
-    descContent =
-      'Durch den Einsatz von interaktiven Animationen will das Teaching Center den Studierenden helfen, das Verständnis von komplexen Modellen zu festigen. Innerhalb konkreter Zahlenbeispiele können die Lernenden einzelne Inputfaktoren verändern und die Zusammenhänge so besser erkennen.'
-    contentTitle = 'Beispiel'
-  }
-
-  const color = pickColor(title)
+const RMarkdown = ({ language }: { language: string }) => {
   const [contactOpen, setContactOpen] = useState(false)
+  const title = language === 'en' ? 'R-markdown' : 'R-Markdown'
+  const subtitle =
+    language === 'en'
+      ? 'Animations for use in teaching and research'
+      : 'Animationen für den Einsatz in der Lehre und Forschung'
+  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
+  const descContent =
+    language === 'en'
+      ? 'By using interactive animations, the Teaching Center aims to help students consolidate their understanding of complex models. Within concrete numerical examples, they can change individual input factors and thus better recognize the interrelationships.'
+      : 'Durch den Einsatz von interaktiven Animationen will das Teaching Center den Studierenden helfen, das Verständnis von komplexen Modellen zu festigen. Innerhalb konkreter Zahlenbeispiele können die Lernenden einzelne Inputfaktoren verändern und die Zusammenhänge so besser erkennen.'
+  const contentTitle = language === 'en' ? 'Example' : 'Beispiel'
 
   return (
     <>
@@ -50,46 +34,60 @@ const RMarkdown = ({ language }: Props) => {
         language={language}
       >
         <Header
+          showBackButton
           title={title}
           subtitle={subtitle}
-          showBackButton={'true'}
           language={language}
         />
+        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          color={color}
-          title={descTitle}
-          content={descContent}
-          key={'rmarkdownDesc'}
-        />
-        <TextBlock
-          color={color}
           title={contentTitle}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_1.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_1.png"
+                  alt="R Markdown visualization example 1"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_2.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_2.png"
+                  alt="R Markdown visualization example 2"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_3.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_3.png"
+                  alt="R Markdown visualization example 3"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_4.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_4.png"
+                  alt="R Markdown visualization example 4"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_5.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_5.png"
+                  alt="R Markdown visualization example 5"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_6.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_6.png"
+                  alt="R Markdown visualization example 6"
+                />
               </div>
               <div className="m-2 shadow-md">
-                <img src={'/assets/visualizations_rmarkdown_7.png'} />
+                <img
+                  src="/assets/visualizations_rmarkdown_7.png"
+                  alt="R Markdown visualization example 7"
+                />
               </div>
             </div>
           }
-          key={'rmarkdownScreenshots'}
         />
         <ContactPopup
           open={contactOpen}
@@ -101,7 +99,5 @@ const RMarkdown = ({ language }: Props) => {
   )
 }
 
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}
+export const getStaticProps = getStaticPropsLanguage
 export default RMarkdown

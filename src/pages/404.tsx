@@ -40,9 +40,9 @@ function error404() {
         language={lang}
       >
         <Header
+          showBackButton
           title={title}
           subtitle={subtitle}
-          showBackButton="true"
           language={lang}
         />
       </DefaultLayout>

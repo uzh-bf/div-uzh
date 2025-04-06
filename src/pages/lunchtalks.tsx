@@ -53,5 +53,5 @@ const Lunchtalks = ({
   )
 }
 
-export const getStaticProps = Util.getStaticPropsFolders(['blogposts'], false)
+export const getStaticProps = Util.getStaticPropsFolders(['blogposts'])
 export default Lunchtalks

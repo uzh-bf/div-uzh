@@ -4,36 +4,21 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import pickColor from '../../lib/colorPicker'
+import { getStaticPropsLanguage } from '../../lib/util'
 
-interface Props {
-  language: string
-}
-const H5PAnimations = ({ language }: Props) => {
-  let title = ''
-  let subtitle = ''
-  let descTitle = ''
-  let descContent = ''
-  let contentTitle = ''
-
-  if (language === 'en') {
-    title = 'Interactive animation with H5P'
-    subtitle = 'Animations for use in teaching and research'
-    descTitle = 'Description'
-    descContent =
-      'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content.'
-    contentTitle = 'Example'
-  } else {
-    title = 'Interaktive Animation mit H5P'
-    subtitle = 'Animationen für den Einsatz in der Lehre und Forschung'
-    descTitle = 'Beschreibung'
-    descContent =
-      'Das Tea­ching Cen­ter entwickelte interaktive Dateien, in denen die Studenten das Gelernte anwenden konnten. Die H5P Animationen dienen somit der Anwendung und der Vertierfung der Lerninhalte.'
-    contentTitle = 'Beispiel'
-  }
-
-  const color = pickColor(title)
+function H5PAnimations({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
+  const title = language === 'en' ? 'H5P Animations' : 'H5P Animationen'
+  const subtitle =
+    language === 'en'
+      ? 'Animations for use in teaching and research'
+      : 'Animationen für den Einsatz in der Lehre und Forschung'
+  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
+  const descContent =
+    language === 'en'
+      ? 'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content.'
+      : 'Das Teaching Center entwickelte interaktive Dateien, in denen die Studenten das Gelernte anwenden konnten. Die H5P Animationen dienen somit der Anwendung und der Vertiefung der Lerninhalte.'
+  const contentTitle = language === 'en' ? 'Example' : 'Beispiel'
 
   return (
     <>
@@ -49,19 +34,13 @@ const H5PAnimations = ({ language }: Props) => {
         language={language}
       >
         <Header
+          showBackButton
           title={title}
           subtitle={subtitle}
-          showBackButton={'true'}
           language={language}
         />
+        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          color={color}
-          title={descTitle}
-          content={descContent}
-          key={'h5pDesc'}
-        />
-        <TextBlock
-          color={color}
           title={contentTitle}
           content={
             <div style={{ position: 'relative', paddingBottom: '56.25%' }}>
@@ -78,14 +57,10 @@ const H5PAnimations = ({ language }: Props) => {
                 allowFullScreen={false}
                 scrolling="no"
                 title="CF1 - Investitionsarten"
-              ></iframe>
-              <script
-                src="https://ebook01.bf.uzh.ch/h5px/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js"
-                charSet="UTF-8"
-              ></script>
+              />
+              <script src="https://ebook01.bf.uzh.ch/h5px/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" />
             </div>
           }
-          key={'h5pDemoIframe'}
         />
         <ContactPopup
           open={contactOpen}
@@ -97,7 +72,5 @@ const H5PAnimations = ({ language }: Props) => {
   )
 }
 
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}
+export const getStaticProps = getStaticPropsLanguage
 export default H5PAnimations

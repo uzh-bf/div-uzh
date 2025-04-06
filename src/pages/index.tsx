@@ -45,14 +45,11 @@ export default function Home({
   )
 }
 
-export const getStaticProps = Util.getStaticPropsFolders(
-  [
-    'mediafiltercategories',
-    'mediafilter',
-    'toolfiltercategories',
-    'toolfilter',
-    'mediapages',
-    'toolpages',
-  ],
-  false
-)
+export const getStaticProps = Util.getStaticPropsFolders([
+  'mediafiltercategories',
+  'mediafilter',
+  'toolfiltercategories',
+  'toolfilter',
+  'mediapages',
+  'toolpages',
+])

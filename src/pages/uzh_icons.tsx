@@ -4,6 +4,7 @@ import React from 'react'
 import DefaultLayout, { theme } from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import IconsView from '../components/icons/IconsView'
+import { getStaticPropsLanguage } from '../lib/util'
 
 interface UZHIconsProps {
   language: string
@@ -34,12 +35,7 @@ const UZH_Icons = ({ language }: UZHIconsProps) => {
         language={language}
       >
         <ThemeProvider theme={theme}>
-          <Header
-            title={title}
-            subtitle={subtitle}
-            showBackButton="false"
-            language={language}
-          />
+          <Header title={title} subtitle={subtitle} language={language} />
           <IconsView language={language} />
         </ThemeProvider>
       </DefaultLayout>
@@ -47,7 +43,5 @@ const UZH_Icons = ({ language }: UZHIconsProps) => {
   )
 }
 
+export const getStaticProps = getStaticPropsLanguage
 export default UZH_Icons
-export const getStaticProps = () => {
-  return { props: { language: 'de' } }
-}
