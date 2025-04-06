@@ -2,7 +2,7 @@ import { Grid } from '@material-ui/core'
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
 import React from 'react'
 import { Blogpost } from '../../lib/types'
-import { theme } from '../DefaultLayout'
+import useTheme from '../../lib/useTheme'
 import LunchtalkVideoLink from './LunchtalkVideoLink'
 
 function LunchtalkContent({
@@ -16,7 +16,8 @@ function LunchtalkContent({
   color: string
   language: string
 }) {
-  const components = {}
+  const theme = useTheme()
+
   return (
     <Grid container spacing={3}>
       <Grid item xs={12} sm={6} md={5} lg={5}>
@@ -37,7 +38,7 @@ function LunchtalkContent({
         className="flex flex-col items-start"
       >
         <div style={theme.typography.body1}>
-          <MDXRemote {...source} components={components} />
+          <MDXRemote {...source} />
         </div>
         <div className="md:self-end">
           <LunchtalkVideoLink

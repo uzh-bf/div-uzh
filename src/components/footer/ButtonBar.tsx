@@ -1,18 +1,14 @@
 import { Box, Grid, Grow } from '@material-ui/core'
 import { ThemeProvider } from '@material-ui/core/styles'
 import React, { useEffect, useState } from 'react'
-import { theme } from '../DefaultLayout'
+import useTheme from '../../lib/useTheme'
 import ContactButton from '../feedback/ContactButton'
 import ScrollToTopComponent from '../scroll/ScrollToTop'
 
-interface ButtonBarProps {
-  language: string
-}
-const ButtonBar = ({ language }: ButtonBarProps) => {
+function ButtonBar({ language }: { language: string }) {
+  const theme = useTheme()
   const [visible, setVisible] = useState(false)
-  const toggleVisibility = () => {
-    window.pageYOffset > 300 ? setVisible(true) : setVisible(false)
-  }
+  const toggleVisibility = () => setVisible(window.pageYOffset > 300)
 
   useEffect(() => {
     document.addEventListener('scroll', () => toggleVisibility())
@@ -21,7 +17,7 @@ const ButtonBar = ({ language }: ButtonBarProps) => {
 
   if (visible) {
     return (
-      <Grow in={true} mountOnEnter unmountOnExit>
+      <Grow in mountOnEnter unmountOnExit>
         <Box
           style={{
             position: 'fixed',
@@ -45,9 +41,9 @@ const ButtonBar = ({ language }: ButtonBarProps) => {
         </Box>
       </Grow>
     )
-  } else {
-    return <></>
   }
+
+  return <></>
 }
 
 export default ButtonBar

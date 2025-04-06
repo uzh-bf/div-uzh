@@ -3,12 +3,12 @@ import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
 import React, { useState } from 'react'
 import 'react-medium-image-zoom/dist/styles.css'
 import pickColor from '../../lib/colorPicker'
+import useTheme from '../../lib/useTheme'
 import ImageZoom from '../content/ImageZoom'
-import { theme } from '../DefaultLayout'
 import Share from '../social/Share'
 import ContentCustomLink from './ContentCustomLink'
 
-const Content = ({
+function Content({
   source,
   content,
   language,
@@ -21,14 +21,11 @@ const Content = ({
     link: string
   }
   language: string
-}) => {
+}) {
+  const theme = useTheme()
   const [imageModalOpen, setImageModalOpen] = useState(false)
-  let linkText: string
-  if (language === 'en') {
-    linkText = 'Link to the Website'
-  } else {
-    linkText = 'Link zur Website'
-  }
+  const linkText =
+    language === 'en' ? 'Link to the Website' : 'Link zur Website'
 
   return (
     <Box

@@ -18,12 +18,11 @@ export default function Home({
   return (
     <div>
       <Head>
-        {/* // TODO: internationalize */}
         <title>Digitale Visualisierung</title>
         <meta charSet="utf-8" />
         <meta
           name="description"
-          content="Medien und Tools zum Thema 'Digitale Visualisierung'" // TODO: internationalize
+          content="Medien und Tools zum Thema 'Digitale Visualisierung'"
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>

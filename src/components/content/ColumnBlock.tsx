@@ -1,13 +1,15 @@
 import { Grid, Typography } from '@material-ui/core'
 import React from 'react'
 import ParsedText from '../../lib/mdxParser'
-import { theme } from '../DefaultLayout'
+import useTheme from '../../lib/useTheme'
 
 interface BlockContentProps {
   content: any
   color: string
 }
 const ColumnBlock = ({ content, color }: BlockContentProps) => {
+  const theme = useTheme()
+
   let output = []
   output.push(
     <Grid item key={content.title}>

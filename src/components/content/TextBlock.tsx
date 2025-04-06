@@ -1,6 +1,6 @@
 import { Typography } from '@material-ui/core'
 import React from 'react'
-import { theme } from '../DefaultLayout'
+import useTheme from '../../lib/useTheme'
 import ContentRow from './ContentRow'
 
 function TextBlock({
@@ -10,6 +10,8 @@ function TextBlock({
   title: string
   content: React.ReactNode
 }) {
+  const theme = useTheme()
+
   return (
     <ContentRow
       description={

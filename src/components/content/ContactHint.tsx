@@ -1,6 +1,6 @@
 import { Typography } from '@material-ui/core'
 import React from 'react'
-import { theme } from '../DefaultLayout'
+import useTheme from '../../lib/useTheme'
 import ContentRow from './ContentRow'
 
 interface ContactHintProps {
@@ -9,48 +9,39 @@ interface ContactHintProps {
   language: string
 }
 const ContactHint = ({ setContactOpen, color, language }: ContactHintProps) => {
-  let contactHintContent: any
-  if (language === 'en') {
-    contactHintContent = (
-      <div style={theme.typography.body1}>
-        <b>Questions or suggestions?</b> Contact us{' '}
-        <Typography
-          style={{
-            color: color,
-            textDecoration: 'none',
-            display: 'inline-block',
-            cursor: 'pointer',
-            fontSize: 14,
-          }}
-          onClick={() => setContactOpen(true)}
-        >
-          here
-        </Typography>
-        .
-      </div>
-    )
-  } else {
-    contactHintContent = (
-      <div style={theme.typography.body1}>
-        <b>Fragen oder Anregungen?</b> Kontaktiere uns{' '}
-        <Typography
-          style={{
-            color: color,
-            textDecoration: 'none',
-            display: 'inline-block',
-            cursor: 'pointer',
-            fontSize: 14,
-          }}
-          onClick={() => setContactOpen(true)}
-        >
-          hier
-        </Typography>
-        .
-      </div>
-    )
-  }
+  const theme = useTheme()
 
-  return <ContentRow description={''} content={contactHintContent} />
+  return (
+    <ContentRow
+      description=""
+      content={
+        <div style={theme.typography.body1}>
+          {language === 'en' ? (
+            <>
+              <b>Questions or suggestions?</b> Contact us{' '}
+            </>
+          ) : (
+            <>
+              <b>Fragen oder Anregungen?</b> Kontaktiere uns{' '}
+            </>
+          )}
+          <Typography
+            style={{
+              color,
+              textDecoration: 'none',
+              display: 'inline-block',
+              cursor: 'pointer',
+              fontSize: 14,
+            }}
+            onClick={() => setContactOpen(true)}
+          >
+            {language === 'en' ? 'here' : 'hier'}
+          </Typography>
+          .
+        </div>
+      }
+    />
+  )
 }
 
 export default ContactHint
