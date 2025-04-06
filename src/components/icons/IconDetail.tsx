@@ -1,11 +1,16 @@
 import Box from '@material-ui/core/Box'
 import Grid from '@material-ui/core/Grid'
 import React, { useState } from 'react'
-import IconSettings from './IconSettings'
+import { IconBundleObject } from './collection/useIcons'
+import IconSettings, { iconId } from './IconSettings'
 
-export const iconId = 'open_icon'
-
-function IconDetail({ icon, language }: { icon: any; language: string }) {
+function IconDetail({
+  icon,
+  language,
+}: {
+  icon: IconBundleObject
+  language: string
+}) {
   const [size, setSize] = useState(256)
   const [format, setFormat] = useState('PNG')
   const [color, setColor] = useState('#000000')
@@ -44,11 +49,11 @@ function IconDetail({ icon, language }: { icon: any; language: string }) {
         <IconSettings
           name={iconName}
           color={color}
-          setColor={(color: string) => setColor(color)}
+          setColor={(newColor: string) => setColor(newColor)}
           format={format}
-          setFormat={(format: string) => setFormat(format)}
+          setFormat={(newFormat: string) => setFormat(newFormat)}
           size={size}
-          setSize={(size: number) => setSize(size)}
+          setSize={(newSize: number) => setSize(newSize)}
           language={language}
         />
       </Grid>

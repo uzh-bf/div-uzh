@@ -2,6 +2,7 @@ import Dialog from '@material-ui/core/Dialog'
 import DialogContent from '@material-ui/core/DialogContent'
 import React from 'react'
 import DialogTitle from '../feedback/CustomDialogHeader'
+import { IconBundleObject } from './collection/useIcons'
 import IconDetail from './IconDetail'
 
 function IconDialog({
@@ -11,8 +12,8 @@ function IconDialog({
   language,
 }: {
   open: boolean
-  onClose: any
-  icon: any
+  onClose: () => void
+  icon: IconBundleObject
   language: string
 }) {
   return (

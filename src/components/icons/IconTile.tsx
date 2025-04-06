@@ -1,9 +1,16 @@
 import Box from '@material-ui/core/Box'
 import Button from '@material-ui/core/Button'
 import React, { useState } from 'react'
+import { IconBundleObject } from './collection/useIcons'
 import IconDialog from './IconDialog'
 
-function IconTile({ icon, language }: { icon: any; language: string }) {
+function IconTile({
+  icon,
+  language,
+}: {
+  icon: IconBundleObject
+  language: string
+}) {
   const [open, setOpen] = useState(false)
 
   return (

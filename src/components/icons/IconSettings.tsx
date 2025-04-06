@@ -3,22 +3,13 @@ import MenuItem from '@material-ui/core/MenuItem'
 import TextField from '@material-ui/core/TextField'
 import React from 'react'
 import IconColor from './IconColor'
-import DownloadButton from './IconDownload'
+import IconDownload from './IconDownload'
 
 export const formats = ['PNG', 'SVG']
 export const sizes = [16, 24, 32, 64, 128, 256, 512, 1024]
+export const iconId = 'open_icon'
 
-interface IconSettingsProps {
-  name: string
-  color: string
-  setColor: any
-  format: string
-  setFormat: any
-  size: number
-  setSize: any
-  language: string
-}
-const IconSettings = ({
+function IconSettings({
   name,
   color,
   setColor,
@@ -27,20 +18,19 @@ const IconSettings = ({
   size,
   setSize,
   language,
-}: IconSettingsProps) => {
-  let colorText = ''
-  let formatText = ''
-  let sizeText = ''
-
-  if (language === 'en') {
-    colorText = 'Color'
-    formatText = 'Format'
-    sizeText = 'Size'
-  } else {
-    colorText = 'Farbe'
-    formatText = 'Format'
-    sizeText = 'Grösse'
-  }
+}: {
+  name: string
+  color: string
+  setColor: (newColor: string) => void
+  format: string
+  setFormat: (newFormat: string) => void
+  size: number
+  setSize: (newSize: number) => void
+  language: string
+}) {
+  const colorText = language === 'en' ? 'Color' : 'Farbe'
+  const formatText = language === 'en' ? 'Format' : 'Format'
+  const sizeText = language === 'en' ? 'Size' : 'Grösse'
 
   return (
     <Grid container spacing={1}>
@@ -56,7 +46,7 @@ const IconSettings = ({
         />
       </Grid>
       <Grid item xs={12}>
-        <IconColor color={color} setColor={setColor} />
+        <IconColor setColor={setColor} />
       </Grid>
       <Grid item xs={12}>
         <TextField
@@ -86,17 +76,17 @@ const IconSettings = ({
           margin="dense"
           label={sizeText}
           value={size}
-          onChange={(event) => setSize(event.target.value)}
+          onChange={(event) => setSize(parseInt(event.target.value, 10))}
         >
           {sizes.map((option) => (
             <MenuItem key={option} value={option}>
-              {option + 'px'}
+              {`${option}px`}
             </MenuItem>
           ))}
         </TextField>
       </Grid>
       <Grid item xs={12}>
-        <DownloadButton name={name} color={color} format={format} size={size} />
+        <IconDownload iconId={iconId} name={name} format={format} size={size} />
       </Grid>
     </Grid>
   )

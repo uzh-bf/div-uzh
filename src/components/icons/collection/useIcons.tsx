@@ -58,7 +58,7 @@ import {
   WifiIcon,
 } from './iconCollection'
 
-interface IconBundleObject {
+export interface IconBundleObject {
   name: string
   nameEN: string
   icon: (color?: string, id?: string) => JSX.Element

@@ -3,10 +3,7 @@ import ElementContentRow from '../content/ElementContentRow'
 import TextContentRow from '../content/TextContentRow'
 import IconsGrid from './IconsGrid'
 
-interface IconsViewProps {
-  language: string
-}
-const IconsView = ({ language }: IconsViewProps) => {
+function IconsView({ language }: { language: string }) {
   let description: any
   let iconGridText = ''
 

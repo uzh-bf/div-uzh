@@ -16,25 +16,7 @@ const colors = [
   '#000000',
 ]
 
-//white gets a special border so it can be seen
-const getStyleByColor = (color: string) => {
-  return color === '#FFFFFF'
-    ? {
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        bottom: 0,
-        right: 0,
-        border: '1px solid #A9A9A9',
-      }
-    : { position: 'absolute', top: 0, left: 0, bottom: 0, right: 0 }
-}
-
-interface IconColorProps {
-  color: string
-  setColor: any
-}
-const IconColor = ({ color, setColor }: IconColorProps) => {
+function IconColor({ setColor }: { setColor: (newColor: string) => void }) {
   return (
     <Grid container spacing={1}>
       {colors.map((color) => (
@@ -49,8 +31,26 @@ const IconColor = ({ color, setColor }: IconColorProps) => {
             }}
           >
             <Box
-              /* @ts-ignore */ bgcolor={color}
-              style={getStyleByColor(color)}
+              bgcolor={color}
+              // white gets a special border so it can be seen
+              style={
+                color === '#FFFFFF'
+                  ? {
+                      position: 'absolute',
+                      top: 0,
+                      left: 0,
+                      bottom: 0,
+                      right: 0,
+                      border: '1px solid #A9A9A9',
+                    }
+                  : {
+                      position: 'absolute',
+                      top: 0,
+                      left: 0,
+                      bottom: 0,
+                      right: 0,
+                    }
+              }
             />
           </CardActionArea>
         </Grid>
