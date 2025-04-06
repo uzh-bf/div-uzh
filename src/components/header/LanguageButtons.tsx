@@ -19,7 +19,7 @@ const LanguageButtons = ({
   if (!isMobile) {
     return (
       <>
-        <Link href={link}>
+        <Link href={link} passHref>
           <Box marginLeft="20px" key={link}>
             <MenuItem>
               <Typography
@@ -50,38 +50,38 @@ const LanguageButtons = ({
         </Link>
       </>
     )
-  } else {
-    return (
-      <Link href={link}>
-        <Box key={link}>
-          <MenuItem>
-            <Typography
-              className="mb-4 text-black"
-              style={{
-                boxShadow: window.location.pathname.includes('/de')
-                  ? '0px 1px 0 0 black'
-                  : '',
-              }}
-            >
-              DE{' '}
-            </Typography>
-            <Typography className="text-black"> / </Typography>
-            <Typography
-              className="text-black"
-              style={{
-                boxShadow: window.location.pathname.includes('/en')
-                  ? '0px 1px 0 0 black'
-                  : '',
-              }}
-            >
-              {' '}
-              EN
-            </Typography>
-          </MenuItem>
-        </Box>
-      </Link>
-    )
   }
+
+  return (
+    <Link href={link} passHref>
+      <Box key={link}>
+        <MenuItem>
+          <Typography
+            className="mb-4 text-black"
+            style={{
+              boxShadow: window.location.pathname.includes('/de')
+                ? '0px 1px 0 0 black'
+                : '',
+            }}
+          >
+            DE{' '}
+          </Typography>
+          <Typography className="text-black"> / </Typography>
+          <Typography
+            className="text-black"
+            style={{
+              boxShadow: window.location.pathname.includes('/en')
+                ? '0px 1px 0 0 black'
+                : '',
+            }}
+          >
+            {' '}
+            EN
+          </Typography>
+        </MenuItem>
+      </Box>
+    </Link>
+  )
 }
 
 export default LanguageButtons

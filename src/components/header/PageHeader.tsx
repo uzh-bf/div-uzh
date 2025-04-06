@@ -1,42 +1,25 @@
 import { Box, Chip, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
-import { useMobileSizeCheck } from '../../hooks/MobileSizeHook'
 import PageMenu from './Menu'
 
-// Simple Header of the page with a title, subtitle and the language buttons
-interface HeaderProps {
-  tag: string
-  language: string
-  linkDE: string
-  linkEN: string
-  regexDE: RegExp
-  regexEN: RegExp
-}
 const Header = ({
   tag,
   language,
   linkDE,
   linkEN,
-  regexDE,
-  regexEN,
-}: HeaderProps) => {
-  let title: string
-  let subtitle: string
-  let regex = new RegExp('')
-
-  if (language === 'en') {
-    title = 'Digital Visualization'
-    subtitle = 'Tools and media for teaching'
-    regex = regexEN
-  } else {
-    title = 'Digitale Visualisierung'
-    subtitle = 'Werkzeuge und Medien für die Lehre'
-    regex = regexDE
-  }
-
-  // TODO: replace mobile size check with css solution (and remove hook once not used anymore)
-  const isMobile = useMobileSizeCheck()
+}: {
+  tag: string
+  language: string
+  linkDE: string
+  linkEN: string
+}) => {
+  const title =
+    language === 'en' ? 'Digital Visualization' : 'Digitale Visualisierung'
+  const subtitle =
+    language === 'en'
+      ? 'Tools and media for teaching'
+      : 'Werkzeuge und Medien für die Lehre'
 
   return (
     <>
@@ -49,22 +32,13 @@ const Header = ({
             color="primary"
           />
           <Box flexGrow={1} />
-          <PageMenu
-            language={language}
-            isMobile={isMobile}
-            linkDE={linkDE}
-            linkEN={linkEN}
-            regexDE={regexDE}
-            regexEN={regexEN}
-          />
+          <PageMenu language={language} linkDE={linkDE} linkEN={linkEN} />
         </Box>
         <Box display="flex">
-          <Link href="/">
-            <a style={{ textDecoration: 'none' }}>
-              <Typography variant="h1" color="primary">
-                {title}
-              </Typography>
-            </a>
+          <Link href="/" passHref>
+            <Typography variant="h1" color="primary">
+              {title}
+            </Typography>
           </Link>
           <Box flexGrow={1} />
         </Box>
