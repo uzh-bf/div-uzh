@@ -5,11 +5,43 @@ import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import * as Util from '../lib/util'
 
+interface PostsProps {
+  posts: any[]
+  frontMatter: any
+  source: any
+  language: string
+}
+export const Posts = ({ posts, frontMatter, source, language }: PostsProps) => {
+  const blogpostArr = new Array(2 * posts.length)
+  let order = [] // order array saves the position index of a post i at order[i]
+
+  for (let k = 0; k < posts.length; k++) {
+    if (frontMatter[k].order != undefined) {
+      order[k] = frontMatter[k].order
+    } else {
+      order[k] = posts.length + k
+    }
+  }
+
+  for (let i = 0; i < posts.length; i++) {
+    blogpostArr.splice(
+      order[i],
+      1,
+      <Blogpost
+        frontMatter={frontMatter[i]}
+        source={source[i]}
+        key={i}
+        language={language}
+      />
+    )
+  }
+  return <div>{blogpostArr}</div>
+}
+
 interface Props {
   filenames: any
   sourceArr: any
   frontMatterArr: any
-  fileMissingArr: boolean[][]
   language: string
 }
 
@@ -19,13 +51,11 @@ const Lunchtalks = ({
   filenames,
   sourceArr,
   frontMatterArr,
-  fileMissingArr,
   language,
 }: Props) => {
   const frontMatter = frontMatterArr[0]
   const source = sourceArr[0]
   const slugnames = filenames[0]
-  const fileMissing = fileMissingArr[0]
   const title = 'Lunchtalks'
   let subtitle = ''
 
@@ -55,54 +85,11 @@ const Lunchtalks = ({
           posts={slugnames}
           frontMatter={frontMatter}
           source={source}
-          fileMissing={fileMissing}
           language={language}
         />
       </DefaultLayout>
     </>
   )
-}
-
-interface PostsProps {
-  posts: any[]
-  frontMatter: any
-  source: any
-  fileMissing: boolean[]
-  language: string
-}
-export const Posts = ({
-  posts,
-  frontMatter,
-  source,
-  fileMissing,
-  language,
-}: PostsProps) => {
-  const blogpostArr = new Array(2 * posts.length)
-  let order = [] // order array saves the position index of a post i at order[i]
-
-  for (let k = 0; k < posts.length; k++) {
-    if (frontMatter[k].order != undefined) {
-      order[k] = frontMatter[k].order
-    } else {
-      order[k] = posts.length + k
-    }
-  }
-
-  for (let i = 0; i < posts.length; i++) {
-    if (fileMissing[i] == false) {
-      blogpostArr.splice(
-        order[i],
-        1,
-        <Blogpost
-          frontMatter={frontMatter[i]}
-          source={source[i]}
-          key={i}
-          language={language}
-        />
-      )
-    }
-  }
-  return <div>{blogpostArr}</div>
 }
 
 export const getStaticProps = Util.getStaticPropsFolders(['blogposts'], false)

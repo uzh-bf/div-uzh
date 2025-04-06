@@ -1,14 +1,49 @@
 import fs from 'fs'
 import matter from 'gray-matter'
+import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import { serialize } from 'next-mdx-remote/serialize'
 import path from 'path'
+import {
+  Blogpost,
+  MediaFilter,
+  MediaFilterCategory,
+  MediaPage,
+  SimpleSite,
+  ToolFilter,
+  ToolFilterCategory,
+  ToolPage,
+} from './types'
 
 const DEFAULT_LANG = 'de'
 
-export function getStaticProps(dir_name: string, multipleLanguages: boolean) {
+export function getStaticProps(
+  dir_name:
+    | 'blogposts'
+    | 'simplesites'
+    | 'mediafiltercategories'
+    | 'mediafilter'
+    | 'toolfiltercategories'
+    | 'toolfilter'
+    | 'mediapages'
+    | 'toolpages',
+  multipleLanguages: boolean
+): ({ params }: { params: Record<string, string> }) => Promise<{
+  props: {
+    source: MDXRemoteSerializeResult
+    language: string
+    blogpost?: Blogpost
+    simplesite?: SimpleSite
+    mediafiltercategory?: MediaFilterCategory
+    mediafilter?: MediaFilter
+    toolfiltercategory?: ToolFilterCategory
+    toolfilter?: ToolFilter
+    mediapage?: MediaPage
+    toolpage?: ToolPage
+  }
+}> {
   return async ({ params }: { params: Record<string, string> }) => {
     let language = ''
-    if (multipleLanguages == false) {
+    if (multipleLanguages === false) {
       language = DEFAULT_LANG
     } else {
       language = params.lang
@@ -23,8 +58,80 @@ export function getStaticProps(dir_name: string, multipleLanguages: boolean) {
     const source = fs.readFileSync(mdxPath)
     const { content, data } = matter(source)
     const mdxSource = await serialize(content)
+
+    if (dir_name === 'blogposts') {
+      const blogpost = data as Blogpost
+      return {
+        props: { source: mdxSource, blogpost, language },
+      }
+    }
+
+    if (dir_name === 'simplesites') {
+      const simplesite = data as SimpleSite
+      return {
+        props: { source: mdxSource, simplesite, language },
+      }
+    }
+
+    if (dir_name === 'mediafiltercategories') {
+      const mediafiltercategory = data as MediaFilterCategory
+      return {
+        props: {
+          source: mdxSource,
+          mediafiltercategory,
+          language,
+        },
+      }
+    }
+
+    if (dir_name === 'mediafilter') {
+      const mediafilter = data as MediaFilter
+      return {
+        props: { source: mdxSource, mediafilter, language },
+      }
+    }
+
+    if (dir_name === 'toolfiltercategories') {
+      const toolfiltercategory = data as ToolFilterCategory
+      return {
+        props: {
+          source: mdxSource,
+          toolfiltercategory,
+          language,
+        },
+      }
+    }
+
+    if (dir_name === 'toolfilter') {
+      const toolfilter = data as ToolFilter
+      return {
+        props: { source: mdxSource, toolfilter, language },
+      }
+    }
+
+    if (dir_name === 'mediapages') {
+      const mediapage = data as MediaPage
+      return {
+        props: { source: mdxSource, mediapage, language },
+      }
+    }
+
+    if (dir_name === 'toolpages') {
+      const toolpage = data as ToolPage
+      return {
+        props: { source: mdxSource, toolpage, language },
+      }
+    }
+
+    if (dir_name === 'simplesites') {
+      const simplesite = data as SimpleSite
+      return {
+        props: { source: mdxSource, simplesite, language },
+      }
+    }
+
     return {
-      props: { source: mdxSource, frontMatter: data, language: language },
+      props: { source: mdxSource, language },
     }
   }
 }
@@ -52,7 +159,6 @@ export function getStaticPropsFolders(
     let mdxSources = new Array()
     let dataHandles = new Array()
     let fileSlugs = new Array()
-    let fileMissingArr = new Array()
 
     let language: string
     if (multipleLanguages == true) {
@@ -117,7 +223,13 @@ export function getStaticPropsFolders(
         let temp2 = await serialize(content)
         mdxSources[k].push(temp2)
       }
-      fileMissingArr.push(fileMissing)
+
+      // throw error if no file was found
+      if (fileMissing.some((e) => e === true)) {
+        throw new Error(
+          `Some of the files in the folder ${folders[k]} are missing. Please check the file names and the language suffixes.`
+        )
+      }
     }
 
     return {
@@ -125,8 +237,7 @@ export function getStaticPropsFolders(
         sourceArr: mdxSources,
         frontMatterArr: dataHandles,
         filenames: fileSlugs,
-        fileMissingArr: fileMissingArr,
-        language: language,
+        language,
       },
     }
   }

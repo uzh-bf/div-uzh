@@ -52,7 +52,7 @@ const PageFooter = ({ language }: PageFooterProps) => {
     projectTitle = 'Das Projekt'
     structureTitle = 'Der Aufbau'
     projectDesc =
-      'Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für Banking und Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.'
+      'Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.'
     linkNames = [
       'Werkzeugkasten',
       'Icons',

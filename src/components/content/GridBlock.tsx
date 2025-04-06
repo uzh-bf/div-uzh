@@ -1,24 +1,24 @@
 import { Typography } from '@material-ui/core'
 import React from 'react'
+import { GridBlocksSimpleSite } from '../../lib/types'
 import ContentRow from './ContentRow'
 import GridContent from './GridContent'
 
-interface BlockProps {
+function GridBlock({
+  color,
+  gridBlock,
+}: {
   color: string
-  index: number
-  frontMatter: any
-}
-const GridBlock = ({ color, index, frontMatter }: BlockProps) => {
+  gridBlock: GridBlocksSimpleSite
+}) {
   return (
     <ContentRow
       desc={
         <Typography variant="body1">
-          <b>{frontMatter.gridBlocks[index].title}</b>
+          <b>{gridBlock.title}</b>
         </Typography>
       }
-      content={
-        <GridContent color={color} content={frontMatter.gridBlocks[index]} />
-      }
+      content={<GridContent color={color} content={gridBlock} />}
     />
   )
 }
