@@ -39,7 +39,9 @@ function MediaPage({
           language={language}
         />
         <ContentRow
-          desc={<KeyDataMedia mediapage={mediapage} language={language} />}
+          description={
+            <KeyDataMedia mediapage={mediapage} language={language} />
+          }
           content={
             <Content
               source={source}

@@ -12,7 +12,7 @@ function TextBlock({
 }) {
   return (
     <ContentRow
-      desc={
+      description={
         <Typography variant="body1">
           <b>{title}</b>
         </Typography>

@@ -1,71 +1,30 @@
+import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
 import React from 'react'
-import Blogpost from '../components/blog/blogpost'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
+import Lunchtalk from '../components/lunchtalks/Lunchtalk'
+import { Blogpost as BlogpostType } from '../lib/types'
 import * as Util from '../lib/util'
 
-interface PostsProps {
-  posts: any[]
-  frontMatter: any
-  source: any
-  language: string
-}
-export const Posts = ({ posts, frontMatter, source, language }: PostsProps) => {
-  const blogpostArr = new Array(2 * posts.length)
-  let order = [] // order array saves the position index of a post i at order[i]
-
-  for (let k = 0; k < posts.length; k += 1) {
-    if (typeof frontMatter[k].order !== 'undefined') {
-      order[k] = frontMatter[k].order
-    } else {
-      order[k] = posts.length + k
-    }
-  }
-
-  for (let i = 0; i < posts.length; i += 1) {
-    blogpostArr.splice(
-      order[i],
-      1,
-      <Blogpost
-        frontMatter={frontMatter[i]}
-        source={source[i]}
-        key={i}
-        language={language}
-      />
-    )
-  }
-  return <div>{blogpostArr}</div>
-}
-
-interface Props {
-  filenames: any
-  sourceArr: any
-  frontMatterArr: any
-  language: string
-}
-
-export const DEFAULT_LANG = 'de'
-
 const Lunchtalks = ({
-  filenames,
-  sourceArr,
-  frontMatterArr,
+  blogposts = [],
   language,
-}: Props) => {
-  const frontMatter = frontMatterArr[0]
-  const source = sourceArr[0]
-  const slugnames = filenames[0]
+}: {
+  blogposts?: { source: MDXRemoteSerializeResult; blogpost: BlogpostType }[]
+  language: string
+}) => {
   const title = 'Lunchtalks'
-  let subtitle = ''
+  const subtitle =
+    language === 'en'
+      ? 'Recordings of the lunchtalks on the topic of digital visualization in October 2019'
+      : 'Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019'
 
-  if (language === 'en') {
-    subtitle =
-      'Recordings of the lunchtalks on the topic of digital visualization in October 2019'
-  } else {
-    subtitle =
-      'Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019'
-  }
+  const orderedBlogposts = blogposts.sort((a, b) => {
+    const orderA = a.blogpost.order || 0
+    const orderB = b.blogpost.order || 0
+    return orderA - orderB
+  })
 
   return (
     <>
@@ -81,12 +40,14 @@ const Lunchtalks = ({
         language={language}
       >
         <Header title="Lunchtalks" subtitle={subtitle} language={language} />
-        <Posts
-          posts={slugnames}
-          frontMatter={frontMatter}
-          source={source}
-          language={language}
-        />
+        {orderedBlogposts.map((post) => (
+          <Lunchtalk
+            key={`lunchtalk-${post.blogpost.slug}`}
+            source={post.source}
+            talk={post.blogpost}
+            language={language}
+          />
+        ))}
       </DefaultLayout>
     </>
   )

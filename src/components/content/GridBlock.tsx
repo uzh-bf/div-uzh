@@ -13,7 +13,7 @@ function GridBlock({
 }) {
   return (
     <ContentRow
-      desc={
+      description={
         <Typography variant="body1">
           <b>{gridBlock.title}</b>
         </Typography>

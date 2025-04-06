@@ -12,5 +12,6 @@ module.exports = {
     ...eslint.rules,
     '@next/next/no-img-element': 'off',
     'react/jsx-props-no-spreading': 'off',
+    'react/require-default-props': 'off',
   },
 }

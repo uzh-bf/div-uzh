@@ -50,7 +50,7 @@ const ContactHint = ({ setContactOpen, color, language }: ContactHintProps) => {
     )
   }
 
-  return <ContentRow desc={''} content={contactHintContent} />
+  return <ContentRow description={''} content={contactHintContent} />
 }
 
 export default ContactHint

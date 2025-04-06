@@ -1,3 +1,5 @@
+/* eslint-disable no-await-in-loop */
+/* eslint-disable no-restricted-syntax */
 import fs from 'fs'
 import matter from 'gray-matter'
 import { MDXRemoteSerializeResult } from 'next-mdx-remote'
@@ -14,8 +16,9 @@ import {
   ToolPage,
 } from './types'
 
-const DEFAULT_LANG = 'de'
+export const DEFAULT_LANG = 'de'
 
+// function to get the static props for a single file
 export function getStaticProps(
   dir_name:
     | 'blogposts'
@@ -147,113 +150,150 @@ export function getStaticPaths(dir_name: string) {
   }
 }
 
-// function allows to get Props from different folders with nested arrays
-// sourceArr contains at index k (sourceArr[k]) an Array with all sources of files in folders[k]
-// frontMatterArr contains at index k (frontMatter[k]) an Array with all frontMatters of files in folders[k]
-// fileSlugs contains at index k (fileSlugs[k]) an Array with the Slugs of all files in folders[k]
+// return type for folder props querying
+type StaticPropsFolder = {
+  language: string
+  blogposts?: { source: MDXRemoteSerializeResult; blogpost: Blogpost }[]
+  simplesites?: { source: MDXRemoteSerializeResult; simplesite: SimpleSite }[]
+  mediafiltercategories?: {
+    source: MDXRemoteSerializeResult
+    mediafiltercategory: MediaFilterCategory
+  }[]
+  mediafilters?: {
+    source: MDXRemoteSerializeResult
+    mediafilter: MediaFilter
+  }[]
+  toolfiltercategories?: {
+    source: MDXRemoteSerializeResult
+    toolfiltercategory: ToolFilterCategory
+  }[]
+  toolfilters?: { source: MDXRemoteSerializeResult; toolfilter: ToolFilter }[]
+  mediapages?: { source: MDXRemoteSerializeResult; mediapage: MediaPage }[]
+  toolpages?: { source: MDXRemoteSerializeResult; toolpage: ToolPage }[]
+}
+
+// function to get the static props for the files in multipler folders at once
+// the structured output returns an array of objects for each folder
 export function getStaticPropsFolders(
-  folders: Array<string>,
-  multipleLanguages: boolean
-) {
+  folders: (
+    | 'blogposts'
+    | 'simplesites'
+    | 'mediafiltercategories'
+    | 'mediafilter'
+    | 'toolfiltercategories'
+    | 'toolfilter'
+    | 'mediapages'
+    | 'toolpages'
+  )[],
+  dynamicLanguage: boolean // boolean to determine if the language should be obtained from the URL params or not
+): ({ params }: { params: Record<string, string> }) => Promise<{
+  props: StaticPropsFolder
+}> {
   return async ({ params }: { params: Record<string, string> }) => {
-    let mdxSources = new Array()
-    let dataHandles = new Array()
-    let fileSlugs = new Array()
-
-    let language: string
-    if (multipleLanguages == true) {
-      language = params.lang
-    } else {
-      language = DEFAULT_LANG
+    const folderProps: StaticPropsFolder = {
+      language: dynamicLanguage ? params.lang : DEFAULT_LANG,
     }
-    for (let k = 0; k < folders.length; k++) {
-      let slugArr: string[]
-      slugArr = []
 
-      if (multipleLanguages == false) {
-        slugArr = fs
-          .readdirSync('content/' + folders[k])
-          .filter((item) => {
-            let copy = item
-            if (copy.split('.')[1] == DEFAULT_LANG) return true
-          })
-          .map((item) => item.split('.')[0])
-      } else {
-        slugArr = fs
-          .readdirSync('content/' + folders[k])
-          .filter((item) => {
-            let copy = item
-            if (copy.split('.')[1] == language) return true
-          })
-          .map((item) => item.split('.')[0])
-      }
-
-      fileSlugs.splice(k, 1, slugArr)
-      dataHandles[k] = new Array()
-      mdxSources[k] = new Array()
-      let fileMissing = []
-
-      for (let i = 0; i < slugArr.length; i++) {
-        let mdxPath = ''
-        if (multipleLanguages == true) {
-          mdxPath = path.join(
-            process.cwd(),
-            `content/${folders[k]}/${slugArr[i]}.${
-              language || DEFAULT_LANG
-            }.mdx`
-          )
-        } else {
-          mdxPath = path.join(
-            process.cwd(),
-            `content/${folders[k]}/${slugArr[i]}.${DEFAULT_LANG}.mdx`
-          )
-        }
-
-        let source: Buffer
-        try {
-          source = fs.readFileSync(mdxPath)
-          fileMissing.push(false)
-        } catch (e) {
-          source = Buffer.from('no data available')
-          fileMissing.push(true)
-        }
-
-        const { content, data } = matter(source)
-        dataHandles[k].push(data)
-        let temp2 = await serialize(content)
-        mdxSources[k].push(temp2)
-      }
-
-      // throw error if no file was found
-      if (fileMissing.some((e) => e === true)) {
+    for (const folder of folders) {
+      // check if the requested folder exists
+      if (!fs.existsSync(`content/${folder}`)) {
         throw new Error(
-          `Some of the files in the folder ${folders[k]} are missing. Please check the file names and the language suffixes.`
+          `The folder ${folder} does not exist. Please check the folder name.`
         )
+      }
+
+      // get all available files for this language from the folder
+      const fileSlugs = fs
+        .readdirSync(`content/${folder}`)
+        .filter((file) => {
+          const fileLanguage = file.split('.')[1]
+          return fileLanguage === folderProps.language
+        })
+        .map((item) => item.split('.')[0])
+
+      // iterate over all files and get the corresponding data
+      for (const slug of fileSlugs) {
+        const filePath = path.join(
+          process.cwd(),
+          `content/${folder}/${slug}.${folderProps.language}.mdx`
+        )
+
+        try {
+          const source = fs.readFileSync(filePath)
+          const { content, data } = matter(source)
+          const mdxSource = await serialize(content)
+
+          // add the data to the folderProps object
+          if (folder === 'blogposts') {
+            folderProps.blogposts = [
+              ...(folderProps.blogposts || []),
+              { source: mdxSource, blogpost: data as Blogpost },
+            ]
+          } else if (folder === 'simplesites') {
+            folderProps.simplesites = [
+              ...(folderProps.simplesites || []),
+              { source: mdxSource, simplesite: data as SimpleSite },
+            ]
+          } else if (folder === 'mediafiltercategories') {
+            folderProps.mediafiltercategories = [
+              ...(folderProps.mediafiltercategories || []),
+              {
+                source: mdxSource,
+                mediafiltercategory: data as MediaFilterCategory,
+              },
+            ]
+          } else if (folder === 'mediafilter') {
+            folderProps.mediafilters = [
+              ...(folderProps.mediafilters || []),
+              { source: mdxSource, mediafilter: data as MediaFilter },
+            ]
+          } else if (folder === 'toolfiltercategories') {
+            folderProps.toolfiltercategories = [
+              ...(folderProps.toolfiltercategories || []),
+              {
+                source: mdxSource,
+                toolfiltercategory: data as ToolFilterCategory,
+              },
+            ]
+          } else if (folder === 'toolfilter') {
+            folderProps.toolfilters = [
+              ...(folderProps.toolfilters || []),
+              { source: mdxSource, toolfilter: data as ToolFilter },
+            ]
+          } else if (folder === 'mediapages') {
+            folderProps.mediapages = [
+              ...(folderProps.mediapages || []),
+              { source: mdxSource, mediapage: data as MediaPage },
+            ]
+          } else if (folder === 'toolpages') {
+            folderProps.toolpages = [
+              ...(folderProps.toolpages || []),
+              { source: mdxSource, toolpage: data as ToolPage },
+            ]
+          }
+        } catch (error) {
+          throw new Error(
+            `Error reading file ${slug}.${folderProps.language}.mdx: ${error}`
+          )
+        }
       }
     }
 
     return {
-      props: {
-        sourceArr: mdxSources,
-        frontMatterArr: dataHandles,
-        filenames: fileSlugs,
-        language,
-      },
+      props: folderProps,
     }
   }
 }
 
 export function getStaticPathsSingleSite() {
-  return async () => {
-    return {
-      paths: [{ params: { lang: 'de' } }, { params: { lang: 'en' } }],
-      fallback: false,
-    }
-  }
+  return async () => ({
+    paths: [{ params: { lang: 'de' } }, { params: { lang: 'en' } }],
+    fallback: false,
+  })
 }
 
 export function getStaticPropsLanguage() {
-  return async ({ params }: { params: Record<string, string> }) => {
-    return { props: { language: params.lang } }
-  }
+  return async ({ params }: { params: Record<string, string> }) => ({
+    props: { language: params.lang },
+  })
 }

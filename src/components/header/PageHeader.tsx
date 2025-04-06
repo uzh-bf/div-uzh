@@ -35,6 +35,7 @@ const Header = ({
     regex = regexDE
   }
 
+  // TODO: replace mobile size check with css solution (and remove hook once not used anymore)
   const isMobile = useMobileSizeCheck()
 
   return (

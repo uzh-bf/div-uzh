@@ -1,6 +1,7 @@
 import Grid from '@material-ui/core/Grid'
 import React from 'react'
-import { ElementContentRow, TextContentRow } from '../content/ContentRow'
+import ElementContentRow from '../content/ElementContentRow'
+import TextContentRow from '../content/TextContentRow'
 import { getBundle } from './collection/iconBundler'
 import IconTile from './IconDialog'
 
@@ -32,7 +33,7 @@ const IconsView = ({ language }: IconsViewProps) => {
       <>
         <TextContentRow
           key="Desc"
-          desc="About the Icons"
+          description="About the Icons"
           content={
             <div className="space-y-4">
               <div>
@@ -49,7 +50,7 @@ const IconsView = ({ language }: IconsViewProps) => {
         />
         <TextContentRow
           key="License"
-          desc="License"
+          description="License"
           content={
             <div className="space-y-4">
               <div>
@@ -81,7 +82,7 @@ const IconsView = ({ language }: IconsViewProps) => {
       <>
         <TextContentRow
           key="Desc"
-          desc="About the Icons"
+          description="About the Icons"
           content={
             <div className="space-y-4">
               <div>
@@ -98,7 +99,7 @@ const IconsView = ({ language }: IconsViewProps) => {
         />
         <TextContentRow
           key="License"
-          desc="License"
+          description="License"
           content={
             <div className="space-y-4">
               <div>
@@ -132,7 +133,7 @@ const IconsView = ({ language }: IconsViewProps) => {
       {description}
       <ElementContentRow
         key="Grid"
-        desc={iconGridText}
+        description={iconGridText}
         content={<IconsGrid language={language} />}
       />
     </>

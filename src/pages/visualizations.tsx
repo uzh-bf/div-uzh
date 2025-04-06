@@ -168,7 +168,7 @@ const Visualizations = ({ language }: VisualizationsProps) => {
           {blockContent.map((block) => (
             <ContentRow
               key={block.title}
-              desc={''}
+              description={''}
               content={
                 <ContentBlock
                   title={block.title}

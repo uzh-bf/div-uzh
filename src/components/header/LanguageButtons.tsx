@@ -5,14 +5,12 @@ import React from 'react'
 interface LanguageButtonsProps {
   linkDE: string
   linkEN: string
-  regex: RegExp
   language: string
   isMobile: boolean
 }
 const LanguageButtons = ({
   linkDE,
   linkEN,
-  regex,
   language,
   isMobile,
 }: LanguageButtonsProps) => {

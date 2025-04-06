@@ -38,7 +38,7 @@ function ToolPage({
           language={language}
         />
         <ContentRow
-          desc={<KeyDataTool toolpage={toolpage} language={language} />}
+          description={<KeyDataTool toolpage={toolpage} language={language} />}
           content={
             <Content
               source={source}

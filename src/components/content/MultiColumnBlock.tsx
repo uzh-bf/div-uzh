@@ -13,7 +13,7 @@ function MultiColumnBlock({
 }) {
   return (
     <ContentRow
-      desc={
+      description={
         <Typography variant="body1">
           <b>{multiColumnBlock.title}</b>
         </Typography>

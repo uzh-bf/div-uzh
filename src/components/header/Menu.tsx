@@ -55,43 +55,38 @@ const PageMenu = ({
     setOpen(open)
   }
 
-  if (!isMobile) {
-    return (
-      <Box display="flex">
+  return (
+    <div>
+      {/* desktop menu */}
+      <div className="hidden lg:flex">
         <MenuItemsDesktop linkItems={linkItems} />
         <LanguageButtons
           linkDE={linkDE}
           linkEN={linkEN}
-          regex={regex}
           language={language}
           isMobile={isMobile}
         />
-      </Box>
-    )
-  } else {
-    return (
-      <div>
+      </div>
+
+      {/* mobile menu */}
+      <div className="block lg:hidden">
         <Button onClick={toggleDrawer(true)}>
           <MenuIcon color="primary" />
         </Button>
         <Drawer anchor="right" open={open} onClose={toggleDrawer(false)}>
           <MenuItemsMobile linkItems={linkItems} toggleDrawer={toggleDrawer} />
-          <div
-            style={{ float: 'right', marginTop: 20 }}
-            onClick={toggleDrawer(false)}
-          >
+          <div className="float-right mt-5" onClick={toggleDrawer(false)}>
             <LanguageButtons
               linkDE={linkDE}
               linkEN={linkEN}
-              regex={regex}
               language={language}
               isMobile={isMobile}
             />
           </div>
         </Drawer>
       </div>
-    )
-  }
+    </div>
+  )
 }
 
 interface DesktopItems {
