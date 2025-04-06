@@ -20,7 +20,6 @@ export const useMobileSizeCheck = () => {
 
 function getWindowWidth() {
   if (typeof window !== 'undefined') {
-    //Gatsby doesn't defined window in the initial build of production (works in dev)
     const { innerWidth: width } = window
     return width
   } else {

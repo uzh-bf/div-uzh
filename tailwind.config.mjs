@@ -1,7 +1,6 @@
 const tailwindConfig = {
-  mode: "JIT",
-  purge: ["src/**/*.tsx"],
-  darkMode: false, // or 'media' or 'class'
+  mode: 'JIT',
+  purge: ['src/**/*.tsx'],
   theme: {
     extend: {},
   },
@@ -9,6 +8,6 @@ const tailwindConfig = {
     extend: {},
   },
   plugins: [],
-};
+}
 
-export default tailwindConfig;
+export default tailwindConfig
