@@ -15,15 +15,15 @@ export const Posts = ({ posts, frontMatter, source, language }: PostsProps) => {
   const blogpostArr = new Array(2 * posts.length)
   let order = [] // order array saves the position index of a post i at order[i]
 
-  for (let k = 0; k < posts.length; k++) {
-    if (frontMatter[k].order != undefined) {
+  for (let k = 0; k < posts.length; k += 1) {
+    if (typeof frontMatter[k].order !== 'undefined') {
       order[k] = frontMatter[k].order
     } else {
       order[k] = posts.length + k
     }
   }
 
-  for (let i = 0; i < posts.length; i++) {
+  for (let i = 0; i < posts.length; i += 1) {
     blogpostArr.splice(
       order[i],
       1,

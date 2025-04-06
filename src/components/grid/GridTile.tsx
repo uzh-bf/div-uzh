@@ -1,7 +1,7 @@
 import { Box, CardActionArea, Chip, Grow, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
-import { pickColor } from '../../lib/colorPicker'
+import pickColor from '../../lib/colorPicker'
 
 interface GridTileProps {
   data: any

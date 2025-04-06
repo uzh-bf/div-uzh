@@ -1,24 +1,29 @@
+import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
 import React from 'react'
-import Content from '../../components/content/Content'
 import ContentRow from '../../components/content/ContentRow'
-import DetailItem from '../../components/content/DetailItem'
 import DefaultLayout from '../../components/DefaultLayout'
+import Content from '../../components/details/Content'
+import KeyDataTool from '../../components/details/KeyDataTool'
 import Header from '../../components/header/ContentHeader'
+import { ToolPage as ToolPageType } from '../../lib/types'
 import * as Util from '../../lib/util'
 
-interface Props {
-  source: any
-  frontMatter: any
+function ToolPage({
+  source,
+  toolpage,
+  language,
+}: {
+  source: MDXRemoteSerializeResult
+  toolpage: ToolPageType
   language: string
-}
-const ToolPage = ({ source, frontMatter, language }: Props) => {
+}) {
   return (
     <>
       <Head>
-        <title>Digitale Visualisierung - {frontMatter.title}</title>
+        <title>Digitale Visualisierung - {toolpage.title}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={frontMatter.subtitle} />
+        <meta name="description" content={toolpage.subtitle} />
       </Head>
       <DefaultLayout
         background="white"
@@ -27,17 +32,22 @@ const ToolPage = ({ source, frontMatter, language }: Props) => {
         language={language}
       >
         <Header
-          title={frontMatter.title}
-          subtitle={frontMatter.subtitle}
+          title={toolpage.title}
+          subtitle={toolpage.subtitle}
           showBackButton="true"
           language={language}
         />
         <ContentRow
-          desc={<KeyDataTools frontMatter={frontMatter} language={language} />}
+          desc={<KeyDataTool toolpage={toolpage} language={language} />}
           content={
             <Content
-              frontMatter={frontMatter}
               source={source}
+              content={{
+                title: toolpage.title,
+                subtitle: toolpage.subtitle,
+                image: toolpage.image,
+                link: toolpage.link,
+              }}
               language={language}
             />
           }
@@ -45,53 +55,6 @@ const ToolPage = ({ source, frontMatter, language }: Props) => {
       </DefaultLayout>
     </>
   )
-}
-
-interface KeyDataProps {
-  frontMatter: any
-  language: string
-}
-const KeyDataTools = ({ frontMatter, language }: KeyDataProps) => {
-  let keyData: any
-  if (language === 'en') {
-    keyData = (
-      <>
-        <DetailItem name="Complexity" value={frontMatter.complexity} />
-        <DetailItem name="Platform" value={frontMatter.platforms.join(', ')} />
-        <DetailItem name="Costs" value={frontMatter.pricing} />
-        <DetailItem
-          name="Interactive output"
-          value={frontMatter.interactiveOutput}
-        />
-        <DetailItem name="University license" value={frontMatter.edulicense} />
-        <DetailItem name="Data location" value={frontMatter.dataLocation} />
-        <DetailItem
-          name="Software type"
-          value={frontMatter.softwaretype.join(', ')}
-        />
-      </>
-    )
-  } else {
-    keyData = (
-      <>
-        <DetailItem name="Komplexität" value={frontMatter.complexity} />
-        <DetailItem name="Plattform" value={frontMatter.platforms.join(', ')} />
-        <DetailItem name="Kosten" value={frontMatter.pricing} />
-        <DetailItem
-          name="Interaktiver Output"
-          value={frontMatter.interactiveOutput}
-        />
-        <DetailItem name="Hochschullizenz" value={frontMatter.edulicense} />
-        <DetailItem name="Datenstandort" value={frontMatter.dataLocation} />
-        <DetailItem
-          name="Softwaretyp"
-          value={frontMatter.softwaretype.join(', ')}
-        />
-      </>
-    )
-  }
-
-  return <div>{keyData}</div>
 }
 
 export const getStaticProps = Util.getStaticProps('toolpages', false)

@@ -11,5 +11,6 @@ module.exports = {
   rules: {
     ...eslint.rules,
     '@next/next/no-img-element': 'off',
+    'react/jsx-props-no-spreading': 'off',
   },
 }

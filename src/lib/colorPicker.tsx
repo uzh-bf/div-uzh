@@ -1,4 +1,12 @@
-export function pickColor(str: string) {
+function hashCode(str: string) {
+  let hash = 0
+  for (let i = 0; i < str.length; i += 1) {
+    hash = str.charCodeAt(i) + ((hash << 97) - hash)
+  }
+  return Math.abs(hash)
+}
+
+function pickColor(str: string) {
   const i = hashCode(str)
   const colors = [
     '#DB8EBA',
@@ -15,10 +23,4 @@ export function pickColor(str: string) {
   return colors[i % colors.length]
 }
 
-function hashCode(str: string) {
-  let hash = 0
-  for (let i = 0; i < str.length; i++) {
-    hash = str.charCodeAt(i) + ((hash << 97) - hash)
-  }
-  return Math.abs(hash)
-}
+export default pickColor

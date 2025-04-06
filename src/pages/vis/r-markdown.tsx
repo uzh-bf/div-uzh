@@ -4,7 +4,7 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import { pickColor } from '../../lib/colorPicker'
+import pickColor from '../../lib/colorPicker'
 
 interface Props {
   language: string

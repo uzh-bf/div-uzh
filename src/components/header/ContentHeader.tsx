@@ -1,6 +1,6 @@
 import { Box, Grid, Typography } from '@material-ui/core'
 import React from 'react'
-import { pickColor } from '../../lib/colorPicker'
+import pickColor from '../../lib/colorPicker'
 
 interface HeaderProps {
   title: string

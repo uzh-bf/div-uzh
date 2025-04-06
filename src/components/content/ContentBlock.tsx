@@ -1,7 +1,7 @@
 import { Typography } from '@material-ui/core'
 import clsx from 'clsx'
 import React from 'react'
-import { pickColor } from '../../lib/colorPicker'
+import pickColor from '../../lib/colorPicker'
 
 interface ContentBlockProps {
   title: string

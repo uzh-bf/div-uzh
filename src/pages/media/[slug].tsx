@@ -1,24 +1,29 @@
+import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
 import React from 'react'
-import Content from '../../components/content/Content'
 import ContentRow from '../../components/content/ContentRow'
-import DetailItem from '../../components/content/DetailItem'
 import DefaultLayout from '../../components/DefaultLayout'
+import Content from '../../components/details/Content'
+import KeyDataMedia from '../../components/details/KeyDataMedia'
 import Header from '../../components/header/ContentHeader'
+import { MediaPage as MediaPageType } from '../../lib/types'
 import * as Util from '../../lib/util'
 
-interface Props {
-  source: any
-  frontMatter: any
+function MediaPage({
+  source,
+  mediapage,
+  language,
+}: {
+  source: MDXRemoteSerializeResult
+  mediapage: MediaPageType
   language: string
-}
-const MediaPage = ({ source, frontMatter, language }: Props) => {
+}) {
   return (
     <>
       <Head>
-        <title>Digitale Visualisierung - {frontMatter.title}</title>
+        <title>Digitale Visualisierung - {mediapage.title}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={frontMatter.subtitle} />
+        <meta name="description" content={mediapage.subtitle} />
       </Head>
 
       <DefaultLayout
@@ -28,17 +33,22 @@ const MediaPage = ({ source, frontMatter, language }: Props) => {
         language={language}
       >
         <Header
-          title={frontMatter.title}
-          subtitle={frontMatter.subtitle}
+          title={mediapage.title}
+          subtitle={mediapage.subtitle}
           showBackButton="true"
           language={language}
         />
         <ContentRow
-          desc={<KeyDataMedia frontMatter={frontMatter} language={language} />}
+          desc={<KeyDataMedia mediapage={mediapage} language={language} />}
           content={
             <Content
-              frontMatter={frontMatter}
               source={source}
+              content={{
+                title: mediapage.title,
+                subtitle: mediapage.subtitle,
+                image: mediapage.image,
+                link: mediapage.link,
+              }}
               language={language}
             />
           }
@@ -46,36 +56,6 @@ const MediaPage = ({ source, frontMatter, language }: Props) => {
       </DefaultLayout>
     </>
   )
-}
-
-interface KeyDataProps {
-  frontMatter: any
-  language: string
-}
-const KeyDataMedia = ({ frontMatter, language }: KeyDataProps) => {
-  let keyData: any
-  if (language === 'en') {
-    keyData = (
-      <>
-        <DetailItem name="Media type" value={frontMatter.mediatype} />
-        <DetailItem name="Style" value={frontMatter.style} />
-        <DetailItem name="Selection" value={frontMatter.selection} />
-        <DetailItem name="Costs" value={frontMatter.pricing} />
-        <DetailItem name="License" value={frontMatter.license} />
-      </>
-    )
-  } else {
-    keyData = (
-      <>
-        <DetailItem name="Medientyp" value={frontMatter.mediatype} />
-        <DetailItem name="Stil" value={frontMatter.style} />
-        <DetailItem name="Auswahl" value={frontMatter.selection} />
-        <DetailItem name="Kosten" value={frontMatter.pricing} />
-        <DetailItem name="Lizenz" value={frontMatter.license} />
-      </>
-    )
-  }
-  return <div>{keyData}</div>
 }
 
 export const getStaticProps = Util.getStaticProps('mediapages', false)

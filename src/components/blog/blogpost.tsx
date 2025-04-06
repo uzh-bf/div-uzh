@@ -5,7 +5,7 @@ import { MDXRemote } from 'next-mdx-remote'
 import React from 'react'
 import Hyphenated from 'react-hyphen'
 import { useMobileSizeCheck } from '../../hooks/MobileSizeHook'
-import { pickColor } from '../../lib/colorPicker'
+import pickColor from '../../lib/colorPicker'
 import ContentRow from '../content/ContentRow'
 import { theme } from '../DefaultLayout'
 
