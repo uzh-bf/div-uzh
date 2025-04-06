@@ -1,25 +1,7 @@
-import Grid from '@material-ui/core/Grid'
 import React from 'react'
 import ElementContentRow from '../content/ElementContentRow'
 import TextContentRow from '../content/TextContentRow'
-import { getBundle } from './collection/iconBundler'
-import IconTile from './IconDialog'
-
-interface IconsGridProps {
-  language: string
-}
-const IconsGrid = ({ language }: IconsGridProps) => {
-  const icons = getBundle()
-  return (
-    <Grid container>
-      {icons.map((icon) => (
-        <Grid item xs={12} sm={6} md={4} lg={3} key={icon.name}>
-          <IconTile icon={icon} language={language} />
-        </Grid>
-      ))}
-    </Grid>
-  )
-}
+import IconsGrid from './IconsGrid'
 
 interface IconsViewProps {
   language: string
@@ -38,8 +20,8 @@ const IconsView = ({ language }: IconsViewProps) => {
             <div className="space-y-4">
               <div>
                 The icons were developed by Petra Dollinger, MELS/SIVIC for the
-                project "Digital Visualisation for the Improvement of University
-                Teaching".
+                project &quot;Digital Visualisation for the Improvement of
+                University Teaching&quot;.
               </div>
               <div>
                 All icons can be downloaded as SVG and PNG images in various
@@ -57,7 +39,8 @@ const IconsView = ({ language }: IconsViewProps) => {
                 The icons are licensed under CC BY-NC-ND 4.0. Attribution to the
                 creators is required:{' '}
                 <span className="font-bold">
-                  "Icons by MELS, University of Zurich (www.div.uzh.ch)"
+                  &quot;Icons by MELS, University of Zurich
+                  (www.div.uzh.ch)&quot;
                 </span>
                 . Usage with a primarily commercial intent as well as the
                 creation of derivative works is not permitted.
@@ -87,8 +70,8 @@ const IconsView = ({ language }: IconsViewProps) => {
             <div className="space-y-4">
               <div>
                 Die Icons wur­den von Petra Dollinger, MELS/SIVIC für das
-                Projekt "Digitale Visualisierung zur Verbesserung der
-                Hochschullehre" gestaltet.
+                Projekt &quot;Digitale Visualisierung zur Verbesserung der
+                Hochschullehre&quot; gestaltet.
               </div>
               <div>
                 Alle Icons können im SVG- und PNG-Format in diversen Farben
@@ -106,7 +89,8 @@ const IconsView = ({ language }: IconsViewProps) => {
                 Die Icons sind unter CC BY-NC-ND 4.0 lizenziert. Die Nennung der
                 Urheberschaft ist erforderlich:{' '}
                 <span className="font-bold">
-                  "Icons by MELS, University of Zurich (www.div.uzh.ch)"
+                  &quot;Icons by MELS, University of Zurich
+                  (www.div.uzh.ch)&quot;
                 </span>
                 . Die Nutzung mit vorwiegend kommerzieller Absicht und die
                 Erstellung von Derivaten sind nicht erlaubt.

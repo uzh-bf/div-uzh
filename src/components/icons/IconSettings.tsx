@@ -3,8 +3,10 @@ import MenuItem from '@material-ui/core/MenuItem'
 import TextField from '@material-ui/core/TextField'
 import React from 'react'
 import IconColor from './IconColor'
-import { formats, sizes } from './IconDetail'
 import DownloadButton from './IconDownload'
+
+export const formats = ['PNG', 'SVG']
+export const sizes = [16, 24, 32, 64, 128, 256, 512, 1024]
 
 interface IconSettingsProps {
   name: string

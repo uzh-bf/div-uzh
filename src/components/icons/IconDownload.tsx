@@ -3,18 +3,18 @@ import Button from '@material-ui/core/Button'
 import { push } from '@socialgouv/matomo-next'
 import React from 'react'
 import saveSvgAsPng from 'save-svg-as-png'
-import { icon_id } from './IconDetail'
+import { iconId } from './IconDetail'
 
 const downloadIcon = (name: string, format: string, size: number) => {
   if (format === 'SVG') {
     saveSvgAsPng.saveSvg(
-      document.getElementById(icon_id),
+      document.getElementById(iconId),
       `${name.toLowerCase()}_icon.svg`,
       { excludeCss: true }
     )
   } else {
     saveSvgAsPng.saveSvgAsPng(
-      document.getElementById(icon_id),
+      document.getElementById(iconId),
       `${name.toLowerCase()}_icon.png`,
       { scale: size / 512 }
     )

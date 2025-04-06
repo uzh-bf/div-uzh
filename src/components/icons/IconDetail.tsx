@@ -3,15 +3,9 @@ import Grid from '@material-ui/core/Grid'
 import React, { useState } from 'react'
 import IconSettings from './IconSettings'
 
-export const icon_id = 'open_icon'
-export const formats = ['PNG', 'SVG']
-export const sizes = [16, 24, 32, 64, 128, 256, 512, 1024]
+export const iconId = 'open_icon'
 
-interface IconDetailProps {
-  icon: any
-  language: string
-}
-const IconDetail = ({ icon, language }: IconDetailProps) => {
+function IconDetail({ icon, language }: { icon: any; language: string }) {
   const [size, setSize] = useState(256)
   const [format, setFormat] = useState('PNG')
   const [color, setColor] = useState('#000000')
@@ -43,7 +37,7 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
     <Grid container spacing={2}>
       <Grid item xs={12} sm={12} md={8} lg={8}>
         <Box bgcolor={color === '#FFFFFF' ? '#A9A9A9' : null}>
-          {icon.icon(color, icon_id)}
+          {icon.icon(color, iconId)}
         </Box>
       </Grid>
       <Grid item xs={12} sm={12} md={4} lg={4}>

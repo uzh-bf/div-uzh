@@ -58,8 +58,35 @@ import {
   WifiIcon,
 } from './iconCollection'
 
-export function getBundle() {
-  let icons = [
+interface IconBundleObject {
+  name: string
+  nameEN: string
+  icon: (color?: string, id?: string) => JSX.Element
+}
+
+function createIconSupplier(
+  name: string,
+  nameEN: string,
+  supplier: (color?: string, id?: string) => JSX.Element
+): IconBundleObject {
+  return { name, nameEN, icon: supplier }
+}
+
+function compare(a: IconBundleObject, b: IconBundleObject) {
+  const iconA = a.name.toUpperCase()
+  const iconB = b.name.toUpperCase()
+
+  if (iconA > iconB) {
+    return 1
+  }
+  if (iconA < iconB) {
+    return -1
+  }
+  return 0
+}
+
+function useIcons() {
+  const icons = [
     createIconSupplier('Bücher', 'Books', (color, id) => (
       <BuecherIcon fill={color} id={id} />
     )),
@@ -255,20 +282,4 @@ export function getBundle() {
   return icons.sort(compare)
 }
 
-function createIconSupplier(name, nameEN, supplier) {
-  return { name: name, nameEN: nameEN, icon: supplier }
-}
-
-function compare(a, b) {
-  // Use toUpperCase() to ignore character casing
-  const iconA = a.name.toUpperCase()
-  const iconB = b.name.toUpperCase()
-
-  let comparison = 0
-  if (iconA > iconB) {
-    comparison = 1
-  } else if (iconA < iconB) {
-    comparison = -1
-  }
-  return comparison
-}
+export default useIcons
