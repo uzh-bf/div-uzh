@@ -3,7 +3,7 @@ import clsx from 'clsx'
 import React from 'react'
 import { pickColor } from '../../lib/colorPicker'
 
-interface ContentBlock {
+interface ContentBlockProps {
   title: string
   content: string
   imgSrc: string
@@ -21,17 +21,17 @@ const ContentBlock = ({
   link,
   imgContain,
   newTab,
-}: ContentBlock) => {
+}: ContentBlockProps) => {
   const color = pickColor(title)
 
   return (
     <div className="-mt-8 rounded-md md:-mt-0">
-      <div className="flex flex-row max-w-6xl m-auto md:min-h-[350px] shadow-md">
-        <div className="flex-1 w-1/2">
+      <div className="m-auto flex max-w-6xl flex-row shadow-md md:min-h-[350px]">
+        <div className="w-1/2 flex-1">
           <div className="p-4 md:p-8">
             <Typography variant="h2">{title}</Typography>
             {content && (
-              <p className="mt-4 mb-1 prose md:prose-lg">{content}</p>
+              <p className="prose md:prose-lg mb-1 mt-4">{content}</p>
             )}
             <Typography variant="subtitle1">
               <a
@@ -45,11 +45,11 @@ const ContentBlock = ({
             </Typography>
           </div>
         </div>
-        <div className="items-center flex-1 hidden w-1/2 md:flex justify-items-center">
+        <div className="hidden w-1/2 flex-1 items-center justify-items-center md:flex">
           <img
             alt={`image for ${title}`}
             className={clsx(
-              'w-full h-full opacity-90',
+              'h-full w-full opacity-90',
               imgContain ? 'object-contain' : 'object-cover'
             )}
             src={imgSrc}
@@ -59,9 +59,5 @@ const ContentBlock = ({
     </div>
   )
 }
-
-/*  <div>
-      {title}, {content}, {imgSrc}
-    </div>*/
 
 export default ContentBlock

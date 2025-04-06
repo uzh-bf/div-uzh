@@ -21,7 +21,7 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
   if (language === 'en') {
     iconName = icon.nameEN
     disclaimer = (
-      <div className="w-full p-2 mb-4 font-serif text-sm bg-yellow-100 border border-solid rounded-md">
+      <div className="mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
         The copyright of the icons is held by the University of Zurich, Central
         Informatics, MELS/SIVIC and must be stated when used outside of teaching
         and research at the University of Zurich.
@@ -30,7 +30,7 @@ const IconDetail = ({ icon, language }: IconDetailProps) => {
   } else {
     iconName = icon.name
     disclaimer = (
-      <div className="w-full p-2 mb-4 -mt-4 font-serif text-sm bg-yellow-100 border border-solid rounded-md">
+      <div className="-mt-4 mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
         Das Copyright der Icons liegt bei der Universität Zürich, Zentrale
         Informatik, MELS/SIVIC und muss bei einer Verwendung ausserhalb der
         Lehre und Forschung an der Universität Zürich angegeben werden.

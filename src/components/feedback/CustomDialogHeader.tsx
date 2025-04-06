@@ -26,23 +26,26 @@ interface DialogTitleProps {
   onClose: any
   other?: any
 }
-const DialogTitle = withStyles(styles)(
-  ({ children, classes, onClose, other }: DialogTitleProps) => {
-    return (
-      <MuiDialogTitle disableTypography className={classes.root} {...other}>
-        <Typography variant="h6">{children}</Typography>
-        {onClose ? (
-          <IconButton
-            aria-label="close"
-            className={classes.closeButton}
-            onClick={onClose}
-          >
-            <CloseIcon />
-          </IconButton>
-        ) : null}
-      </MuiDialogTitle>
-    )
-  }
-)
+const DialogTitle = withStyles(styles)(({
+  children,
+  classes,
+  onClose,
+  other,
+}: DialogTitleProps) => {
+  return (
+    <MuiDialogTitle disableTypography className={classes.root} {...other}>
+      <Typography variant="h6">{children}</Typography>
+      {onClose ? (
+        <IconButton
+          aria-label="close"
+          className={classes.closeButton}
+          onClick={onClose}
+        >
+          <CloseIcon />
+        </IconButton>
+      ) : null}
+    </MuiDialogTitle>
+  )
+})
 
 export default DialogTitle

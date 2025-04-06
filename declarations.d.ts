@@ -1,6 +1,5 @@
 declare module 'react-hyphen'
 declare module 'hyphenated-de'
 declare module 'remark-react'
-declare module 'react-dom'
 declare module 'js-search'
 declare module 'save-svg-as-png'
