@@ -2,5 +2,14 @@ const { eslint } = require('@uzh-bf/code-style-react-ts')
 
 module.exports = {
   ...eslint,
+  overrides: [
+    {
+      files: ['*.jsx,*.tsx,*.js,*.ts'],
+    },
+  ],
   extends: [...eslint.extends, 'next', 'next/core-web-vitals'],
+  rules: {
+    ...eslint.rules,
+    '@next/next/no-img-element': 'off',
+  },
 }
