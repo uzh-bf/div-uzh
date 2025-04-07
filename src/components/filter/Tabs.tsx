@@ -1,93 +1,53 @@
-import { Box, Button } from '@material-ui/core'
+import { Box } from '@material-ui/core'
 import React from 'react'
 import { setSelectedTab } from './reducer'
+import TabHead from './TabHead'
 
-interface OwnTabsProps {
-  tabs: any
-  expand: any
-  dispatch: any
-  selectedTab: string
-  language: string
-}
-function OwnTabs({
+function Tabs({
   tabs,
   expand,
   dispatch,
   selectedTab,
   language,
-}: OwnTabsProps) {
-  const handleOnClick = (tab: any) => (event: any) => {
-    if (
-      event.type === 'keydown' &&
-      (event.key === 'Tab' || event.key === 'Shift')
-    ) {
-      return
-    }
-    dispatch(setSelectedTab(tab))
-    expand()
-  }
-
-  return (
-    <>
-      <Box display="flex">{createTabHeads(tabs)}</Box>
-      {tabs[selectedTab]}
-    </>
-  )
-
-  function createTabHeads(tabs: any) {
-    return Object.keys(tabs).map((name) => {
-      const nameString = name.toString()
-      let displayedNameString = ''
-      if (language === 'en') {
-        if (nameString == 'Medien') {
-          displayedNameString = 'Media'
-        }
-        if (nameString == 'Werkzeuge') {
-          displayedNameString = 'Tools'
-        }
-      } else {
-        displayedNameString = nameString
+  children,
+}: {
+  tabs: Record<string, React.ReactNode>
+  expand: () => void
+  dispatch: React.Dispatch<any>
+  selectedTab: string
+  language: string
+  children?: React.ReactNode
+}) {
+  const handleTabClick =
+    (tab: string) => (event: React.MouseEvent | React.KeyboardEvent) => {
+      if (
+        event.type === 'keydown' &&
+        ((event as React.KeyboardEvent).key === 'Tab' ||
+          (event as React.KeyboardEvent).key === 'Shift')
+      ) {
+        return
       }
 
-      return (
-        <Box
-          key={displayedNameString}
-          style={
-            nameString === selectedTab
-              ? { background: 'white' }
-              : { background: '#F088A5' }
-          }
-          flex={1}
-        >
-          <Button
-            style={styling(nameString, selectedTab)}
-            onClick={handleOnClick(nameString)}
-            fullWidth
-          >
-            {displayedNameString}
-          </Button>
-        </Box>
-      )
-    })
-  }
+      dispatch(setSelectedTab(tab))
+      expand()
+    }
 
-  function styling(nameString: string, selectedTab: string) {
-    return nameString === selectedTab
-      ? {
-          color: 'black',
-          justifyContent: 'left',
-          fontSize: '1.1em',
-          height: '55px',
-          paddingLeft: '20px',
-        }
-      : {
-          color: 'white',
-          justifyContent: 'left',
-          fontSize: '1.1em',
-          height: '55px',
-          paddingLeft: '20px',
-        }
-  }
+  return (
+    <div>
+      <Box display="flex">
+        {Object.keys(tabs).map((tabName) => (
+          <TabHead
+            key={tabName}
+            name={tabName}
+            isSelected={tabName === selectedTab}
+            onClick={handleTabClick(tabName)}
+            language={language}
+          />
+        ))}
+      </Box>
+      {children}
+    </div>
+  )
 }
 
-export default OwnTabs
+export default Tabs

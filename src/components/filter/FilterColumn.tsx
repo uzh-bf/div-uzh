@@ -6,6 +6,7 @@ import FormLabel from '@material-ui/core/FormLabel'
 import { ThemeProvider } from '@material-ui/core/styles'
 import { push } from '@socialgouv/matomo-next'
 import React from 'react'
+import useTheme from '../../lib/useTheme'
 
 interface ColumnProps {
   category: any
@@ -13,18 +14,12 @@ interface ColumnProps {
   add: any
   remove: any
   selected: any
-  classes: any
 }
-const Column = ({
-  category,
-  filters,
-  add,
-  remove,
-  selected,
-  classes,
-}: ColumnProps) => {
+const Column = ({ category, filters, add, remove, selected }: ColumnProps) => {
+  const theme = useTheme()
+
   return (
-    <ThemeProvider theme={classes}>
+    <ThemeProvider theme={theme}>
       <FormControl style={{ paddingLeft: '0.5em' }}>
         <FormLabel style={{ color: 'black' }}>
           {category.display_name}
