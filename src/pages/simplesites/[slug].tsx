@@ -13,13 +13,13 @@ import ParsedText from '../../lib/mdxParser'
 import { SimpleSite } from '../../lib/types'
 import * as Util from '../../lib/util'
 
-const Simplesite = ({
+function Simplesite({
   simplesite,
   language,
 }: {
   simplesite: SimpleSite
   language: string
-}) => {
+}) {
   const {
     title,
     subtitle,
@@ -40,7 +40,7 @@ const Simplesite = ({
         <TextBlock
           key={block.title}
           title={block.title}
-          content={<ParsedText content={block.content} color={color} />}
+          content={<ParsedText content={block.content} />}
         />
       ))
     )
@@ -74,7 +74,6 @@ const Simplesite = ({
   if (showContactHint === 'true') {
     textComponents.push(
       <ContactHint
-        key="contactHint"
         setContactOpen={setContactOpen}
         color={color}
         language={language}

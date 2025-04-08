@@ -13,7 +13,7 @@ function DefaultLayout({
   tagEN,
   language,
 }: {
-  children: any
+  children: React.ReactNode
   background: string
   tag: string
   tagEN: string

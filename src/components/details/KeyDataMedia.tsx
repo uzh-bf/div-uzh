@@ -1,13 +1,13 @@
 import { MediaPage } from '../../lib/types'
 import DetailItem from '../content/DetailItem'
 
-const KeyDataMedia = ({
+function KeyDataMedia({
   mediapage,
   language,
 }: {
   mediapage: MediaPage
   language: string
-}) => {
+}) {
   if (language === 'en') {
     return (
       <div>

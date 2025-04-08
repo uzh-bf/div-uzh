@@ -13,16 +13,6 @@ import {
 import { SingleFilter } from '../filter/reducer'
 import GridTile from './GridTile'
 
-interface TileGridProps {
-  pathFolder: 'media' | 'tools'
-  selectedFilters: SingleFilter[]
-  pagesData: MediaPage[] | ToolPage[]
-  filterContent: MediaFilter[] | ToolFilter[]
-  filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
-  searchTerm: string
-  message: string
-  language: string
-}
 function TileGrid({
   selectedFilters,
   pagesData,
@@ -32,7 +22,16 @@ function TileGrid({
   message,
   pathFolder,
   language,
-}: TileGridProps) {
+}: {
+  pathFolder: 'media' | 'tools'
+  selectedFilters: SingleFilter[]
+  pagesData: MediaPage[] | ToolPage[]
+  filterContent: MediaFilter[] | ToolFilter[]
+  filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
+  searchTerm: string
+  message: string
+  language: string
+}) {
   const result = React.useMemo(() => {
     let filteredData = searchByFilter({ selectedFilters, pagesData })
 

@@ -1,10 +1,6 @@
 import { Box, Typography } from '@material-ui/core'
 
-interface ItemProps {
-  name: string
-  value: string
-}
-const DetailItem = ({ name, value }: ItemProps) => {
+function DetailItem({ name, value }: { name: string; value: string }) {
   return (
     <Box>
       <Typography variant="body1">

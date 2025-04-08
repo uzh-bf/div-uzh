@@ -1,14 +1,17 @@
 import { Typography } from '@material-ui/core'
-import React from 'react'
+import React, { Dispatch, SetStateAction } from 'react'
 import useTheme from '../../lib/useTheme'
 import ContentRow from './ContentRow'
 
-interface ContactHintProps {
-  setContactOpen: any
+function ContactHint({
+  setContactOpen,
+  color,
+  language,
+}: {
+  setContactOpen: Dispatch<SetStateAction<boolean>>
   color: string
   language: string
-}
-const ContactHint = ({ setContactOpen, color, language }: ContactHintProps) => {
+}) {
   const theme = useTheme()
 
   return (

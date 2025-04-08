@@ -3,10 +3,7 @@ import Link from 'next/link'
 import React, { useState } from 'react'
 import ContactPopup from '../feedback/ContactPopup'
 
-interface PageFooterProps {
-  language: string
-}
-const PageFooter = ({ language }: PageFooterProps) => {
+function PageFooter({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
 
   let partnerTitle = ''

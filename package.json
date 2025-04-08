@@ -34,6 +34,7 @@
     "react-share": "^4.4.0",
     "react-social-icons": "^5.5.1",
     "remark-react": "^8.0.0",
+    "remark-parse": "^8.0.0",
     "remeda": "^2.21.2",
     "save-svg-as-png": "^1.4.17",
     "unified": "^9.2.0"

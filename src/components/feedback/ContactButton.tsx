@@ -3,10 +3,7 @@ import FeedbackOutlinedIcon from '@material-ui/icons/FeedbackOutlined'
 import React from 'react'
 import ContactPopup from './ContactPopup'
 
-interface ContactButtonProps {
-  language: string
-}
-const ContactButton = ({ language }: ContactButtonProps) => {
+function ContactButton({ language }: { language: string }) {
   const [open, setOpen] = React.useState(false)
 
   return (

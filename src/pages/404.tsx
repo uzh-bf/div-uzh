@@ -3,29 +3,26 @@ import React, { useEffect, useState } from 'react'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 
-function error404() {
-  let title = ''
-  let subtitle = ''
+function ErrorPage() {
   const [lang, setLang] = useState('de')
-  const regexDE = new RegExp('/de', 'g')
-  const regexEN = new RegExp('/en', 'g')
 
   useEffect(() => {
+    const regexDE = new RegExp('/de', 'g')
+    const regexEN = new RegExp('/en', 'g')
     const currentPath = window.location.pathname
+
     if (currentPath.match(regexDE) !== null) {
       setLang('de')
     } else if (currentPath.match(regexEN) !== null) {
       setLang('en')
     }
-  })
+  }, [])
 
-  if (lang === 'de') {
-    title = 'Seite nicht gefunden'
-    subtitle = '404 - Diese Seite existiert nicht'
-  } else {
-    title = 'Page not found'
-    subtitle = '404 - This page does not exist'
-  }
+  const title = lang === 'de' ? 'Seite nicht gefunden' : 'Page not found'
+  const subtitle =
+    lang === 'de'
+      ? '404 - Diese Seite existiert nicht'
+      : '404 - This page does not exist'
 
   return (
     <>
@@ -50,4 +47,4 @@ function error404() {
   )
 }
 
-export default error404
+export default ErrorPage

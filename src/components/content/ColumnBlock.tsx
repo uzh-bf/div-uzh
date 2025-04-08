@@ -3,54 +3,51 @@ import React from 'react'
 import ParsedText from '../../lib/mdxParser'
 import useTheme from '../../lib/useTheme'
 
-interface BlockContentProps {
-  content: any
-  color: string
-}
-const ColumnBlock = ({ content, color }: BlockContentProps) => {
-  const theme = useTheme()
-
-  let output = []
-  output.push(
-    <Grid item key={content.title}>
-      <Typography variant="body1">
-        <b>{content.title}</b>{' '}
-      </Typography>
-    </Grid>
-  )
-  if (content.link != null) {
-    output.push(
-      <Grid item key={content.title + 'content'}>
-        <div style={theme.typography.body1}>
-          <ParsedText content={content.description} color={color} />
-          <a
-            href={content.link}
-            style={{
-              color: color,
-              textDecoration: 'none',
-              cursor: 'pointer',
-              fontSize: 17,
-            }}
-          >
-            <b>&gt;</b> Link
-          </a>
-        </div>
-      </Grid>
-    )
-  } else {
-    output.push(
-      <Grid item key={content.title + 'content'}>
-        <Typography variant="body1">
-          {content.description}
-          <br />
-        </Typography>
-      </Grid>
-    )
+function ColumnBlock({
+  content,
+  color,
+}: {
+  content: {
+    title: string
+    link?: string | null
+    description: string
   }
+  color: string
+}) {
+  const theme = useTheme()
 
   return (
     <Grid container spacing={2}>
-      {output}
+      <Grid item key={content.title}>
+        <Typography variant="body1">
+          <b>{content.title}</b>{' '}
+        </Typography>
+        {content.link != null ? (
+          <Grid item key={`${content.title}content`}>
+            <div style={theme.typography.body1}>
+              <ParsedText content={content.description} />
+              <a
+                href={content.link}
+                style={{
+                  color,
+                  textDecoration: 'none',
+                  cursor: 'pointer',
+                  fontSize: 17,
+                }}
+              >
+                <b>&gt;</b> Link
+              </a>
+            </div>
+          </Grid>
+        ) : (
+          <Grid item key={`${content.title}content`}>
+            <Typography variant="body1">
+              {content.description}
+              <br />
+            </Typography>
+          </Grid>
+        )}
+      </Grid>
     </Grid>
   )
 }

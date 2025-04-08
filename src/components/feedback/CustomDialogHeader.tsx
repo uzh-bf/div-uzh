@@ -20,18 +20,17 @@ const styles = (theme: any) =>
     },
   })
 
-interface DialogTitleProps {
-  children?: any
-  classes?: any
-  onClose: any
-  other?: any
-}
 const DialogTitle = withStyles(styles)(({
   children,
   classes,
   onClose,
   other,
-}: DialogTitleProps) => {
+}: {
+  children?: any
+  classes?: any
+  onClose: any
+  other?: any
+}) => {
   return (
     <MuiDialogTitle disableTypography className={classes.root} {...other}>
       <Typography variant="h6">{children}</Typography>

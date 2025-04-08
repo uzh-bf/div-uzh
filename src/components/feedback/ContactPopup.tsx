@@ -6,13 +6,15 @@ import DialogTitle from './CustomDialogHeader'
 
 declare const window: any
 
-interface ContactPopupProps {
+function ContactPopup({
+  open,
+  onClose,
+  language,
+}: {
   open: boolean
   onClose: any
   language: string
-}
-
-const SimpleDialog = ({ open, onClose, language }: ContactPopupProps) => {
+}) {
   let title = ''
   let contentText: any
 
@@ -80,4 +82,4 @@ const SimpleDialog = ({ open, onClose, language }: ContactPopupProps) => {
   )
 }
 
-export default SimpleDialog
+export default ContactPopup

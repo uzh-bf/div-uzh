@@ -6,7 +6,7 @@ import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
 import { getStaticPropsLanguage } from '../../lib/util'
 
-const RMarkdown = ({ language }: { language: string }) => {
+function RMarkdown({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
   const title = language === 'en' ? 'R-markdown' : 'R-Markdown'
   const subtitle =
