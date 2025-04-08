@@ -3,17 +3,7 @@ import clsx from 'clsx'
 import React from 'react'
 import pickColor from '../../lib/colorPicker'
 
-interface ContentBlockProps {
-  title: string
-  content: string
-  imgSrc: string
-  buttonText: string
-  link: string
-  imgContain: boolean
-  newTab: boolean
-}
-
-const ContentBlock = ({
+function ContentBlock({
   title,
   content,
   imgSrc,
@@ -21,7 +11,15 @@ const ContentBlock = ({
   link,
   imgContain,
   newTab,
-}: ContentBlockProps) => {
+}: {
+  title: string
+  content: string
+  imgSrc: string
+  buttonText: string
+  link: string
+  imgContain: boolean
+  newTab: boolean
+}) {
   const color = pickColor(title)
 
   return (

@@ -1,11 +1,7 @@
 import { Grid, Typography } from '@material-ui/core'
 import React from 'react'
 
-interface BlockContentProps {
-  content: any
-  color: string
-}
-const GridContent = ({ content, color }: BlockContentProps) => {
+function GridContent({ content, color }: { content: any; color: string }) {
   let personsArr: any[]
   personsArr = []
   content.gridElements.forEach((gridElement: any) => {

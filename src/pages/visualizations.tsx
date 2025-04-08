@@ -6,10 +6,7 @@ import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import { getStaticPropsLanguage } from '../lib/util'
 
-interface VisualizationsProps {
-  language: string
-}
-const Visualizations = ({ language }: VisualizationsProps) => {
+function Visualizations({ language }: { language: string }) {
   let title = ''
   let subtitle = ''
   let blockContent = []

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import React from 'react'
 import PageMenu from './Menu'
 
-const Header = ({
+function Header({
   tag,
   language,
   linkDE,
@@ -13,7 +13,7 @@ const Header = ({
   language: string
   linkDE: string
   linkEN: string
-}) => {
+}) {
   const title =
     language === 'en' ? 'Digital Visualization' : 'Digitale Visualisierung'
   const subtitle =

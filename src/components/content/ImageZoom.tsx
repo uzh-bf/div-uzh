@@ -5,12 +5,15 @@ import Zoom from '@material-ui/core/Zoom'
 import CloseIcon from '@material-ui/icons/Close'
 import React from 'react'
 
-interface ImageZoomProps {
+function ImageZoom({
+  open,
+  onClose,
+  screenshot,
+}: {
   open: boolean
   onClose: any
   screenshot: string
-}
-const ImageZoom = ({ open, onClose, screenshot }: ImageZoomProps) => {
+}) {
   return (
     <Modal
       open={open}

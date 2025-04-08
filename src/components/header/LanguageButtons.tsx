@@ -2,18 +2,17 @@ import { Box, MenuItem, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
 
-interface LanguageButtonsProps {
-  linkDE: string
-  linkEN: string
-  language: string
-  isMobile: boolean
-}
-const LanguageButtons = ({
+function LanguageButtons({
   linkDE,
   linkEN,
   language,
   isMobile,
-}: LanguageButtonsProps) => {
+}: {
+  linkDE: string
+  linkEN: string
+  language: string
+  isMobile: boolean
+}) {
   const link = language === 'de' ? linkEN : linkDE
 
   if (!isMobile) {

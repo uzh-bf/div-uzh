@@ -3,20 +3,19 @@ import Link from 'next/link'
 import React from 'react'
 import pickColor from '../../lib/colorPicker'
 
-interface GridTileProps {
-  data: any
-  pathFolder: string
-  filterContent: any
-  filterCategories: any
-  language: string
-}
 function GridTile({
   data,
   pathFolder,
   filterContent,
   filterCategories,
   language,
-}: GridTileProps) {
+}: {
+  data: any
+  pathFolder: string
+  filterContent: any
+  filterCategories: any
+  language: string
+}) {
   const mainCategory = filterCategories.filter(
     (categories: any) => categories.mainfilter === true
   )

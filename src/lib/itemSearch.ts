@@ -1,4 +1,6 @@
 import * as JsSearch from 'js-search'
+import { SingleFilter } from '../components/filter/reducer'
+import { MediaPage, ToolPage } from './types'
 
 export function searchByTerm(items: any, term: string) {
   const postIndex = new JsSearch.Search('title')
@@ -9,95 +11,82 @@ export function searchByTerm(items: any, term: string) {
   return postIndex.search(term)
 }
 
-export function searchByFilter(selectedData: any, data: any) {
-  let result = data
-
-  if (selectedData.length > 0) {
-    let findings: any[]
-    findings = []
-    const searches = createSearchParams(selectedData)
-
-    searches.forEach((search: any) => {
-      const postIndex = new JsSearch.Search('title')
-      postIndex.addIndex('filterAttributes')
-      postIndex.addDocuments(data)
-      const selectedFilters = search.map((item: any) => item.name).join('&')
-      const finding = postIndex.search(selectedFilters)
-      findings.push(finding)
-    })
-
-    result = [].concat.apply([], findings) //combine all the results
-    result = result.filter(
-      (item: any, index: number) => result.indexOf(item) === index
-    ) //make sure every hit is unique
+export function searchByFilter({
+  selectedFilters,
+  pagesData,
+}: {
+  selectedFilters: SingleFilter[]
+  pagesData: (MediaPage | ToolPage)[]
+}) {
+  if (selectedFilters.length === 0) {
+    return pagesData
   }
-  return result
-}
 
-function createSearchParams(selectedData: any) {
-  function cartesian(...args: any[]) {
-    let result: any[]
-    result = []
+  // build search index
+  const postIndex = new JsSearch.Search('title')
+  postIndex.addIndex('filterAttributes')
+  postIndex.addDocuments(pagesData)
 
-    function helper(arr: any, i: number) {
-      args[i].forEach((element: any) => {
-        let a = arr.slice(0) // clone arr
-        a.push(element)
-        if (i == args.length - 1) result.push(a)
-        else helper(a, i + 1)
+  // group filters by category (OR connections are to be applied within category)
+  const filtersByCategory = selectedFilters.reduce<
+    Record<string, SingleFilter[]>
+  >((acc, filter) => {
+    if (!acc[filter.filterCategory]) {
+      acc[filter.filterCategory] = []
+    }
+    acc[filter.filterCategory].push(filter)
+    return acc
+  }, {})
+
+  // start with all pages
+  let results = pagesData
+
+  // process each category with AND logic between categories
+  Object.values(filtersByCategory).forEach((filters) => {
+    let categoryResults: any[] = []
+
+    // separate OR and AND filters within this category
+    const orFilters = filters.filter((filter) => filter.orConnection)
+    const andFilters = filters.filter((filter) => !filter.orConnection)
+
+    // process OR filters - any match is acceptable
+    if (orFilters.length > 0) {
+      orFilters.forEach((filter) => {
+        const filterResults = postIndex.search(filter.name)
+        categoryResults = [...categoryResults, ...filterResults]
       })
+
+      // remove duplicates from OR results
+      categoryResults = categoryResults.filter(
+        (item, index, self) =>
+          self.findIndex((i) => i.title === item.title) === index
+      )
     }
-    helper([], 0)
-    return result
-  }
 
-  function groupArrayOfObjects(list: any, key: any) {
-    return list.reduce(function (rv: any, x: any) {
-      ;(rv[x[key]] = rv[x[key]] || []).push(x)
-      return rv
-    }, {})
-  }
+    // process AND filters - all must match
+    if (andFilters.length > 0) {
+      let andResults = results
 
-  const andConnections = selectedData.filter(
-    (selection: any) => !selection.orConnection
-  )
-  const orConnections = selectedData.filter(
-    (selection: any) => selection.orConnection
-  )
+      andFilters.forEach((filter) => {
+        const filterResults: (MediaPage | ToolPage)[] = postIndex.search(
+          filter.name
+        )
+        andResults = andResults.filter((item) =>
+          filterResults.some(
+            (filteredItem) => filteredItem.title === item.title
+          )
+        )
+      })
 
-  let groupedOrConnectionstemp = groupArrayOfObjects(
-    orConnections,
-    'filterCategory'
-  )
-  let groupedOrConnections: any[]
-  groupedOrConnections = []
-
-  if (Object.keys(groupedOrConnectionstemp).length == 1) {
-    groupedOrConnections =
-      groupedOrConnectionstemp[Object.keys(groupedOrConnectionstemp)[0]]
-    if (groupedOrConnections.length > 1) {
-      groupedOrConnections = Object.values(groupedOrConnections)
+      // set category results
+      categoryResults = andResults
     }
-  } else if (Object.keys(groupedOrConnectionstemp).length > 1) {
-    groupedOrConnections = Object.values(groupedOrConnectionstemp)
-  }
-  let orConnectionsFinal = []
 
-  if (Object.keys(groupedOrConnectionstemp).length > 1) {
-    orConnectionsFinal = cartesian(
-      groupedOrConnections[0],
-      groupedOrConnections[1]
+    // apply AND logic between categories by intersecting with previous results
+    results = results.filter((item) =>
+      categoryResults.some((catItem) => catItem.title === item.title)
     )
-  } else {
-    orConnectionsFinal = groupedOrConnections
-  }
+  })
 
-  if (orConnections.length > 0) {
-    if (Object.keys(groupedOrConnectionstemp).length == 1) {
-      return orConnectionsFinal.map((con: any) => [con].concat(andConnections))
-    }
-    return orConnectionsFinal.map((con: any) => con.concat(andConnections))
-  } else {
-    return [andConnections]
-  }
+  return results
 }

@@ -1,20 +1,43 @@
+import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
 import DefaultLayout from '../components/DefaultLayout'
 import Filter from '../components/filter/Filter'
+import {
+  MediaFilter,
+  MediaFilterCategory,
+  MediaPage,
+  ToolFilter,
+  ToolFilterCategory,
+  ToolPage,
+} from '../lib/types'
 import * as Util from '../lib/util'
 
-interface HomeProps {
-  sourceArr: any
-  frontMatterArr: any
-  filenames: any
-  language: string
-}
-export default function Home({
-  sourceArr,
-  frontMatterArr,
-  filenames,
+function Home({
+  mediafiltercategories,
+  mediafilters,
+  toolfiltercategories,
+  toolfilters,
+  mediapages,
+  toolpages,
   language,
-}: HomeProps) {
+}: {
+  mediafiltercategories?: {
+    source: MDXRemoteSerializeResult
+    mediafiltercategory: MediaFilterCategory
+  }[]
+  mediafilters?: {
+    source: MDXRemoteSerializeResult
+    mediafilter: MediaFilter
+  }[]
+  toolfiltercategories?: {
+    source: MDXRemoteSerializeResult
+    toolfiltercategory: ToolFilterCategory
+  }[]
+  toolfilters?: { source: MDXRemoteSerializeResult; toolfilter: ToolFilter }[]
+  mediapages?: { source: MDXRemoteSerializeResult; mediapage: MediaPage }[]
+  toolpages?: { source: MDXRemoteSerializeResult; toolpage: ToolPage }[]
+  language: string
+}) {
   return (
     <div>
       <Head>
@@ -34,9 +57,20 @@ export default function Home({
         language={language}
       >
         <Filter
-          sourceArr={sourceArr}
-          frontMatterArr={frontMatterArr}
-          filenames={filenames}
+          mediaFilterCategories={
+            mediafiltercategories?.map(
+              (category) => category.mediafiltercategory
+            ) || []
+          }
+          mediaFilters={mediafilters?.map((filter) => filter.mediafilter) || []}
+          toolFilterCategories={
+            toolfiltercategories?.map(
+              (category) => category.toolfiltercategory
+            ) || []
+          }
+          toolFilters={toolfilters?.map((filter) => filter.toolfilter) || []}
+          mediaPages={mediapages?.map((page) => page.mediapage) || []}
+          toolPages={toolpages?.map((page) => page.toolpage) || []}
           language={language}
         />
       </DefaultLayout>
@@ -52,3 +86,4 @@ export const getStaticProps = Util.getStaticPropsFolders([
   'mediapages',
   'toolpages',
 ])
+export default Home

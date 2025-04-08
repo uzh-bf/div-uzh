@@ -7,13 +7,13 @@ import Lunchtalk from '../components/lunchtalks/Lunchtalk'
 import { Blogpost as BlogpostType } from '../lib/types'
 import * as Util from '../lib/util'
 
-const Lunchtalks = ({
+function Lunchtalks({
   blogposts = [],
   language,
 }: {
   blogposts?: { source: MDXRemoteSerializeResult; blogpost: BlogpostType }[]
   language: string
-}) => {
+}) {
   const title = 'Lunchtalks'
   const subtitle =
     language === 'en'
