@@ -24,7 +24,7 @@ function ImageZoom({
       }}
     >
       <Zoom in={open}>
-        <Box width={'80%'} maxWidth={'1600px'}>
+        <Box width="80%" maxWidth="1600px">
           <IconButton
             style={{ position: 'absolute', right: '5px', top: '5px' }}
             onClick={onClose}
@@ -35,7 +35,7 @@ function ImageZoom({
             <img
               src={screenshot}
               style={{ cursor: 'zoom-out' }}
-              alt={'screenshot'}
+              alt="screenshot"
             />
           </Box>
         </Box>

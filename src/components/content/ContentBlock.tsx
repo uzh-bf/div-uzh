@@ -36,7 +36,7 @@ function ContentBlock({
                 href={link}
                 rel="noopener noreferrer"
                 target={newTab ? '_blank' : ''}
-                style={{ color: color, textDecoration: 'none' }}
+                style={{ color, textDecoration: 'none' }}
               >
                 <b>&gt;</b> {buttonText}
               </a>
@@ -45,7 +45,7 @@ function ContentBlock({
         </div>
         <div className="hidden w-1/2 flex-1 items-center justify-items-center md:flex">
           <img
-            alt={`image for ${title}`}
+            alt={title}
             className={clsx(
               'h-full w-full opacity-90',
               imgContain ? 'object-contain' : 'object-cover'

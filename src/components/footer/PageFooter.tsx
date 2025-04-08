@@ -1,3 +1,4 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */ // TODO: re-introduce this line once next has been upgraded
 import { Box, Divider, Grid, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React, { useState } from 'react'
@@ -85,7 +86,7 @@ function PageFooter({ language }: { language: string }) {
             </Typography>
             <Grid container spacing={3}>
               <Grid item xs={12} sm={6} md={12} lg={6}>
-                <Link href="https://www.uzh.ch">
+                <Link passHref href="https://www.uzh.ch">
                   <img
                     src="/assets/footer/uzh.svg"
                     alt="UZH Logo"
@@ -100,7 +101,7 @@ function PageFooter({ language }: { language: string }) {
                   alignItems="center"
                   justifyContent="center"
                 >
-                  <Link href="https://www.swissuniversities.ch">
+                  <Link passHref href="https://www.swissuniversities.ch">
                     <img
                       src="/assets/footer/swissuni.svg"
                       alt="Swissuniversities"
@@ -121,7 +122,7 @@ function PageFooter({ language }: { language: string }) {
             <Typography style={{ marginBottom: 20 }}>
               <b>{structureTitle}</b>
             </Typography>
-            <Link href={linkValues[0]}>
+            <Link passHref href={linkValues[0]}>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -132,7 +133,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[0]}
               </Typography>
             </Link>
-            <Link href={linkValues[1]}>
+            <Link passHref href={linkValues[1]}>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -143,7 +144,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[1]}
               </Typography>
             </Link>
-            <Link href={linkValues[2]}>
+            <Link passHref href={linkValues[2]}>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -154,7 +155,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[2]}
               </Typography>
             </Link>
-            <Link href={linkValues[3]}>
+            <Link passHref href={linkValues[3]}>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -165,7 +166,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[3]}
               </Typography>
             </Link>
-            <Link href={linkValues[4]}>
+            <Link passHref href={linkValues[4]}>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -183,7 +184,7 @@ function PageFooter({ language }: { language: string }) {
       <Box paddingTop="20px">
         <div style={{ fontSize: '0.7em' }}>
           © {uzhText} | {date.getFullYear()} |{' '}
-          <Link href={linkURL}>
+          <Link passHref href={linkURL}>
             <a
               style={{
                 color: '#F088A5',

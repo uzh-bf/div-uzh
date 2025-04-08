@@ -1,24 +1,19 @@
 import { Grid, Typography } from '@material-ui/core'
 import React from 'react'
+import { GridBlocksSimpleSite } from '../../lib/types'
 
-function GridContent({ content, color }: { content: any; color: string }) {
-  let personsArr: any[]
-  personsArr = []
-  content.gridElements.forEach((gridElement: any) => {
-    personsArr.push(
-      <Grid item xs={12} sm={6} md={4} lg={4} key={gridElement.name}>
-        <Typography variant="body1">
-          <b>{gridElement.name}</b>
-          <br />
-          {gridElement.description}
-        </Typography>
-      </Grid>
-    )
-  })
-
+function GridContent({ content }: { content: GridBlocksSimpleSite }) {
   return (
     <Grid container spacing={3}>
-      {personsArr}
+      {content.gridElements.map((gridElement) => (
+        <Grid item xs={12} sm={6} md={4} lg={4} key={gridElement.name}>
+          <Typography variant="body1">
+            <b>{gridElement.name}</b>
+            <br />
+            {gridElement.description}
+          </Typography>
+        </Grid>
+      ))}
     </Grid>
   )
 }

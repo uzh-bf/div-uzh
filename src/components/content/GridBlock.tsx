@@ -4,13 +4,7 @@ import { GridBlocksSimpleSite } from '../../lib/types'
 import ContentRow from './ContentRow'
 import GridContent from './GridContent'
 
-function GridBlock({
-  color,
-  gridBlock,
-}: {
-  color: string
-  gridBlock: GridBlocksSimpleSite
-}) {
+function GridBlock({ gridBlock }: { gridBlock: GridBlocksSimpleSite }) {
   return (
     <ContentRow
       description={
@@ -18,7 +12,7 @@ function GridBlock({
           <b>{gridBlock.title}</b>
         </Typography>
       }
-      content={<GridContent color={color} content={gridBlock} />}
+      content={<GridContent content={gridBlock} />}
     />
   )
 }

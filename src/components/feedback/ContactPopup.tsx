@@ -25,7 +25,7 @@ function ContactPopup({
         Do you know a useful tool, have questions about the project or problems
         with the website?
         <br />
-        Send us a message and we'll get back to you.
+        Send us a message and we&apos;ll get back to you.
       </DialogContentText>
     )
   } else {
@@ -51,13 +51,21 @@ function ContactPopup({
     s.type = 'text/javascript'
     s.src =
       'https://www.bf-tools.uzh.ch/applications/easyforms/static_files/js/form.widget.js'
-    s.onload = s.onreadystatechange = function () {
-      const rs = this.readyState
-      if (rs) if (rs != 'complete') if (rs != 'loaded') return
+
+    const handleScriptLoad = function handleScriptLoad() {
+      const { readyState } = s
+      if (readyState && readyState !== 'complete' && readyState !== 'loaded')
+        return
       try {
         new window.EasyForms().initialize(options).display()
-      } catch (e) {}
+      } catch (error) {
+        // eslint-disable-next-line no-console
+        console.error('Error initializing EasyForms:', error)
+      }
     }
+
+    s.onload = handleScriptLoad
+    s.onreadystatechange = handleScriptLoad
     const scr = document.getElementsByTagName('script')[0]
     const par = scr.parentNode
     // @ts-ignore

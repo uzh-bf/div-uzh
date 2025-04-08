@@ -66,7 +66,7 @@ function Simplesite({
     const orderedGridBlocks = sortBy(gridBlocks, [prop('order'), 'asc'])
     textComponents = textComponents.concat(
       orderedGridBlocks.map((block) => (
-        <GridBlock key={block.title} color={color} gridBlock={block} />
+        <GridBlock key={block.title} gridBlock={block} />
       ))
     )
   }

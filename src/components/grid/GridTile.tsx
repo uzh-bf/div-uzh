@@ -21,29 +21,24 @@ function GridTile({
   )
   const chips = filterContent
     .filter(
-      (filterItem: any) => filterItem.filterCategory == mainCategory[0].name
+      (filterItem: any) => filterItem.filterCategory === mainCategory[0].name
     )
-    .filter((filter: any) => {
-      return data.filterAttributes.indexOf(filter.name) !== -1
-    })
+    .filter((filter: any) => data.filterAttributes.indexOf(filter.name) !== -1)
     .map((filter: any) => filter.display_name)
 
   // hardcoded Link for UZH-Icons-Tile (redirects do not work for this usecase) - only for div-Website needed
   let link = ''
   if (data.title.replace(/\s+/g, '-').toLowerCase() === 'uzh-icons') {
-    link = language + '/' + 'uzh_icons'
+    link = `${language}/uzh_icons`
   } else {
-    link =
-      language +
-      '/' +
-      pathFolder +
-      '/' +
-      data.title.replace(/\s+/g, '-').toLowerCase()
+    link = `${language}/${pathFolder}/${data.title
+      .replace(/\s+/g, '-')
+      .toLowerCase()}`
   }
 
   return (
-    <Link href={link}>
-      <Grow in={true} mountOnEnter unmountOnExit>
+    <Link href={link} passHref>
+      <Grow in mountOnEnter unmountOnExit>
         <Box
           style={{
             background: pickColor(data.title),
