@@ -1,6 +1,6 @@
 import { Box } from '@material-ui/core'
 import React from 'react'
-import { setSelectedTab } from './reducer'
+import { FilterAction, setSelectedTab } from './reducer'
 import TabHead from './TabHead'
 
 function Tabs({
@@ -13,7 +13,7 @@ function Tabs({
 }: {
   tabs: Record<string, React.ReactNode>
   expand: () => void
-  dispatch: React.Dispatch<any>
+  dispatch: React.Dispatch<FilterAction>
   selectedTab: string
   language: string
   children?: React.ReactNode

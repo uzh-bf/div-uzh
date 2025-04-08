@@ -1,21 +1,31 @@
 import { Box, Grid, Typography } from '@material-ui/core'
 import React from 'react'
+import { sortBy } from 'remeda'
 import { searchByFilter, searchByTerm } from '../../lib/itemSearch'
+import {
+  MediaFilter,
+  MediaFilterCategory,
+  MediaPage,
+  ToolFilter,
+  ToolFilterCategory,
+  ToolPage,
+} from '../../lib/types'
+import { SingleFilter } from '../filter/reducer'
 import GridTile from './GridTile'
 
 interface TileGridProps {
-  selectedData: any
-  data: any
-  filterContent: any
-  filterCategories: any
+  pathFolder: 'media' | 'tools'
+  selectedFilters: SingleFilter[]
+  pagesData: MediaPage[] | ToolPage[]
+  filterContent: MediaFilter[] | ToolFilter[]
+  filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
   searchTerm: string
   message: string
-  pathFolder: string
   language: string
 }
 function TileGrid({
-  selectedData,
-  data,
+  selectedFilters,
+  pagesData,
   filterContent,
   filterCategories,
   searchTerm,
@@ -23,15 +33,16 @@ function TileGrid({
   pathFolder,
   language,
 }: TileGridProps) {
-  let result = searchByFilter(selectedData, data)
-  if (searchTerm) {
-    result = searchByTerm(result, searchTerm)
-  }
-  result = result.sort(function (a: any, b: any) {
-    if (a.title.toLowerCase() < b.title.toLowerCase()) return -1
-    if (a.title.toLowerCase() > b.title.toLowerCase()) return 1
-    return 0
-  })
+  const result = React.useMemo(() => {
+    let filteredData = searchByFilter({ selectedFilters, pagesData })
+
+    if (searchTerm) {
+      filteredData = searchByTerm(filteredData, searchTerm)
+    }
+
+    return sortBy(filteredData, (item) => item.title.toLowerCase())
+  }, [selectedFilters, pagesData, searchTerm])
+
   if (result.length > 0) {
     return (
       <Grid container>
@@ -49,13 +60,13 @@ function TileGrid({
         ))}
       </Grid>
     )
-  } else {
-    return (
-      <Box textAlign="center">
-        <Typography variant="subtitle1">{message}</Typography>
-      </Box>
-    )
   }
+
+  return (
+    <Box textAlign="center">
+      <Typography variant="subtitle1">{message}</Typography>
+    </Box>
+  )
 }
 
 export default TileGrid
