@@ -1,9 +1,9 @@
-import MuiDialogTitle from '@material-ui/core/DialogTitle'
-import IconButton from '@material-ui/core/IconButton'
-import { createStyles } from '@material-ui/core/styles'
-import withStyles from '@material-ui/core/styles/withStyles'
-import Typography from '@material-ui/core/Typography'
-import CloseIcon from '@material-ui/icons/Close'
+import CloseIcon from '@mui/icons-material/Close'
+import MuiDialogTitle from '@mui/material/DialogTitle'
+import IconButton from '@mui/material/IconButton'
+import Typography from '@mui/material/Typography'
+import { createStyles } from '@mui/styles'
+import withStyles from '@mui/styles/withStyles'
 import React from 'react'
 
 // TODO: migrate this component to a newer setting with function definition consistent with the other functional components and included (once material UI has been updated to the newest version)
@@ -31,13 +31,14 @@ const CustomDialogHeader = withStyles(styles)(
     onClose: () => void
     children?: React.ReactNode
   }) => (
-    <MuiDialogTitle disableTypography className={classes.root}>
+    <MuiDialogTitle className={classes.root}>
       <Typography variant="h6">{children}</Typography>
       {onClose ? (
         <IconButton
           aria-label="close"
           className={classes.closeButton}
           onClick={onClose}
+          size="large"
         >
           <CloseIcon />
         </IconButton>

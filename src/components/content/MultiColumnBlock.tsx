@@ -1,5 +1,4 @@
-import { Grid, Typography } from '@material-ui/core'
-import React from 'react'
+import { Grid, Typography } from '@mui/material'
 import { MultiColumnBlockSimpleSite } from '../../lib/types'
 import ColumnBlock from './ColumnBlock'
 import ContentRow from './ContentRow'

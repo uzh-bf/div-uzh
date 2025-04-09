@@ -1,5 +1,4 @@
 import Head from 'next/head'
-import React from 'react'
 import ContentBlock from '../components/content/ContentBlock'
 import ContentRow from '../components/content/ContentRow'
 import DefaultLayout from '../components/DefaultLayout'

@@ -1,5 +1,4 @@
 import { MDXRemoteSerializeResult } from 'next-mdx-remote'
-import React from 'react'
 import pickColor from '../../lib/colorPicker'
 import { Blogpost } from '../../lib/types'
 import ContentRow from '../content/ContentRow'

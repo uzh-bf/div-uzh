@@ -1,7 +1,5 @@
-import { Box, NoSsr } from '@material-ui/core'
-import { ThemeProvider } from '@material-ui/styles'
+import { Box, NoSsr } from '@mui/material'
 import React, { useEffect, useState } from 'react'
-import useTheme from '../lib/useTheme'
 import ButtonBar from './footer/ButtonBar'
 import PageFooter from './footer/PageFooter'
 import PageHeader from './header/PageHeader'
@@ -19,7 +17,6 @@ function DefaultLayout({
   tagEN: string
   language: string
 }) {
-  const theme = useTheme()
   const langTag = language === 'de' ? tag : tagEN
   const [linkDE, setLinkDE] = useState('/de')
   const [linkEN, setLinkEN] = useState('/en')
@@ -48,40 +45,38 @@ function DefaultLayout({
 
   return (
     <NoSsr>
-      <ThemeProvider theme={theme}>
-        <Box flexDirection="column" display="flex" height="100%">
+      <Box flexDirection="column" display="flex" height="100%">
+        <Box
+          margin="auto"
+          width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
+        >
+          <PageHeader
+            tag={langTag}
+            language={language}
+            linkDE={linkDE}
+            linkEN={linkEN}
+          />
+        </Box>
+        <Box style={{ background }} flexGrow="1" marginTop="60px">
+          <Box
+            margin="auto"
+            width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
+            marginTop="20px"
+            marginBottom="150px"
+          >
+            {children}
+          </Box>
+        </Box>
+        <Box style={{ background: 'white' }} marginTop="20px">
           <Box
             margin="auto"
             width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
           >
-            <PageHeader
-              tag={langTag}
-              language={language}
-              linkDE={linkDE}
-              linkEN={linkEN}
-            />
-          </Box>
-          <Box style={{ background }} flexGrow="1" marginTop="60px">
-            <Box
-              margin="auto"
-              width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
-              marginTop="20px"
-              marginBottom="150px"
-            >
-              {children}
-            </Box>
-          </Box>
-          <Box style={{ background: 'white' }} marginTop="20px">
-            <Box
-              margin="auto"
-              width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
-            >
-              <PageFooter language={language} />
-            </Box>
+            <PageFooter language={language} />
           </Box>
         </Box>
-        <ButtonBar language={language} />
-      </ThemeProvider>
+      </Box>
+      <ButtonBar language={language} />
     </NoSsr>
   )
 }

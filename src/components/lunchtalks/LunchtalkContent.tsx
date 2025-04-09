@@ -1,6 +1,5 @@
-import { Grid } from '@material-ui/core'
+import { Grid } from '@mui/material'
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
-import React from 'react'
 import { Blogpost } from '../../lib/types'
 import useTheme from '../../lib/useTheme'
 import LunchtalkVideoLink from './LunchtalkVideoLink'

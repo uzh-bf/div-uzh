@@ -1,5 +1,5 @@
-import { Button } from '@material-ui/core'
-import FeedbackOutlinedIcon from '@material-ui/icons/FeedbackOutlined'
+import FeedbackOutlinedIcon from '@mui/icons-material/FeedbackOutlined'
+import { Button } from '@mui/material'
 import React from 'react'
 import ContactPopup from './ContactPopup'
 

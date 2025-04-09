@@ -1,6 +1,5 @@
-import { Typography } from '@material-ui/core'
+import { Typography } from '@mui/material'
 import de from 'hyphenated-de'
-import React from 'react'
 import Hyphenated from 'react-hyphen'
 import { Blogpost } from '../../lib/types'
 

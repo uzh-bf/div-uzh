@@ -1,6 +1,5 @@
-import { Typography } from '@material-ui/core'
+import { Typography } from '@mui/material'
 import { push } from '@socialgouv/matomo-next'
-import React from 'react'
 
 function LunchtalkVideoLink({
   link,

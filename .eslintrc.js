@@ -1,15 +1,20 @@
-const { eslint } = require('@uzh-bf/code-style-react-ts')
+// TODO: update typescript version in this package and then re-introduce codestyle again
+// const { eslint } = require('@uzh-bf/code-style-react-ts')
 
 module.exports = {
-  ...eslint,
+  // ...eslint,
   overrides: [
     {
       files: ['*.jsx,*.tsx,*.js,*.ts'],
     },
   ],
-  extends: [...eslint.extends, 'next', 'next/core-web-vitals'],
+  extends: [
+    // ...eslint.extends,
+    'next',
+    'next/core-web-vitals',
+  ],
   rules: {
-    ...eslint.rules,
+    // ...eslint.rules,
     '@next/next/no-img-element': 'off',
     'react/jsx-props-no-spreading': 'off',
     'react/require-default-props': 'off',

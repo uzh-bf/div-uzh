@@ -1,9 +1,8 @@
-import { Box } from '@material-ui/core'
-import IconButton from '@material-ui/core/IconButton'
-import Modal from '@material-ui/core/Modal'
-import Zoom from '@material-ui/core/Zoom'
-import CloseIcon from '@material-ui/icons/Close'
-import React from 'react'
+import CloseIcon from '@mui/icons-material/Close'
+import { Box } from '@mui/material'
+import IconButton from '@mui/material/IconButton'
+import Modal from '@mui/material/Modal'
+import Zoom from '@mui/material/Zoom'
 
 function ImageZoom({
   open,
@@ -28,6 +27,7 @@ function ImageZoom({
           <IconButton
             style={{ position: 'absolute', right: '5px', top: '5px' }}
             onClick={onClose}
+            size="large"
           >
             <CloseIcon />
           </IconButton>

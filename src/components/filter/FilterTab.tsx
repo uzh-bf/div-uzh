@@ -1,7 +1,8 @@
-import { Box, Button, Collapse, Grid } from '@material-ui/core'
-import ClearOutlinedIcon from '@material-ui/icons/ClearOutlined'
-import ExpandLessOutlinedIcon from '@material-ui/icons/ExpandLessOutlined'
-import ExpandMoreOutlinedIcon from '@material-ui/icons/ExpandMoreOutlined'
+import ClearOutlinedIcon from '@mui/icons-material/ClearOutlined'
+import ExpandLessOutlinedIcon from '@mui/icons-material/ExpandLessOutlined'
+import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
+import { Box, Button, Collapse, Grid } from '@mui/material'
+import clsx from 'clsx'
 import { useState } from 'react'
 import { sortBy } from 'remeda'
 import {
@@ -67,8 +68,13 @@ function FilterTab({
                     setFilter([])
                     setSearchTerm('')
                   }}
+                  className={clsx(
+                    selectedData.length > 0 || searchTerm !== ''
+                      ? 'text-black hover:bg-gray-100'
+                      : ''
+                  )}
                 >
-                  <ClearOutlinedIcon style={{ marginRight: '10px' }} />{' '}
+                  <ClearOutlinedIcon className="mr-2.5" />
                   {language === 'en' ? 'Clear Filters' : 'Filter löschen'}
                 </Button>
               </div>

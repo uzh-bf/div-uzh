@@ -1,12 +1,9 @@
-import { Box, Grid, Grow } from '@material-ui/core'
-import { ThemeProvider } from '@material-ui/core/styles'
-import React, { useEffect, useState } from 'react'
-import useTheme from '../../lib/useTheme'
+import { Box, Grid, Grow } from '@mui/material'
+import { useEffect, useState } from 'react'
 import ContactButton from '../feedback/ContactButton'
 import ScrollToTopComponent from '../scroll/ScrollToTop'
 
 function ButtonBar({ language }: { language: string }) {
-  const theme = useTheme()
   const [visible, setVisible] = useState(false)
   const toggleVisibility = () => setVisible(window.pageYOffset > 300)
 
@@ -28,14 +25,10 @@ function ButtonBar({ language }: { language: string }) {
         >
           <Grid container spacing={1}>
             <Grid item>
-              <ThemeProvider theme={theme}>
-                <ContactButton language={language} />
-              </ThemeProvider>
+              <ContactButton language={language} />
             </Grid>
             <Grid item>
-              <ThemeProvider theme={theme}>
-                <ScrollToTopComponent />
-              </ThemeProvider>
+              <ScrollToTopComponent />
             </Grid>
           </Grid>
         </Box>

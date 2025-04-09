@@ -1,6 +1,5 @@
-import { Box, Chip, Typography } from '@material-ui/core'
+import { Box, Chip, Typography } from '@mui/material'
 import Link from 'next/link'
-import React from 'react'
 import PageMenu from './Menu'
 
 function Header({

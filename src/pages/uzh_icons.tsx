@@ -1,14 +1,10 @@
-import { ThemeProvider } from '@material-ui/core/styles'
 import Head from 'next/head'
-import React from 'react'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import IconsView from '../components/icons/IconsView'
-import useTheme from '../lib/useTheme'
 import { getStaticPropsLanguage } from '../lib/util'
 
 function UZHIcons({ language }: { language: string }) {
-  const theme = useTheme()
   const title = language === 'en' ? 'Icons' : 'Icons'
   const subtitle =
     language === 'en'
@@ -28,10 +24,8 @@ function UZHIcons({ language }: { language: string }) {
         tagEN={title}
         language={language}
       >
-        <ThemeProvider theme={theme}>
-          <Header title={title} subtitle={subtitle} language={language} />
-          <IconsView language={language} />
-        </ThemeProvider>
+        <Header title={title} subtitle={subtitle} language={language} />
+        <IconsView language={language} />
       </DefaultLayout>
     </>
   )

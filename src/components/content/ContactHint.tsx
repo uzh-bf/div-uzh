@@ -1,5 +1,5 @@
-import { Typography } from '@material-ui/core'
-import React, { Dispatch, SetStateAction } from 'react'
+import { Typography } from '@mui/material'
+import { Dispatch, SetStateAction } from 'react'
 import useTheme from '../../lib/useTheme'
 import ContentRow from './ContentRow'
 

@@ -1,6 +1,5 @@
 import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
-import React from 'react'
 import ContentRow from '../../components/content/ContentRow'
 import DefaultLayout from '../../components/DefaultLayout'
 import Content from '../../components/details/Content'

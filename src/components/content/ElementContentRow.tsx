@@ -1,5 +1,4 @@
-import { Typography } from '@material-ui/core'
-import React from 'react'
+import { Typography } from '@mui/material'
 import ContentRow, { ContentRowProps } from './ContentRow'
 
 function ElementContentRow({ description, content }: ContentRowProps) {

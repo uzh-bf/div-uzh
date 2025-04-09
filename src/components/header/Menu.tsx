@@ -1,5 +1,5 @@
-import { Box, Button, Drawer } from '@material-ui/core'
-import MenuIcon from '@material-ui/icons/Menu'
+import MenuIcon from '@mui/icons-material/Menu'
+import { Box, Button, Drawer } from '@mui/material'
 import React from 'react'
 import LanguageButtons from './LanguageButtons'
 import MenuItemsDesktop from './MenuItemsDesktop'

@@ -1,7 +1,7 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */ // TODO: re-introduce this line once next has been upgraded
-import { Box, Divider, Grid, Typography } from '@material-ui/core'
+import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
-import React, { useState } from 'react'
+import { useState } from 'react'
 import ContactPopup from '../feedback/ContactPopup'
 
 function PageFooter({ language }: { language: string }) {

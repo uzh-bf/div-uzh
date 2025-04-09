@@ -1,6 +1,6 @@
-import Box from '@material-ui/core/Box'
-import Button from '@material-ui/core/Button'
-import React, { useState } from 'react'
+import Box from '@mui/material/Box'
+import Button from '@mui/material/Button'
+import { useState } from 'react'
 import { IconBundleObject } from './collection/useIcons'
 import IconDialog from './IconDialog'
 
@@ -16,12 +16,11 @@ function IconTile({
   return (
     <Box>
       <Button
-        style={{ width: '100%', paddingTop: '100%', position: 'relative' }}
+        className="relative w-full hover:bg-gray-100"
+        style={{ paddingTop: '100%' }}
         onClick={() => setOpen(true)}
       >
-        <Box
-          style={{ position: 'absolute', top: 0, left: 0, bottom: 0, right: 0 }}
-        >
+        <Box className="absolute bottom-0 left-0 right-0 top-0">
           {icon.icon()}
         </Box>
       </Button>

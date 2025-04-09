@@ -1,6 +1,6 @@
-import { Box } from '@material-ui/core'
+import { Box } from '@mui/material'
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
-import React, { useState } from 'react'
+import { useState } from 'react'
 import 'react-medium-image-zoom/dist/styles.css'
 import pickColor from '../../lib/colorPicker'
 import useTheme from '../../lib/useTheme'
