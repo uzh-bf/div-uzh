@@ -1,15 +1,7 @@
-import { Box, Grid, Grow, Theme } from '@mui/material'
+import { Box, Grid, Grow } from '@mui/material'
 import { useEffect, useState } from 'react'
 import ContactButton from '../feedback/ContactButton'
 import ScrollToTopComponent from '../scroll/ScrollToTop'
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
 
 function ButtonBar({ language }: { language: string }) {
   const [visible, setVisible] = useState(false)

@@ -1,4 +1,3 @@
-import { Theme } from '@mui/material'
 import FormControl from '@mui/material/FormControl'
 import FormGroup from '@mui/material/FormGroup'
 import FormLabel from '@mui/material/FormLabel'
@@ -10,14 +9,6 @@ import {
 } from '../../lib/types'
 import FilterCheckbox from './FilterCheckbox'
 import { SingleFilter } from './reducer'
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
 
 function FilterColumn({
   category,

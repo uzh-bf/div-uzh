@@ -1,13 +1,8 @@
-import { Theme } from '@mui/material'
 import Head from 'next/head'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import IconsView from '../components/icons/IconsView'
 import { getStaticPropsLanguage } from '../lib/util'
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
 
 function UZHIcons({ language }: { language: string }) {
   const title = language === 'en' ? 'Icons' : 'Icons'

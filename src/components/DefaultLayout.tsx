@@ -1,16 +1,8 @@
-import { Box, NoSsr, Theme } from '@mui/material'
+import { Box, NoSsr } from '@mui/material'
 import React, { useEffect, useState } from 'react'
 import ButtonBar from './footer/ButtonBar'
 import PageFooter from './footer/PageFooter'
 import PageHeader from './header/PageHeader'
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
-
-declare module '@mui/styles/defaultTheme' {
-  interface DefaultTheme extends Theme {}
-}
 
 function DefaultLayout({
   children,
