@@ -1,7 +1,6 @@
-import Checkbox from '@material-ui/core/Checkbox'
-import FormControlLabel from '@material-ui/core/FormControlLabel'
+import Checkbox from '@mui/material/Checkbox'
+import FormControlLabel from '@mui/material/FormControlLabel'
 import { push } from '@socialgouv/matomo-next'
-import React from 'react'
 import {
   MediaFilter,
   MediaFilterCategory,
@@ -29,6 +28,11 @@ function FilterCheckbox({
       control={
         <Checkbox
           checked={selected}
+          sx={{
+            '&.Mui-checked': {
+              color: 'secondary.main',
+            },
+          }}
           onChange={(e) => {
             if (e.target.checked) {
               add({

@@ -1,6 +1,5 @@
-import { Box, MenuItem, Typography } from '@material-ui/core'
+import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
-import React from 'react'
 
 function MenuItemsDesktop({
   linkItems,

@@ -1,7 +1,6 @@
-import InputAdornment from '@material-ui/core/InputAdornment'
-import TextField from '@material-ui/core/TextField'
-import SearchIcon from '@material-ui/icons/Search'
-import React from 'react'
+import SearchIcon from '@mui/icons-material/Search'
+import InputAdornment from '@mui/material/InputAdornment'
+import TextField from '@mui/material/TextField'
 
 function Search({
   value,
@@ -28,6 +27,15 @@ function Search({
       onChange={(e) => onChange(e.target.value)}
       variant="outlined"
       size="small"
+      sx={{
+        '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline':
+          {
+            borderColor: 'black',
+          },
+        '& .MuiInputLabel-root.Mui-focused': {
+          color: 'black',
+        },
+      }}
       InputProps={{
         startAdornment: (
           <InputAdornment position="start">

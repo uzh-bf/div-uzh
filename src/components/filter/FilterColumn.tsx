@@ -1,17 +1,23 @@
-import FormControl from '@material-ui/core/FormControl'
-import FormGroup from '@material-ui/core/FormGroup'
-import FormLabel from '@material-ui/core/FormLabel'
-import { ThemeProvider } from '@material-ui/core/styles'
-import React from 'react'
+import { Theme } from '@mui/material'
+import FormControl from '@mui/material/FormControl'
+import FormGroup from '@mui/material/FormGroup'
+import FormLabel from '@mui/material/FormLabel'
 import {
   MediaFilter,
   MediaFilterCategory,
   ToolFilter,
   ToolFilterCategory,
 } from '../../lib/types'
-import useTheme from '../../lib/useTheme'
 import FilterCheckbox from './FilterCheckbox'
 import { SingleFilter } from './reducer'
+
+declare module '@mui/styles/defaultTheme' {
+  interface DefaultTheme extends Theme {}
+}
+
+declare module '@mui/styles/defaultTheme' {
+  interface DefaultTheme extends Theme {}
+}
 
 function FilterColumn({
   category,
@@ -26,36 +32,30 @@ function FilterColumn({
   remove: (name: string) => void
   selected: SingleFilter[]
 }) {
-  const theme = useTheme()
-
   return (
-    <ThemeProvider theme={theme}>
-      <FormControl style={{ paddingLeft: '0.5em' }}>
-        <FormLabel style={{ color: 'black' }}>
-          {category.display_name}
-        </FormLabel>
-        <FormGroup>
-          {filters
-            .filter((filter) => filter.filterCategory === category.name)
-            .map((filter) => (
-              <FilterCheckbox
-                key={filter.name}
-                filter={filter}
-                category={category}
-                selected={
-                  selected
-                    ? selected.some(
-                        (selectedItem) => selectedItem.name === filter.name
-                      )
-                    : false
-                }
-                add={add}
-                remove={remove}
-              />
-            ))}
-        </FormGroup>
-      </FormControl>
-    </ThemeProvider>
+    <FormControl style={{ paddingLeft: '0.5em' }}>
+      <FormLabel style={{ color: 'black' }}>{category.display_name}</FormLabel>
+      <FormGroup>
+        {filters
+          .filter((filter) => filter.filterCategory === category.name)
+          .map((filter) => (
+            <FilterCheckbox
+              key={filter.name}
+              filter={filter}
+              category={category}
+              selected={
+                selected
+                  ? selected.some(
+                      (selectedItem) => selectedItem.name === filter.name
+                    )
+                  : false
+              }
+              add={add}
+              remove={remove}
+            />
+          ))}
+      </FormGroup>
+    </FormControl>
   )
 }
 

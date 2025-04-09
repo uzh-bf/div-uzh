@@ -1,4 +1,4 @@
-import { createTheme } from '@material-ui/core/styles'
+import { createTheme } from '@mui/material/styles'
 
 function useTheme() {
   const theme = createTheme({
@@ -41,46 +41,60 @@ function useTheme() {
         fontSize: '1.3em',
       },
     },
-    overrides: {
+    components: {
       MuiTabs: {
-        root: {
-          backgroundColor: 'white',
+        styleOverrides: {
+          root: {
+            backgroundColor: 'white',
+          },
         },
       },
       MuiCheckbox: {
-        root: {
-          color: 'black',
-          paddingTop: '5px',
-          paddingBottom: '5px',
+        styleOverrides: {
+          root: {
+            color: 'black',
+            paddingTop: '5px',
+            paddingBottom: '5px',
+          },
         },
       },
       MuiButton: {
-        root: {
-          borderRadius: 0,
+        styleOverrides: {
+          root: {
+            borderRadius: 0,
+          },
         },
       },
       MuiMenuItem: {
-        root: {
-          fontSize: '1em',
+        styleOverrides: {
+          root: {
+            fontSize: '1em',
+          },
         },
       },
       MuiFormLabel: {
-        root: {
-          fontFamily: '"Bitter", sans-serif',
-          fontSize: '1em',
-          fontWeight: 300,
-          paddingBottom: '5px',
+        styleOverrides: {
+          root: {
+            fontFamily: '"Bitter", sans-serif',
+            fontSize: '1em',
+            fontWeight: 300,
+            paddingBottom: '5px',
+          },
         },
       },
       MuiFormControlLabel: {
-        label: {
-          fontSize: '0.8em',
-          fontWeight: 300,
+        styleOverrides: {
+          label: {
+            fontSize: '0.8em',
+            fontWeight: 300,
+          },
         },
       },
       MuiOutlinedInput: {
-        root: {
-          borderRadius: 0,
+        styleOverrides: {
+          root: {
+            borderRadius: 0,
+          },
         },
       },
     },

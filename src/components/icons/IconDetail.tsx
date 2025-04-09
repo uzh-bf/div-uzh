@@ -1,6 +1,6 @@
-import Box from '@material-ui/core/Box'
-import Grid from '@material-ui/core/Grid'
-import React, { useState } from 'react'
+import Box from '@mui/material/Box'
+import Grid from '@mui/material/Grid'
+import { useState } from 'react'
 import { IconBundleObject } from './collection/useIcons'
 import IconSettings, { iconId } from './IconSettings'
 
@@ -39,9 +39,9 @@ function IconDetail({
 
   // white needs a special background
   return (
-    <Grid container spacing={2}>
+    <Grid container spacing={2} className="pl-9 pr-5">
       <Grid item xs={12} sm={12} md={8} lg={8}>
-        <Box bgcolor={color === '#FFFFFF' ? '#A9A9A9' : null}>
+        <Box color={color === '#FFFFFF' ? '#A9A9A9' : undefined}>
           {icon.icon(color, iconId)}
         </Box>
       </Grid>

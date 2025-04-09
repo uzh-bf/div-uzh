@@ -1,5 +1,4 @@
-import { Grid, Typography } from '@material-ui/core'
-import React from 'react'
+import { Grid, Typography } from '@mui/material'
 import ParsedText from '../../lib/mdxParser'
 import useTheme from '../../lib/useTheme'
 

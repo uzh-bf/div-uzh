@@ -1,6 +1,5 @@
-import { Box, MenuItem, Typography } from '@material-ui/core'
+import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
-import React from 'react'
 
 function LanguageButtons({
   linkDE,
@@ -19,32 +18,53 @@ function LanguageButtons({
     return (
       <>
         <Link href={link} passHref>
-          <Box marginLeft="20px" key={link}>
-            <MenuItem>
-              <Typography
-                className="mb-4"
-                color="primary"
-                style={{
-                  boxShadow: window.location.pathname.includes('/de')
-                    ? '0px 26.5px white'
-                    : '',
-                }}
-              >
-                DE{' '}
-              </Typography>
-              <Typography color="primary"> / </Typography>
-              <Typography
-                color="primary"
-                style={{
-                  boxShadow: window.location.pathname.includes('/en')
-                    ? '0px 26.5px white'
-                    : '',
-                }}
-              >
-                {' '}
-                EN
-              </Typography>
-            </MenuItem>
+          <Box
+            marginLeft="16px"
+            key={link}
+            display="flex"
+            alignItems="center"
+            component="a"
+            sx={{
+              textDecoration: 'none',
+              cursor: 'pointer',
+              padding: '0px 16px',
+              '&:hover': {
+                backgroundColor: 'rgba(0, 0, 0, 0.05)',
+              },
+            }}
+          >
+            <Typography
+              color="primary"
+              style={{
+                paddingBottom: '6px',
+                paddingTop: '6px',
+                boxShadow: window.location.pathname.includes('/de')
+                  ? '0px 1px white'
+                  : '',
+                marginRight: '4px',
+              }}
+            >
+              DE
+            </Typography>
+            <Typography
+              color="primary"
+              style={{ paddingBottom: '6px', paddingTop: '6px' }}
+            >
+              /
+            </Typography>
+            <Typography
+              color="primary"
+              sx={{
+                paddingBottom: '6px',
+                paddingTop: '6px',
+                boxShadow: window.location.pathname.includes('/en')
+                  ? '0px 1px white'
+                  : '',
+                marginLeft: '4px',
+              }}
+            >
+              EN
+            </Typography>
           </Box>
         </Link>
       </>
@@ -56,25 +76,26 @@ function LanguageButtons({
       <Box key={link}>
         <MenuItem>
           <Typography
-            className="mb-4 text-black"
-            style={{
+            sx={{
+              paddingBottom: '2px',
               boxShadow: window.location.pathname.includes('/de')
-                ? '0px 1px 0 0 black'
+                ? '0 1px 0 0 black'
                 : '',
+              marginRight: '4px',
             }}
           >
-            DE{' '}
+            DE
           </Typography>
-          <Typography className="text-black"> / </Typography>
+          <Typography>/</Typography>
           <Typography
-            className="text-black"
-            style={{
+            sx={{
+              paddingBottom: '2px',
               boxShadow: window.location.pathname.includes('/en')
-                ? '0px 1px 0 0 black'
+                ? '0 1px 0 0 black'
                 : '',
+              marginLeft: '4px',
             }}
           >
-            {' '}
             EN
           </Typography>
         </MenuItem>

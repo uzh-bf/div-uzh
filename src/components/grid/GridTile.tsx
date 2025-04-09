@@ -1,6 +1,5 @@
-import { Box, CardActionArea, Chip, Grow, Typography } from '@material-ui/core'
+import { Box, CardActionArea, Chip, Grow, Typography } from '@mui/material'
 import Link from 'next/link'
-import React from 'react'
 import pickColor from '../../lib/colorPicker'
 import {
   MediaFilter,

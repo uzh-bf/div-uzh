@@ -1,7 +1,6 @@
-import Box from '@material-ui/core/Box'
-import Button from '@material-ui/core/Button'
+import Box from '@mui/material/Box'
+import Button from '@mui/material/Button'
 import { push } from '@socialgouv/matomo-next'
-import React from 'react'
 import saveSvgAsPng from 'save-svg-as-png'
 
 function IconDownload({
@@ -16,8 +15,9 @@ function IconDownload({
   size: number
 }) {
   return (
-    <Box style={{ display: 'flex', justifyContent: 'flex-end' }}>
+    <Box className="flex justify-end">
       <Button
+        className="text-black hover:bg-gray-100"
         onClick={() => {
           if (format === 'SVG') {
             saveSvgAsPng.saveSvg(

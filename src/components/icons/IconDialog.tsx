@@ -1,6 +1,5 @@
-import Dialog from '@material-ui/core/Dialog'
-import DialogContent from '@material-ui/core/DialogContent'
-import React from 'react'
+import Dialog from '@mui/material/Dialog'
+import DialogContent from '@mui/material/DialogContent'
 import CustomDialogHeader from '../feedback/CustomDialogHeader'
 import { IconBundleObject } from './collection/useIcons'
 import IconDetail from './IconDetail'
@@ -21,7 +20,7 @@ function IconDialog({
       <CustomDialogHeader onClose={onClose}>
         Icon: {language === 'en' ? icon.nameEN : icon.name}
       </CustomDialogHeader>
-      <DialogContent>
+      <DialogContent sx={{ padding: 0 }}>
         <IconDetail icon={icon} language={language} />
       </DialogContent>
     </Dialog>

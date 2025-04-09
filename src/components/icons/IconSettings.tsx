@@ -1,7 +1,6 @@
-import Grid from '@material-ui/core/Grid'
-import MenuItem from '@material-ui/core/MenuItem'
-import TextField from '@material-ui/core/TextField'
-import React from 'react'
+import Grid from '@mui/material/Grid'
+import MenuItem from '@mui/material/MenuItem'
+import TextField from '@mui/material/TextField'
 import IconColor from './IconColor'
 import IconDownload from './IconDownload'
 
@@ -43,6 +42,15 @@ function IconSettings({
           margin="dense"
           value={color}
           onChange={(event) => setColor(event.target.value)}
+          sx={{
+            '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline':
+              {
+                borderColor: 'black',
+              },
+            '& .MuiInputLabel-root.Mui-focused': {
+              color: 'black',
+            },
+          }}
         />
       </Grid>
       <Grid item xs={12}>
@@ -58,6 +66,15 @@ function IconSettings({
           margin="dense"
           value={format}
           onChange={(event) => setFormat(event.target.value)}
+          sx={{
+            '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline':
+              {
+                borderColor: 'black',
+              },
+            '& .MuiInputLabel-root.Mui-focused': {
+              color: 'black',
+            },
+          }}
         >
           {formats.map((option) => (
             <MenuItem key={option} value={option}>
@@ -77,6 +94,15 @@ function IconSettings({
           label={sizeText}
           value={size}
           onChange={(event) => setSize(parseInt(event.target.value, 10))}
+          sx={{
+            '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline':
+              {
+                borderColor: 'black',
+              },
+            '& .MuiInputLabel-root.Mui-focused': {
+              color: 'black',
+            },
+          }}
         >
           {sizes.map((option) => (
             <MenuItem key={option} value={option}>

@@ -1,4 +1,4 @@
-import { Box, Typography } from '@material-ui/core'
+import { Box, Typography } from '@mui/material'
 
 function DetailItem({ name, value }: { name: string; value: string }) {
   return (

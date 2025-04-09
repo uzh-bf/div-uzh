@@ -1,4 +1,3 @@
-import React from 'react'
 import ElementContentRow from '../content/ElementContentRow'
 import TextContentRow from '../content/TextContentRow'
 import IconsGrid from './IconsGrid'

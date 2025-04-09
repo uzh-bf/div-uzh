@@ -1,5 +1,4 @@
-import { Grid, Typography } from '@material-ui/core'
-import React from 'react'
+import { Grid, Typography } from '@mui/material'
 import { GridBlocksSimpleSite } from '../../lib/types'
 
 function GridContent({ content }: { content: GridBlocksSimpleSite }) {

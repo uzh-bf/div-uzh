@@ -1,6 +1,5 @@
-import { Button } from '@material-ui/core'
-import ExpandLessOutlinedIcon from '@material-ui/icons/ExpandLessOutlined'
-import React from 'react'
+import ExpandLessOutlinedIcon from '@mui/icons-material/ExpandLessOutlined'
+import { Button } from '@mui/material'
 
 function ScrollToTopComponent() {
   const scrollToTop = () => () =>

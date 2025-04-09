@@ -1,7 +1,6 @@
-import Box from '@material-ui/core/Box'
-import CardActionArea from '@material-ui/core/CardActionArea'
-import Grid from '@material-ui/core/Grid'
-import React from 'react'
+import Box from '@mui/material/Box'
+import CardActionArea from '@mui/material/CardActionArea'
+import Grid from '@mui/material/Grid'
 
 const colors = [
   '#FFFFFF',

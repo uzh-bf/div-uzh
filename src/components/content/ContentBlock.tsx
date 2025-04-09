@@ -1,6 +1,5 @@
-import { Typography } from '@material-ui/core'
+import { Typography } from '@mui/material'
 import clsx from 'clsx'
-import React from 'react'
 import pickColor from '../../lib/colorPicker'
 
 function ContentBlock({

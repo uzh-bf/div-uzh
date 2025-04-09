@@ -1,5 +1,4 @@
-import { Typography } from '@material-ui/core'
-import React from 'react'
+import { Button, Typography } from '@mui/material'
 import pickColor from '../../lib/colorPicker'
 
 function Header({
@@ -17,20 +16,12 @@ function Header({
   return (
     <div className="mb-8 flex flex-col">
       {showBackButton ? (
-        <Typography
-          variant="subtitle1"
-          style={{
-            cursor: 'pointer',
-            textDecoration: 'none',
-            color: '#000000',
-          }}
-          onClick={() => {
-            window.history.back()
-          }}
-          className="mb-0 self-end md:-mb-8"
+        <Button
+          onClick={() => window.history.back()}
+          className="mb-0 flex cursor-pointer flex-row gap-1.5 self-end text-xl text-black md:-mb-8"
         >
           <b>&lt;</b> {language === 'en' ? 'Back' : 'Zurück'}
-        </Typography>
+        </Button>
       ) : null}
       <div className="grid grid-cols-1 items-end gap-6 md:grid-cols-12">
         <div className="hidden md:col-span-3 md:block">
