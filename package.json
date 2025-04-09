@@ -28,7 +28,7 @@
     "hyphenated-de": "^1.2.0",
     "js-search": "^2.0.0",
     "next": "^12.0.3",
-    "next-mdx-remote": "^3.0.4",
+    "next-mdx-remote": "^5.0.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-hyphen": "^1.4.0",
