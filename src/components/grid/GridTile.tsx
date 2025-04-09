@@ -2,36 +2,42 @@ import { Box, CardActionArea, Chip, Grow, Typography } from '@material-ui/core'
 import Link from 'next/link'
 import React from 'react'
 import pickColor from '../../lib/colorPicker'
+import {
+  MediaFilter,
+  MediaFilterCategory,
+  MediaPage,
+  ToolFilter,
+  ToolFilterCategory,
+  ToolPage,
+} from '../../lib/types'
 
 function GridTile({
-  data,
+  page,
   pathFolder,
   filterContent,
   filterCategories,
   language,
 }: {
-  data: any
+  page: MediaPage | ToolPage
   pathFolder: string
-  filterContent: any
-  filterCategories: any
+  filterContent: MediaFilter[] | ToolFilter[]
+  filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
   language: string
 }) {
   const mainCategory = filterCategories.filter(
-    (categories: any) => categories.mainfilter === true
+    (categories) => categories.mainfilter === true
   )
   const chips = filterContent
-    .filter(
-      (filterItem: any) => filterItem.filterCategory === mainCategory[0].name
-    )
-    .filter((filter: any) => data.filterAttributes.indexOf(filter.name) !== -1)
-    .map((filter: any) => filter.display_name)
+    .filter((filterItem) => filterItem.filterCategory === mainCategory[0].name)
+    .filter((filter) => page.filterAttributes?.indexOf(filter.name) !== -1)
+    .map((filter) => filter.display_name)
 
   // hardcoded Link for UZH-Icons-Tile (redirects do not work for this usecase) - only for div-Website needed
   let link = ''
-  if (data.title.replace(/\s+/g, '-').toLowerCase() === 'uzh-icons') {
+  if (page.title.replace(/\s+/g, '-').toLowerCase() === 'uzh-icons') {
     link = `${language}/uzh_icons`
   } else {
-    link = `${language}/${pathFolder}/${data.title
+    link = `${language}/${pathFolder}/${page.title
       .replace(/\s+/g, '-')
       .toLowerCase()}`
   }
@@ -41,7 +47,7 @@ function GridTile({
       <Grow in mountOnEnter unmountOnExit>
         <Box
           style={{
-            background: pickColor(data.title),
+            background: pickColor(page.title),
             width: '100%',
             paddingTop: '100%',
             position: 'relative',
@@ -62,16 +68,16 @@ function GridTile({
                 color="primary"
                 style={{ marginBottom: 13 }}
               >
-                {data.title}
+                {page.title}
               </Typography>
               <Typography
                 variant="subtitle2"
                 color="primary"
                 style={{ marginBottom: 17 }}
               >
-                {data.subtitle}
+                {page.subtitle}
               </Typography>
-              {chips.map((chip: any) => (
+              {chips.map((chip) => (
                 <Chip
                   key={chip}
                   style={{

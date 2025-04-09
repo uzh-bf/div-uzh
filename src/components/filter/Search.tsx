@@ -9,7 +9,7 @@ function Search({
   language,
 }: {
   value: string
-  onChange: any
+  onChange: (term: string) => void
   language: string
 }) {
   let placeholderText = ''

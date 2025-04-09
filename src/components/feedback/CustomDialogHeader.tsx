@@ -6,7 +6,7 @@ import Typography from '@material-ui/core/Typography'
 import CloseIcon from '@material-ui/icons/Close'
 import React from 'react'
 
-// TODO: migrate this component to a newer setting with function definition consistent with the other functional components and included
+// TODO: migrate this component to a newer setting with function definition consistent with the other functional components and included (once material UI has been updated to the newest version)
 const styles = (theme: any) =>
   createStyles({
     root: {
@@ -23,17 +23,15 @@ const styles = (theme: any) =>
 
 const CustomDialogHeader = withStyles(styles)(
   ({
-    children,
     classes,
     onClose,
-    other,
+    children,
   }: {
-    children?: any
     classes?: any
-    onClose: any
-    other?: any
+    onClose: () => void
+    children?: React.ReactNode
   }) => (
-    <MuiDialogTitle disableTypography className={classes.root} {...other}>
+    <MuiDialogTitle disableTypography className={classes.root}>
       <Typography variant="h6">{children}</Typography>
       {onClose ? (
         <IconButton

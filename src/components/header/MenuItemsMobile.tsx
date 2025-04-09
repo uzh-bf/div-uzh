@@ -11,7 +11,7 @@ function MenuItemsMobile({
 }) {
   return (
     <>
-      {linkItems.map((item: any) => (
+      {linkItems.map((item) => (
         <Link passHref href={item.link} key={`mobile-item-${item.link}`}>
           <Box key={item.key}>
             <MenuItem

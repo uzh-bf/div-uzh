@@ -9,7 +9,7 @@ function MenuItemsDesktop({
 }) {
   return (
     <>
-      {linkItems.map((item: any) => (
+      {linkItems.map((item) => (
         <Link passHref href={item.link} key={`desktop-item-${item.link}`}>
           <Box marginLeft="20px" key={item.key}>
             <MenuItem

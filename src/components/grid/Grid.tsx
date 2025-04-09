@@ -45,11 +45,11 @@ function TileGrid({
   if (result.length > 0) {
     return (
       <Grid container>
-        {result.map((node: any) => (
-          <Grid item xs={12} sm={6} md={4} lg={3} key={node.title}>
+        {result.map((page) => (
+          <Grid item xs={12} sm={6} md={4} lg={3} key={page.title}>
             <GridTile
-              key={node.title}
-              data={node}
+              key={page.title}
+              page={page}
               pathFolder={pathFolder}
               filterContent={filterContent}
               filterCategories={filterCategories}

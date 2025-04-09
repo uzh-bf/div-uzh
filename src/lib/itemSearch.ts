@@ -2,7 +2,7 @@ import * as JsSearch from 'js-search'
 import { SingleFilter } from '../components/filter/reducer'
 import { MediaPage, ToolPage } from './types'
 
-export function searchByTerm(items: any, term: string) {
+export function searchByTerm(items: (MediaPage | ToolPage)[], term: string) {
   const postIndex = new JsSearch.Search('title')
   postIndex.indexStrategy = new JsSearch.AllSubstringsIndexStrategy()
   postIndex.addIndex('title')
@@ -43,7 +43,7 @@ export function searchByFilter({
 
   // process each category with AND logic between categories
   Object.values(filtersByCategory).forEach((filters) => {
-    let categoryResults: any[] = []
+    let categoryResults: (MediaPage | ToolPage)[] = []
 
     // separate OR and AND filters within this category
     const orFilters = filters.filter((filter) => filter.orConnection)

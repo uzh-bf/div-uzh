@@ -11,7 +11,7 @@ function ImageZoom({
   screenshot,
 }: {
   open: boolean
-  onClose: any
+  onClose: () => void
   screenshot: string
 }) {
   return (

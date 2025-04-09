@@ -2,9 +2,7 @@ import Dialog from '@material-ui/core/Dialog'
 import DialogContent from '@material-ui/core/DialogContent'
 import DialogContentText from '@material-ui/core/DialogContentText'
 import React, { useEffect } from 'react'
-import DialogTitle from './CustomDialogHeader'
-
-declare const window: any
+import CustomDialogHeader from './CustomDialogHeader'
 
 function ContactPopup({
   open,
@@ -12,34 +10,9 @@ function ContactPopup({
   language,
 }: {
   open: boolean
-  onClose: any
+  onClose: () => void
   language: string
 }) {
-  let title = ''
-  let contentText: any
-
-  if (language === 'en') {
-    title = 'Contact'
-    contentText = (
-      <DialogContentText>
-        Do you know a useful tool, have questions about the project or problems
-        with the website?
-        <br />
-        Send us a message and we&apos;ll get back to you.
-      </DialogContentText>
-    )
-  } else {
-    title = 'Kontakt'
-    contentText = (
-      <DialogContentText>
-        Kennst du ein nützliches Tool, hast du Fragen zum Projekt oder Probleme
-        mit der Website?
-        <br />
-        Schreib uns eine Nachricht und wir melden uns bei dir.
-      </DialogContentText>
-    )
-  }
-
   useEffect(() => {
     const s: any = document.createElement('script')
     const options = {
@@ -57,7 +30,7 @@ function ContactPopup({
       if (readyState && readyState !== 'complete' && readyState !== 'loaded')
         return
       try {
-        new window.EasyForms().initialize(options).display()
+        new (window as any).EasyForms().initialize(options).display()
       } catch (error) {
         // eslint-disable-next-line no-console
         console.error('Error initializing EasyForms:', error)
@@ -74,10 +47,26 @@ function ContactPopup({
 
   return (
     <Dialog onClose={() => onClose()} open={open} PaperProps={{ square: true }}>
-      <DialogTitle onClose={() => onClose()}>{title}</DialogTitle>
+      <CustomDialogHeader onClose={() => onClose()}>
+        {language === 'en' ? 'Contact' : 'Kontakt'}
+      </CustomDialogHeader>
       <script src="https://www.google.com/recaptcha/api.js" async defer />
       <DialogContent>
-        {contentText}
+        {language === 'en' ? (
+          <DialogContentText>
+            Do you know a useful tool, have questions about the project or
+            problems with the website?
+            <br />
+            Send us a message and we&apos;ll get back to you.
+          </DialogContentText>
+        ) : (
+          <DialogContentText>
+            Kennst du ein nützliches Tool, hast du Fragen zum Projekt oder
+            Probleme mit der Website?
+            <br />
+            Schreib uns eine Nachricht und wir melden uns bei dir.
+          </DialogContentText>
+        )}
         <div id="c7">
           Fill in the{' '}
           <a href="https://www.bf-tools.uzh.ch/applications/easyforms/index.php?r=app%2Fform&id=37">
