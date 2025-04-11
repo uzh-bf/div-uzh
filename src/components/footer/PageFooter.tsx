@@ -1,5 +1,5 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */ // TODO: re-introduce this line once next has been upgraded
-import { Box, Divider, Grid, Typography } from '@mui/material'
+import { Box, Divider, Grid2, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'
 import ContactPopup from '../feedback/ContactPopup'
@@ -74,18 +74,32 @@ function PageFooter({ language }: { language: string }) {
   return (
     <Box paddingTop="60px" paddingBottom="20px">
       <Box paddingBottom="20px">
-        <Grid
+        <Grid2
           container
           spacing={3}
           alignItems="flex-start"
           justifyContent="center"
         >
-          <Grid item xs={12} sm={12} md={4} lg={6}>
+          <Grid2
+            size={{
+              xs: 12,
+              sm: 12,
+              md: 4,
+              lg: 6,
+            }}
+          >
             <Typography style={{ marginBottom: 20 }}>
               <b>{partnerTitle}</b>
             </Typography>
-            <Grid container spacing={3}>
-              <Grid item xs={12} sm={6} md={12} lg={6}>
+            <Grid2 container spacing={3}>
+              <Grid2
+                size={{
+                  xs: 12,
+                  sm: 6,
+                  md: 12,
+                  lg: 6,
+                }}
+              >
                 <Link passHref href="https://www.uzh.ch">
                   <img
                     src="/assets/footer/uzh.svg"
@@ -93,8 +107,15 @@ function PageFooter({ language }: { language: string }) {
                     width="90%"
                   />
                 </Link>
-              </Grid>
-              <Grid item xs={12} sm={6} md={12} lg={6}>
+              </Grid2>
+              <Grid2
+                size={{
+                  xs: 12,
+                  sm: 6,
+                  md: 12,
+                  lg: 6,
+                }}
+              >
                 <Box
                   display="flex"
                   height="100%"
@@ -109,16 +130,30 @@ function PageFooter({ language }: { language: string }) {
                     />
                   </Link>
                 </Box>
-              </Grid>
-            </Grid>
-          </Grid>
-          <Grid item xs={12} sm={6} md={4} lg={3}>
+              </Grid2>
+            </Grid2>
+          </Grid2>
+          <Grid2
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 4,
+              lg: 3,
+            }}
+          >
             <Typography style={{ marginBottom: 20 }}>
               <b>{projectTitle}</b>
             </Typography>
             <Typography>{projectDesc}</Typography>
-          </Grid>
-          <Grid item xs={12} sm={6} md={4} lg={3}>
+          </Grid2>
+          <Grid2
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 4,
+              lg: 3,
+            }}
+          >
             <Typography style={{ marginBottom: 20 }}>
               <b>{structureTitle}</b>
             </Typography>
@@ -177,8 +212,8 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[4]}
               </Typography>
             </Link>
-          </Grid>
-        </Grid>
+          </Grid2>
+        </Grid2>
       </Box>
       <Divider />
       <Box paddingTop="20px">

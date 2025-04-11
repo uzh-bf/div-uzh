@@ -1,4 +1,4 @@
-import { Grid, Typography } from '@mui/material'
+import { Grid2, Typography } from '@mui/material'
 import ParsedText from '../../lib/mdxParser'
 import useTheme from '../../lib/useTheme'
 
@@ -16,13 +16,13 @@ function ColumnBlock({
   const theme = useTheme()
 
   return (
-    <Grid container spacing={2}>
-      <Grid item key={content.title}>
+    <Grid2 container spacing={2}>
+      <Grid2 key={content.title}>
         <Typography variant="body1">
           <b>{content.title}</b>{' '}
         </Typography>
         {content.link != null ? (
-          <Grid item key={`${content.title}content`}>
+          <Grid2 key={`${content.title}content`}>
             <div style={theme.typography.body1}>
               <ParsedText content={content.description} />
               <a
@@ -37,18 +37,18 @@ function ColumnBlock({
                 <b>&gt;</b> Link
               </a>
             </div>
-          </Grid>
+          </Grid2>
         ) : (
-          <Grid item key={`${content.title}content`}>
+          <Grid2 key={`${content.title}content`}>
             <Typography variant="body1">
               {content.description}
               <br />
             </Typography>
-          </Grid>
+          </Grid2>
         )}
-      </Grid>
-    </Grid>
-  )
+      </Grid2>
+    </Grid2>
+  );
 }
 
 export default ColumnBlock

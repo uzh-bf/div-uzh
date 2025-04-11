@@ -1,4 +1,4 @@
-import { Box, Grid, Grow } from '@mui/material'
+import { Box, Grid2, Grow } from '@mui/material'
 import { useEffect, useState } from 'react'
 import ContactButton from '../feedback/ContactButton'
 import ScrollToTopComponent from '../scroll/ScrollToTop'
@@ -23,17 +23,17 @@ function ButtonBar({ language }: { language: string }) {
             cursor: 'pointer',
           }}
         >
-          <Grid container spacing={1}>
-            <Grid item>
+          <Grid2 container spacing={1}>
+            <Grid2>
               <ContactButton language={language} />
-            </Grid>
-            <Grid item>
+            </Grid2>
+            <Grid2>
               <ScrollToTopComponent />
-            </Grid>
-          </Grid>
+            </Grid2>
+          </Grid2>
         </Box>
       </Grow>
-    )
+    );
   }
 
   return <></>

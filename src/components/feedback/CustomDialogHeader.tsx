@@ -1,7 +1,5 @@
 import CloseIcon from '@mui/icons-material/Close'
-import MuiDialogTitle from '@mui/material/DialogTitle'
-import IconButton from '@mui/material/IconButton'
-import Typography from '@mui/material/Typography'
+import { DialogTitle, IconButton, Typography } from '@mui/material'
 import { createStyles } from '@mui/styles'
 import withStyles from '@mui/styles/withStyles'
 import React from 'react'
@@ -31,7 +29,7 @@ const CustomDialogHeader = withStyles(styles)(
     onClose: () => void
     children?: React.ReactNode
   }) => (
-    <MuiDialogTitle className={classes.root}>
+    <DialogTitle className={classes.root}>
       <Typography variant="h6">{children}</Typography>
       {onClose ? (
         <IconButton
@@ -43,7 +41,7 @@ const CustomDialogHeader = withStyles(styles)(
           <CloseIcon />
         </IconButton>
       ) : null}
-    </MuiDialogTitle>
+    </DialogTitle>
   )
 )
 
