@@ -1,5 +1,5 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */ // TODO: re-introduce this line once next has been upgraded
-import { Box, Divider, Grid2, Typography } from '@mui/material'
+import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'
 import ContactPopup from '../feedback/ContactPopup'
@@ -74,13 +74,13 @@ function PageFooter({ language }: { language: string }) {
   return (
     <Box paddingTop="60px" paddingBottom="20px">
       <Box paddingBottom="20px">
-        <Grid2
+        <Grid
           container
           spacing={3}
           alignItems="flex-start"
           justifyContent="center"
         >
-          <Grid2
+          <Grid
             size={{
               xs: 12,
               sm: 12,
@@ -91,8 +91,8 @@ function PageFooter({ language }: { language: string }) {
             <Typography style={{ marginBottom: 20 }}>
               <b>{partnerTitle}</b>
             </Typography>
-            <Grid2 container spacing={3}>
-              <Grid2
+            <Grid container spacing={3}>
+              <Grid
                 size={{
                   xs: 12,
                   sm: 6,
@@ -107,8 +107,8 @@ function PageFooter({ language }: { language: string }) {
                     width="90%"
                   />
                 </Link>
-              </Grid2>
-              <Grid2
+              </Grid>
+              <Grid
                 size={{
                   xs: 12,
                   sm: 6,
@@ -130,10 +130,10 @@ function PageFooter({ language }: { language: string }) {
                     />
                   </Link>
                 </Box>
-              </Grid2>
-            </Grid2>
-          </Grid2>
-          <Grid2
+              </Grid>
+            </Grid>
+          </Grid>
+          <Grid
             size={{
               xs: 12,
               sm: 6,
@@ -145,8 +145,8 @@ function PageFooter({ language }: { language: string }) {
               <b>{projectTitle}</b>
             </Typography>
             <Typography>{projectDesc}</Typography>
-          </Grid2>
-          <Grid2
+          </Grid>
+          <Grid
             size={{
               xs: 12,
               sm: 6,
@@ -212,8 +212,8 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[4]}
               </Typography>
             </Link>
-          </Grid2>
-        </Grid2>
+          </Grid>
+        </Grid>
       </Box>
       <Divider />
       <Box paddingTop="20px">

@@ -1,7 +1,7 @@
 import ClearOutlinedIcon from '@mui/icons-material/ClearOutlined'
 import ExpandLessOutlinedIcon from '@mui/icons-material/ExpandLessOutlined'
 import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
-import { Box, Button, Collapse, Grid2 } from '@mui/material'
+import { Box, Button, Collapse, Grid } from '@mui/material'
 import clsx from 'clsx'
 import { useState } from 'react'
 import { sortBy } from 'remeda'
@@ -49,7 +49,7 @@ function FilterTab({
       <Collapse in={expandFilter}>
         <Box padding="1em 1em 1em 1em">
           <Box padding="1em 0 1.5em 0">
-            <Grid2
+            <Grid
               container
               justifyContent="space-between"
               alignItems="flex-start"
@@ -78,11 +78,11 @@ function FilterTab({
                   {language === 'en' ? 'Clear Filters' : 'Filter löschen'}
                 </Button>
               </div>
-            </Grid2>
+            </Grid>
           </Box>
-          <Grid2 container spacing={3}>
+          <Grid container spacing={3}>
             {orderedFilterCategories.map((category) => (
-              <Grid2
+              <Grid
                 key={category.name}
                 size={{
                   xs: 12,
@@ -107,9 +107,9 @@ function FilterTab({
                   }}
                   selected={selectedData}
                 />
-              </Grid2>
+              </Grid>
             ))}
-          </Grid2>
+          </Grid>
         </Box>
       </Collapse>
       <Button

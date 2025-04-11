@@ -1,4 +1,4 @@
-import { Grid2 } from '@mui/material'
+import { Grid } from '@mui/material'
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
 import { Blogpost } from '../../lib/types'
 import useTheme from '../../lib/useTheme'
@@ -18,8 +18,8 @@ function LunchtalkContent({
   const theme = useTheme()
 
   return (
-    <Grid2 container spacing={3}>
-      <Grid2
+    <Grid container spacing={3}>
+      <Grid
         size={{
           xs: 12,
           sm: 6,
@@ -34,8 +34,8 @@ function LunchtalkContent({
             alt={talk.title || 'Lunchtalk presentation'}
           />
         </a>
-      </Grid2>
-      <Grid2
+      </Grid>
+      <Grid
         className="flex flex-col items-start"
         size={{
           xs: 12,
@@ -54,8 +54,8 @@ function LunchtalkContent({
             language={language}
           />
         </div>
-      </Grid2>
-    </Grid2>
+      </Grid>
+    </Grid>
   )
 }
 

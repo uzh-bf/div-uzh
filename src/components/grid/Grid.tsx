@@ -1,4 +1,4 @@
-import { Box, Grid2, Typography } from '@mui/material'
+import { Box, Grid, Typography } from '@mui/material'
 import React from 'react'
 import { sortBy } from 'remeda'
 import { searchByFilter, searchByTerm } from '../../lib/itemSearch'
@@ -44,9 +44,9 @@ function TileGrid({
 
   if (result.length > 0) {
     return (
-      <Grid2 container>
+      <Grid container>
         {result.map((page) => (
-          <Grid2
+          <Grid
             key={page.title}
             size={{
               xs: 12,
@@ -63,9 +63,9 @@ function TileGrid({
               filterCategories={filterCategories}
               language={language}
             />
-          </Grid2>
+          </Grid>
         ))}
-      </Grid2>
+      </Grid>
     )
   }
 

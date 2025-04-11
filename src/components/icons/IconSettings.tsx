@@ -1,4 +1,4 @@
-import { Grid2, MenuItem, TextField } from '@mui/material'
+import { Grid, MenuItem, TextField } from '@mui/material'
 import IconColor from './IconColor'
 import IconDownload from './IconDownload'
 
@@ -30,8 +30,8 @@ function IconSettings({
   const sizeText = language === 'en' ? 'Size' : 'Grösse'
 
   return (
-    <Grid2 container spacing={1}>
-      <Grid2 size={12}>
+    <Grid container spacing={1}>
+      <Grid size={12}>
         <TextField
           fullWidth
           label={colorText}
@@ -50,11 +50,11 @@ function IconSettings({
             },
           }}
         />
-      </Grid2>
-      <Grid2 size={12}>
+      </Grid>
+      <Grid size={12}>
         <IconColor setColor={setColor} />
-      </Grid2>
-      <Grid2 size={12}>
+      </Grid>
+      <Grid size={12}>
         <TextField
           fullWidth
           select
@@ -80,8 +80,8 @@ function IconSettings({
             </MenuItem>
           ))}
         </TextField>
-      </Grid2>
-      <Grid2 size={12}>
+      </Grid>
+      <Grid size={12}>
         <TextField
           fullWidth
           select
@@ -108,11 +108,11 @@ function IconSettings({
             </MenuItem>
           ))}
         </TextField>
-      </Grid2>
-      <Grid2 size={12}>
+      </Grid>
+      <Grid size={12}>
         <IconDownload iconId={iconId} name={name} format={format} size={size} />
-      </Grid2>
-    </Grid2>
+      </Grid>
+    </Grid>
   )
 }
 

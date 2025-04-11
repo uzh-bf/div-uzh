@@ -1,11 +1,11 @@
-import { Grid2, Typography } from '@mui/material'
+import { Grid, Typography } from '@mui/material'
 import { GridBlocksSimpleSite } from '../../lib/types'
 
 function GridContent({ content }: { content: GridBlocksSimpleSite }) {
   return (
-    <Grid2 container spacing={3}>
+    <Grid container spacing={3}>
       {content.gridElements.map((gridElement) => (
-        <Grid2
+        <Grid
           key={gridElement.name}
           size={{
             xs: 12,
@@ -19,9 +19,9 @@ function GridContent({ content }: { content: GridBlocksSimpleSite }) {
             <br />
             {gridElement.description}
           </Typography>
-        </Grid2>
+        </Grid>
       ))}
-    </Grid2>
+    </Grid>
   )
 }
 
