@@ -100,7 +100,7 @@ function PageFooter({ language }: { language: string }) {
                   lg: 6,
                 }}
               >
-                <Link passHref href="https://www.uzh.ch">
+                <Link passHref href="https://www.uzh.ch" legacyBehavior>
                   <img
                     src="/assets/footer/uzh.svg"
                     alt="UZH Logo"
@@ -122,7 +122,11 @@ function PageFooter({ language }: { language: string }) {
                   alignItems="center"
                   justifyContent="center"
                 >
-                  <Link passHref href="https://www.swissuniversities.ch">
+                  <Link
+                    passHref
+                    href="https://www.swissuniversities.ch"
+                    legacyBehavior
+                  >
                     <img
                       src="/assets/footer/swissuni.svg"
                       alt="Swissuniversities"
@@ -157,7 +161,7 @@ function PageFooter({ language }: { language: string }) {
             <Typography style={{ marginBottom: 20 }}>
               <b>{structureTitle}</b>
             </Typography>
-            <Link passHref href={linkValues[0]}>
+            <Link passHref href={linkValues[0]} legacyBehavior>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -168,7 +172,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[0]}
               </Typography>
             </Link>
-            <Link passHref href={linkValues[1]}>
+            <Link passHref href={linkValues[1]} legacyBehavior>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -179,7 +183,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[1]}
               </Typography>
             </Link>
-            <Link passHref href={linkValues[2]}>
+            <Link passHref href={linkValues[2]} legacyBehavior>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -190,7 +194,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[2]}
               </Typography>
             </Link>
-            <Link passHref href={linkValues[3]}>
+            <Link passHref href={linkValues[3]} legacyBehavior>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -201,7 +205,7 @@ function PageFooter({ language }: { language: string }) {
                 <b>&gt;</b> {linkNames[3]}
               </Typography>
             </Link>
-            <Link passHref href={linkValues[4]}>
+            <Link passHref href={linkValues[4]} legacyBehavior>
               <Typography
                 style={{
                   color: '#F088A5',
@@ -219,16 +223,16 @@ function PageFooter({ language }: { language: string }) {
       <Box paddingTop="20px">
         <div style={{ fontSize: '0.7em' }}>
           © {uzhText} | {date.getFullYear()} |{' '}
-          <Link passHref href={linkURL}>
-            <a
-              style={{
-                color: '#F088A5',
-                textDecoration: 'none',
-                cursor: 'pointer',
-              }}
-            >
-              {impressumLink}
-            </a>
+          <Link
+            passHref
+            href={linkURL}
+            style={{
+              color: '#F088A5',
+              textDecoration: 'none',
+              cursor: 'pointer',
+            }}
+          >
+            {impressumLink}
           </Link>{' '}
           |{' '}
           <Typography

@@ -18,6 +18,7 @@ function Header({
       {showBackButton ? (
         <Button
           onClick={() => window.history.back()}
+          sx={{ textTransform: 'none' }}
           className="mb-0 flex cursor-pointer flex-row gap-1.5 self-end text-xl text-black md:-mb-8"
         >
           <b>&lt;</b> {language === 'en' ? 'Back' : 'Zurück'}

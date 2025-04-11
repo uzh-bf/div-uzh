@@ -34,7 +34,7 @@ function Header({
           <PageMenu language={language} linkDE={linkDE} linkEN={linkEN} />
         </Box>
         <Box display="flex">
-          <Link href="/" passHref>
+          <Link href="/" passHref legacyBehavior>
             <Typography variant="h1" color="primary">
               {title}
             </Typography>

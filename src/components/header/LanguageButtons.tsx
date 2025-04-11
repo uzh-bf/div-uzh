@@ -17,7 +17,7 @@ function LanguageButtons({
   if (!isMobile) {
     return (
       <>
-        <Link href={link} passHref>
+        <Link href={link} passHref legacyBehavior>
           <Box
             marginLeft="16px"
             key={link}
@@ -72,7 +72,7 @@ function LanguageButtons({
   }
 
   return (
-    <Link href={link} passHref>
+    <Link href={link} passHref legacyBehavior>
       <Box key={link}>
         <MenuItem>
           <Typography
