@@ -1,15 +1,16 @@
-import React from 'react'
-import parse from 'remark-parse'
-import remark2react from 'remark-react'
+import rehypeStringify from 'rehype-stringify'
+import remarkParse from 'remark-parse'
+import remarkRehype from 'remark-rehype'
 import { unified } from 'unified'
 
 function ParsedText({ content }: { content: string }) {
   const output = unified()
-    .use(parse, { commonmark: true })
-    .use(remark2react)
-    .processSync(content).result as React.ReactNode
+    .use(remarkParse, { commonmark: true })
+    .use(remarkRehype, { allowDangerousHtml: true })
+    .use(rehypeStringify)
+    .processSync(content).value
 
-  return <>{output}</>
+  return <div dangerouslySetInnerHTML={{ __html: output }} />
 }
 
 export default ParsedText
