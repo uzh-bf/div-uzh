@@ -60,13 +60,13 @@ import {
 export interface IconBundleObject {
   name: string
   nameEN: string
-  icon: (color?: string, id?: string) => JSX.Element
+  icon: (color?: string, id?: string) => React.ReactNode
 }
 
 function createIconSupplier(
   name: string,
   nameEN: string,
-  supplier: (color?: string, id?: string) => JSX.Element
+  supplier: (color?: string, id?: string) => React.ReactNode
 ): IconBundleObject {
   return { name, nameEN, icon: supplier }
 }
