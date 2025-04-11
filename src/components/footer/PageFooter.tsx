@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */ // TODO: re-introduce this line once next has been upgraded
 import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'

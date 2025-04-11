@@ -31,7 +31,6 @@ function ContactPopup({
         // TODO: (correct) "new (window as any).EasyForms().initialize(options).display()" throws next error
         new (window as any).EasyForms().initialize(options)
       } catch (error) {
-        // eslint-disable-next-line no-console
         console.error('Error initializing EasyForms:', error)
       }
     }
