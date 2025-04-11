@@ -1,5 +1,7 @@
-import * as Util from '../../lib/util'
-
+import {
+  getStaticPathsSingleSite,
+  getStaticPropsLanguage,
+} from '../../lib/util'
 export { default } from '../visualizations'
-export const getStaticProps = Util.getStaticPropsLanguage()
-export const getStaticPaths = Util.getStaticPathsSingleSite()
+export const getStaticProps = getStaticPropsLanguage()
+export const getStaticPaths = getStaticPathsSingleSite()

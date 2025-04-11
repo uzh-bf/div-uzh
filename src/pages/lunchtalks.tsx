@@ -4,7 +4,7 @@ import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import Lunchtalk from '../components/lunchtalks/Lunchtalk'
 import { Blogpost as BlogpostType } from '../lib/types'
-import * as Util from '../lib/util'
+import { getStaticPropsFolders } from '../lib/util'
 
 function Lunchtalks({
   blogposts = [],
@@ -52,5 +52,8 @@ function Lunchtalks({
   )
 }
 
-export const getStaticProps = Util.getStaticPropsFolders(['blogposts'])
+// Fix the getStaticProps function for the root path
+export const getStaticProps = async () =>
+  await getStaticPropsFolders(['blogposts'])({})
+
 export default Lunchtalks

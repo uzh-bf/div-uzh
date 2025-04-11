@@ -1,8 +1,7 @@
-import * as Util from '../../lib/util'
-
+import { getStaticPathsSingleSite, getStaticPropsFolders } from '../../lib/util'
 export { default } from '../index'
-export const getStaticPaths = Util.getStaticPathsSingleSite()
-export const getStaticProps = Util.getStaticPropsFolders([
+export const getStaticPaths = getStaticPathsSingleSite()
+export const getStaticProps = getStaticPropsFolders([
   'mediafiltercategories',
   'mediafilter',
   'toolfiltercategories',

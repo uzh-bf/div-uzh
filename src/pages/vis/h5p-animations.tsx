@@ -72,5 +72,5 @@ function H5PAnimations({ language }: { language: string }) {
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage
+export const getStaticProps = getStaticPropsLanguage()
 export default H5PAnimations

@@ -10,7 +10,7 @@ import {
   ToolFilterCategory,
   ToolPage,
 } from '../lib/types'
-import * as Util from '../lib/util'
+import { getStaticPropsFolders } from '../lib/util'
 
 function Home({
   mediafiltercategories,
@@ -78,12 +78,14 @@ function Home({
   )
 }
 
-export const getStaticProps = Util.getStaticPropsFolders([
-  'mediafiltercategories',
-  'mediafilter',
-  'toolfiltercategories',
-  'toolfilter',
-  'mediapages',
-  'toolpages',
-])
+export const getStaticProps = async () =>
+  await getStaticPropsFolders([
+    'mediafiltercategories',
+    'mediafilter',
+    'toolfiltercategories',
+    'toolfilter',
+    'mediapages',
+    'toolpages',
+  ])({})
+
 export default Home

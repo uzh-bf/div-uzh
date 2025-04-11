@@ -117,5 +117,5 @@ function DrawnIcons({ language }: { language: string }) {
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage
+export const getStaticProps = getStaticPropsLanguage()
 export default DrawnIcons

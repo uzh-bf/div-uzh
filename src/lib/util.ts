@@ -178,12 +178,12 @@ export function getStaticPropsFolders(
     | 'mediapages'
     | 'toolpages'
   )[]
-): ({ params }: { params: Record<string, string> }) => Promise<{
+): ({ params }: { params?: Record<string, string> }) => Promise<{
   props: StaticPropsFolder
 }> {
-  return async ({ params }: { params: Record<string, string> }) => {
+  return async ({ params }: { params?: Record<string, string> }) => {
     const folderProps: StaticPropsFolder = {
-      language: params.lang ?? DEFAULT_LANG,
+      language: params?.lang ?? DEFAULT_LANG,
     }
 
     for (const folder of folders) {
@@ -285,7 +285,7 @@ export function getStaticPathsSingleSite() {
 }
 
 export function getStaticPropsLanguage() {
-  return async ({ params }: { params: Record<string, string> }) => ({
-    props: { language: params.lang ?? DEFAULT_LANG },
+  return async ({ params }: { params?: Record<string, string> } = {}) => ({
+    props: { language: params?.lang ?? DEFAULT_LANG },
   })
 }
