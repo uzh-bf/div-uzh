@@ -140,7 +140,7 @@ export function getStaticPaths(dir_name: string) {
       .map((p) => p.replace(/\.mdx?$/, '').split('.'))
       .map(([slug, lang]) => ({ params: { slug, lang } }))
     return { paths, fallback: false }
-  }
+  };
 }
 
 // return type for folder props querying

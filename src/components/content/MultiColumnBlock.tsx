@@ -1,4 +1,4 @@
-import { Grid2, Typography } from '@mui/material'
+import { Grid, Typography } from '@mui/material'
 import { MultiColumnBlockSimpleSite } from '../../lib/types'
 import ColumnBlock from './ColumnBlock'
 import ContentRow from './ContentRow'
@@ -18,8 +18,8 @@ function MultiColumnBlock({
         </Typography>
       }
       content={
-        <Grid2 container spacing={3}>
-          <Grid2
+        <Grid container spacing={3}>
+          <Grid
             size={{
               xs: 12,
               sm: 6,
@@ -31,8 +31,8 @@ function MultiColumnBlock({
               content={multiColumnBlock.elements_content[0]}
               color={color}
             />
-          </Grid2>
-          <Grid2
+          </Grid>
+          <Grid
             size={{
               xs: 12,
               sm: 6,
@@ -44,8 +44,8 @@ function MultiColumnBlock({
               content={multiColumnBlock.elements_content[1]}
               color={color}
             />
-          </Grid2>
-          <Grid2
+          </Grid>
+          <Grid
             size={{
               xs: 12,
               sm: 6,
@@ -57,8 +57,8 @@ function MultiColumnBlock({
               content={multiColumnBlock.elements_content[2]}
               color={color}
             />
-          </Grid2>
-        </Grid2>
+          </Grid>
+        </Grid>
       }
     />
   )

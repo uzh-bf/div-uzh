@@ -1,4 +1,4 @@
-import { Box, CardActionArea, Grid2 } from '@mui/material'
+import { Box, CardActionArea, Grid } from '@mui/material'
 
 const colors = [
   '#FFFFFF',
@@ -15,9 +15,9 @@ const colors = [
 
 function IconColor({ setColor }: { setColor: (newColor: string) => void }) {
   return (
-    <Grid2 container spacing={1}>
+    <Grid container spacing={1}>
       {colors.map((color) => (
-        <Grid2 style={{ width: '20%' }} key={color}>
+        <Grid style={{ width: '20%' }} key={color}>
           <CardActionArea
             onClick={() => setColor(color)}
             style={{
@@ -50,9 +50,9 @@ function IconColor({ setColor }: { setColor: (newColor: string) => void }) {
               }
             />
           </CardActionArea>
-        </Grid2>
+        </Grid>
       ))}
-    </Grid2>
+    </Grid>
   )
 }
 

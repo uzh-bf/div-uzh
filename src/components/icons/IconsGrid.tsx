@@ -1,4 +1,4 @@
-import { Grid2 } from '@mui/material'
+import { Grid } from '@mui/material'
 import useIcons from './collection/useIcons'
 import IconTile from './IconTile'
 
@@ -6,9 +6,9 @@ function IconsGrid({ language }: { language: string }) {
   const icons = useIcons()
 
   return (
-    <Grid2 container>
+    <Grid container>
       {icons.map((icon) => (
-        <Grid2
+        <Grid
           key={icon.name}
           size={{
             xs: 12,
@@ -18,9 +18,9 @@ function IconsGrid({ language }: { language: string }) {
           }}
         >
           <IconTile icon={icon} language={language} />
-        </Grid2>
+        </Grid>
       ))}
-    </Grid2>
+    </Grid>
   )
 }
 
