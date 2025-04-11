@@ -37,7 +37,7 @@
     "remark-react": "^8.0.0",
     "remeda": "^2.21.2",
     "save-svg-as-png": "^1.4.17",
-    "unified": "^9.2.0"
+    "unified": "^11.0.5"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
