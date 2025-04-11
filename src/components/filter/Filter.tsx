@@ -1,4 +1,4 @@
-import React, { useReducer, useState } from 'react'
+import { useReducer, useState } from 'react'
 import {
   MediaFilter,
   MediaFilterCategory,
@@ -12,7 +12,6 @@ import FilterTab from './FilterTab'
 import reducer, {
   addMedia,
   addTools,
-  FilterAction,
   FilterState,
   SingleFilter,
   termMedia,
@@ -56,9 +55,7 @@ function Filter({
     initialState = temp !== null ? JSON.parse(temp) : initialState
   }
 
-  const [state, dispatch] = useReducer<
-    React.Reducer<FilterState, FilterAction>
-  >(reducer, initialState)
+  const [state, dispatch] = useReducer(reducer, initialState)
 
   if (typeof window !== 'undefined') {
     localStorage.setItem('SelectedFilters', JSON.stringify(state))

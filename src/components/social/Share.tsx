@@ -37,7 +37,7 @@ function Social({
         <ShareIcon network="email" />
       </EmailShareButton>
 
-      <FacebookShareButton url={url} quote="">
+      <FacebookShareButton url={url}>
         <ShareIcon network="facebook" />
       </FacebookShareButton>
 

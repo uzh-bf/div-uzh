@@ -12,7 +12,12 @@ function MenuItemsMobile({
   return (
     <>
       {linkItems.map((item) => (
-        <Link passHref href={item.link} key={`mobile-item-${item.link}`}>
+        <Link
+          passHref
+          href={item.link}
+          key={`mobile-item-${item.link}`}
+          legacyBehavior
+        >
           <Box key={item.key}>
             <MenuItem
               onClick={() => toggleDrawer(false)}

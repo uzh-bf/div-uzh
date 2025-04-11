@@ -42,7 +42,7 @@ function GridTile({
   }
 
   return (
-    <Link href={link} passHref>
+    <Link href={link} passHref legacyBehavior>
       <Grow in mountOnEnter unmountOnExit>
         <Box
           style={{

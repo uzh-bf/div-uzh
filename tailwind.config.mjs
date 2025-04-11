@@ -1,6 +1,5 @@
 const tailwindConfig = {
-  mode: 'JIT',
-  purge: ['src/**/*.tsx'],
+  content: ['./src/**/*.{js,jsx,ts,tsx}', './public/index.html'],
   theme: {
     extend: {},
   },

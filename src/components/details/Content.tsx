@@ -1,7 +1,6 @@
 import { Box } from '@mui/material'
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
 import { useState } from 'react'
-import 'react-medium-image-zoom/dist/styles.css'
 import pickColor from '../../lib/colorPicker'
 import useTheme from '../../lib/useTheme'
 import ImageZoom from '../content/ImageZoom'
@@ -14,12 +13,7 @@ function Content({
   language,
 }: {
   source: MDXRemoteSerializeResult
-  content: {
-    title: string
-    subtitle: string
-    image: string
-    link: string
-  }
+  content: { title: string; subtitle: string; image: string; link: string }
   language: string
 }) {
   const theme = useTheme()
