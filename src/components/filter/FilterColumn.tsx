@@ -1,6 +1,4 @@
-import FormControl from '@mui/material/FormControl'
-import FormGroup from '@mui/material/FormGroup'
-import FormLabel from '@mui/material/FormLabel'
+import { FormControl, FormGroup, FormLabel } from '@mui/material'
 import {
   MediaFilter,
   MediaFilterCategory,

@@ -1,5 +1,4 @@
-import Dialog from '@mui/material/Dialog'
-import DialogContent from '@mui/material/DialogContent'
+import { Dialog, DialogContent } from '@mui/material'
 import CustomDialogHeader from '../feedback/CustomDialogHeader'
 import { IconBundleObject } from './collection/useIcons'
 import IconDetail from './IconDetail'

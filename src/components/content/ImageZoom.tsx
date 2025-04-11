@@ -1,8 +1,5 @@
 import CloseIcon from '@mui/icons-material/Close'
-import { Box } from '@mui/material'
-import IconButton from '@mui/material/IconButton'
-import Modal from '@mui/material/Modal'
-import Zoom from '@mui/material/Zoom'
+import { Box, IconButton, Modal, Zoom } from '@mui/material'
 
 function ImageZoom({
   open,

@@ -1,6 +1,4 @@
-import Dialog from '@mui/material/Dialog'
-import DialogContent from '@mui/material/DialogContent'
-import DialogContentText from '@mui/material/DialogContentText'
+import { Dialog, DialogContent, DialogContentText } from '@mui/material'
 import { useEffect } from 'react'
 import CustomDialogHeader from './CustomDialogHeader'
 
