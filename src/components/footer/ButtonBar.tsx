@@ -33,7 +33,7 @@ function ButtonBar({ language }: { language: string }) {
           </Grid2>
         </Box>
       </Grow>
-    );
+    )
   }
 
   return <></>

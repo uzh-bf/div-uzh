@@ -53,7 +53,7 @@ function IconColor({ setColor }: { setColor: (newColor: string) => void }) {
         </Grid2>
       ))}
     </Grid2>
-  );
+  )
 }
 
 export default IconColor

@@ -48,7 +48,7 @@ function ColumnBlock({
         )}
       </Grid2>
     </Grid2>
-  );
+  )
 }
 
 export default ColumnBlock
