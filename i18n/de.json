@@ -39,5 +39,10 @@
   "error": {
     "title": "Seite nicht gefunden",
     "subtitle": "404 - Diese Seite existiert nicht"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "message": "Kennst du ein nützliches Tool, hast du Fragen zum Projekt oder Probleme mit der Website?\n\nSchreib uns eine Nachricht und wir melden uns bei dir.",
+    "fillInForm": "Bitte hier klicken, um das Formular auszufüllen."
   }
 }

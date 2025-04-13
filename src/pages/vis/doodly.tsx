@@ -2,7 +2,6 @@ import Head from 'next/head'
 import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
 import { getStaticPropsLocale } from '../../lib/util'
 
@@ -85,11 +84,6 @@ function Doodly({ language }: { language: string }) {
               </div>
             </div>
           }
-        />
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
         />
       </DefaultLayout>
     </>

@@ -2,7 +2,6 @@ import Head from 'next/head'
 import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
 import { getStaticPropsLocale } from '../../lib/util'
 
@@ -61,11 +60,6 @@ function H5PAnimations({ language }: { language: string }) {
               <script src="https://ebook01.bf.uzh.ch/h5px/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" />
             </div>
           }
-        />
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
         />
       </DefaultLayout>
     </>

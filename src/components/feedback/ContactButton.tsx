@@ -1,15 +1,15 @@
 import FeedbackOutlinedIcon from '@mui/icons-material/FeedbackOutlined'
 import { Button } from '@mui/material'
-import React from 'react'
+import { useState } from 'react'
 import ContactPopup from './ContactPopup'
 
-function ContactButton({ language }: { language: string }) {
-  const [open, setOpen] = React.useState(false)
+function ContactButton({ messages }: { messages: Record<string, any> }) {
+  const [modalOpen, setModalOpen] = useState(false)
 
   return (
     <>
       <Button
-        onClick={() => setOpen(true)}
+        onClick={() => setModalOpen(true)}
         disableElevation
         variant="contained"
         color="secondary"
@@ -18,9 +18,9 @@ function ContactButton({ language }: { language: string }) {
         <FeedbackOutlinedIcon />
       </Button>
       <ContactPopup
-        open={open}
-        onClose={() => setOpen(false)}
-        language={language}
+        open={modalOpen}
+        onClose={() => setModalOpen(false)}
+        messages={messages}
       />
     </>
   )

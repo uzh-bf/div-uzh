@@ -160,7 +160,7 @@ function PageFooter({
         <ContactPopup
           open={contactOpen}
           onClose={() => setContactOpen(false)}
-          language={locale}
+          messages={messages}
         />
       </Box>
     </Box>

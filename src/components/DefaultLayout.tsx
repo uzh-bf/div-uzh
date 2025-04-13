@@ -63,7 +63,7 @@ function DefaultLayout({
           </Box>
         </Box>
       </Box>
-      <ButtonBar language={locale} />
+      <ButtonBar messages={messages} />
     </NoSsr>
   )
 }

@@ -1,16 +1,19 @@
 import { Dialog, DialogContent, DialogContentText } from '@mui/material'
 import { useEffect } from 'react'
+import useTranslations from '../../lib/useTranslations'
 import CustomDialogHeader from './CustomDialogHeader'
 
 function ContactPopup({
   open,
   onClose,
-  language,
+  messages,
 }: {
   open: boolean
   onClose: () => void
-  language: string
+  messages: Record<string, any>
 }) {
+  const t = useTranslations({ messages })
+
   useEffect(() => {
     const s: any = document.createElement('script')
     const options = {
@@ -46,31 +49,15 @@ function ContactPopup({
   return (
     <Dialog onClose={() => onClose()} open={open} PaperProps={{ square: true }}>
       <CustomDialogHeader onClose={() => onClose()}>
-        {language === 'en' ? 'Contact' : 'Kontakt'}
+        {t('contact.title')}
       </CustomDialogHeader>
       <script src="https://www.google.com/recaptcha/api.js" async defer />
       <DialogContent>
-        {language === 'en' ? (
-          <DialogContentText>
-            Do you know a useful tool, have questions about the project or
-            problems with the website?
-            <br />
-            Send us a message and we&apos;ll get back to you.
-          </DialogContentText>
-        ) : (
-          <DialogContentText>
-            Kennst du ein nützliches Tool, hast du Fragen zum Projekt oder
-            Probleme mit der Website?
-            <br />
-            Schreib uns eine Nachricht und wir melden uns bei dir.
-          </DialogContentText>
-        )}
+        <DialogContentText>{t('contact.message')}</DialogContentText>
         <div id="c7">
-          Fill in the{' '}
           <a href="https://www.bf-tools.uzh.ch/applications/easyforms/index.php?r=app%2Fform&id=37">
-            online form
+            {t('contact.fillInForm')}
           </a>
-          .
         </div>
       </DialogContent>
     </Dialog>
