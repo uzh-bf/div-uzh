@@ -1,0 +1,15 @@
+{
+  "title": "Digitale Visualisierung",
+  "subtitle": "Werkzeuge und Medien für die Lehre",
+  "menu": {
+    "toolbox": "Werkzeugkasten",
+    "icons": "Icons",
+    "visualizations": "Visualisierungen",
+    "lunchtalks": "Lunchtalks",
+    "about": "Über div"
+  },
+  "lunchtalks": {
+    "title": "Lunchtalks",
+    "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"
+  }
+}

@@ -4,7 +4,7 @@ import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import { getStaticPropsLanguage } from '../../lib/util'
+import { getStaticPropsLocale } from '../../lib/util'
 
 function RMarkdown({ language }: { language: string }) {
   const [contactOpen, setContactOpen] = useState(false)
@@ -99,5 +99,5 @@ function RMarkdown({ language }: { language: string }) {
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default RMarkdown

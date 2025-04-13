@@ -3,7 +3,7 @@ import ContentBlock from '../components/content/ContentBlock'
 import ContentRow from '../components/content/ContentRow'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
-import { getStaticPropsLanguage } from '../lib/util'
+import { getStaticPropsLocale } from '../lib/util'
 
 function Visualizations({ language }: { language: string }) {
   let title = ''
@@ -180,5 +180,5 @@ function Visualizations({ language }: { language: string }) {
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default Visualizations

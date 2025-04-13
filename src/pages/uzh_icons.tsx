@@ -2,7 +2,7 @@ import Head from 'next/head'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import IconsView from '../components/icons/IconsView'
-import { getStaticPropsLanguage } from '../lib/util'
+import { getStaticPropsLocale } from '../lib/util'
 
 function UZHIcons({ language }: { language: string }) {
   const title = language === 'en' ? 'Icons' : 'Icons'
@@ -31,5 +31,5 @@ function UZHIcons({ language }: { language: string }) {
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default UZHIcons

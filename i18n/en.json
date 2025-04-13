@@ -1,0 +1,15 @@
+{
+  "title": "Digital Visualization",
+  "subtitle": "Tools and media for teaching",
+  "menu": {
+    "toolbox": "Toolbox",
+    "icons": "Icons",
+    "visualizations": "Visualizations",
+    "lunchtalks": "Lunchtalks",
+    "about": "About div"
+  },
+  "lunchtalks": {
+    "title": "Lunchtalks",
+    "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019"
+  }
+}

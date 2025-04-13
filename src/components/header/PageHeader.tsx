@@ -1,24 +1,20 @@
 import { Box, Chip, Typography } from '@mui/material'
 import Link from 'next/link'
+import useTranslations from '../../lib/useTranslations'
 import PageMenu from './Menu'
 
 function Header({
   tag,
-  language,
-  linkDE,
-  linkEN,
+  link,
+  messages,
+  locale,
 }: {
   tag: string
-  language: string
-  linkDE: string
-  linkEN: string
+  link: string
+  messages: Record<string, any>
+  locale: string
 }) {
-  const title =
-    language === 'en' ? 'Digital Visualization' : 'Digitale Visualisierung'
-  const subtitle =
-    language === 'en'
-      ? 'Tools and media for teaching'
-      : 'Werkzeuge und Medien für die Lehre'
+  const t = useTranslations({ messages })
 
   return (
     <>
@@ -31,18 +27,18 @@ function Header({
             color="primary"
           />
           <Box flexGrow={1} />
-          <PageMenu language={language} linkDE={linkDE} linkEN={linkEN} />
+          <PageMenu link={link} messages={messages} locale={locale} />
         </Box>
         <Box display="flex">
           <Link href="/" passHref legacyBehavior>
             <Typography variant="h1" color="primary">
-              {title}
+              {t('title')}
             </Typography>
           </Link>
           <Box flexGrow={1} />
         </Box>
         <Typography variant="subtitle1" color="primary">
-          {subtitle}
+          {t('subtitle')}
         </Typography>
         <Box flexGrow={1} />
       </Box>
