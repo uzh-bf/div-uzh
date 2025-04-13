@@ -24,12 +24,34 @@
     "title": "Werkzeugkasten",
     "description": "Medien und Tools zum Thema 'Digitale Visualisierung'",
     "foundNothing": "Oops... leider konnten wir kein passendes Medium für dich finden!",
-    "media": "Medien",
-    "tools": "Werkzeuge",
     "filters": {
       "search": "SUCHE",
       "clearFilters": "Filter zurücksetzen"
     }
+  },
+  "page": {
+    "linkToWebsite": "Link zur Website",
+    "emailContent": "Im Werkzeugkasten zum Thema Digitale Visualisierung habe ich folgendes nützliches Tool entdeckt.\nDas wäre doch etwas für die nächste Visualisierung.",
+    "digitalVisualization": "Digitale Visualisierung",
+    "whatsAppMessage": "Das wäre doch etwas für die nächste Visualisierung: Digitale Visualisierung"
+  },
+  "media": {
+    "title": "Medien",
+    "mediaType": "Medientyp",
+    "style": "Stil",
+    "selection": "Auswahl",
+    "pricing": "Kosten",
+    "license": "Lizenz"
+  },
+  "tools": {
+    "title": "Werkzeuge",
+    "complexity": "Komplexität",
+    "platforms": "Plattformen",
+    "pricing": "Kosten",
+    "interactiveOutput": "Interaktiver Output",
+    "edulicense": "Hochschullizenz",
+    "dataLocation": "Datenstandort",
+    "softwaretype": "Softwaretyp"
   },
   "lunchtalks": {
     "title": "Lunchtalks",

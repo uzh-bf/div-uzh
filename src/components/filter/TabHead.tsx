@@ -34,7 +34,7 @@ function TabHead({
         }}
         onClick={onClick}
       >
-        {name === 'media' ? t('toolbox.media') : t('toolbox.tools')}
+        {name === 'media' ? t('media.title') : t('tools.title')}
       </Button>
     </Box>
   )

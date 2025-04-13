@@ -45,7 +45,7 @@ export function getStaticProps(
   return async ({ params }: { params: Record<string, string> }) => {
     const locale = params.locale || DEFAULT_LANG
 
-    // load the content of i18n/de.json or i18n/en.json depending on the language
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
     const i18nPath = path.join(
       process.cwd(),
       `i18n/${params?.locale ?? DEFAULT_LANG}.json`
@@ -184,7 +184,7 @@ export function getStaticPropsFolders(
   props: StaticPropsFolder
 }> {
   return async ({ params }: { params?: Record<string, string> }) => {
-    // load the content of i18n/de.json or i18n/en.json depending on the language
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
     const i18nPath = path.join(
       process.cwd(),
       `i18n/${params?.locale ?? DEFAULT_LANG}.json`
@@ -207,12 +207,12 @@ export function getStaticPropsFolders(
         )
       }
 
-      // get all available files for this language from the folder
+      // get all available files for this locale from the folder
       const fileSlugs = fs
         .readdirSync(`content/${folder}`)
         .filter((file) => {
-          const fileLanguage = file.split('.')[1]
-          return fileLanguage === folderProps.locale
+          const fileLocale = file.split('.')[1]
+          return fileLocale === folderProps.locale
         })
         .map((item) => item.split('.')[0])
 
@@ -292,7 +292,7 @@ export function getStaticPropsFolders(
 
 export function getStaticPropsLocale() {
   return async ({ params }: { params?: Record<string, string> } = {}) => {
-    // load the content of i18n/de.json or i18n/en.json depending on the language
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
     const i18nPath = path.join(
       process.cwd(),
       `i18n/${params?.locale ?? DEFAULT_LANG}.json`

@@ -24,12 +24,34 @@
     "title": "Toolbox",
     "description": "Media and tools on the topic of 'Digital Visualization'",
     "foundNothing": "Oops... unfortunately we couldn't find a suitable medium for you!",
-    "media": "Media",
-    "tools": "Tools",
     "filters": {
       "search": "SEARCH",
       "clearFilters": "Clear Filters"
     }
+  },
+  "page": {
+    "linkToWebsite": "Link to the website",
+    "emailContent": "In the Digital Visualization Toolbox I found the following useful tool.\nThis would be something for the next visualization.",
+    "digitalVisualization": "Digital Visualization",
+    "whatsAppMessage": "That would be something for the next visualization: Digital visualization"
+  },
+  "media": {
+    "title": "Media",
+    "mediaType": "Media type",
+    "style": "Style",
+    "selection": "Selection",
+    "pricing": "Costs",
+    "license": "License"
+  },
+  "tools": {
+    "title": "Tools",
+    "complexity": "Complexity",
+    "platforms": "Platforms",
+    "pricing": "Costs",
+    "interactiveOutput": "Interactive output",
+    "edulicense": "University license",
+    "dataLocation": "Data location",
+    "softwaretype": "Software type"
   },
   "lunchtalks": {
     "title": "Lunchtalks",

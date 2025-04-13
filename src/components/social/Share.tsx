@@ -5,34 +5,29 @@ import {
   TwitterShareButton,
   WhatsappShareButton,
 } from 'react-share'
+import useTranslations from '../../lib/useTranslations'
 import ShareIcon from './ShareIcon'
 
 function Social({
   name,
   summary,
-  language,
+  messages,
 }: {
   name: string
   summary: string
-  language: string
+  messages: Record<string, any>
 }) {
+  const t = useTranslations({ messages })
   const url = typeof window !== 'undefined' ? `${window.location.href}/` : ''
+  const subject = `${t('title')} - ${name}`
 
   return (
     <div>
       <EmailShareButton
         url={url}
-        subject={
-          language === 'en'
-            ? `Digital visualization - ${name}`
-            : `Digitale Visualisierung - ${name}`
-        }
+        subject={subject}
         separator={'\n'}
-        body={
-          language === 'en'
-            ? 'In the Digital Visualization Toolbox I found the following useful tool.\nThis would be something for the next visualization.'
-            : 'Im Werkzeugkasten zum Thema Digitale Visualisierung habe ich folgendes nützliches Tool entdeckt.\nDas wäre doch etwas für die nächste Visualisierung.'
-        }
+        body={t('page.emailContent')}
       >
         <ShareIcon network="email" />
       </EmailShareButton>
@@ -43,28 +38,16 @@ function Social({
 
       <LinkedinShareButton
         url={url}
-        title={
-          language === 'en'
-            ? `Digital visualization - ${name}`
-            : `Digitale Visualisierung - ${name}`
-        }
+        title={subject}
         summary={summary}
-        source={
-          language === 'en'
-            ? 'Digital visualization'
-            : 'Digitale Visualisierung'
-        }
+        source={t('page.digitalVisualization')}
       >
         <ShareIcon network="linkedin" />
       </LinkedinShareButton>
 
       <TwitterShareButton
         url={url}
-        title={
-          language === 'en'
-            ? `Digital visualization - ${name}`
-            : `Digitale Visualisierung - ${name}`
-        }
+        title={subject}
         via="uzh_df"
         hashtags={['visualization', 'datavisualization']}
         related={['uzh_df']}
@@ -75,11 +58,7 @@ function Social({
       <WhatsappShareButton
         url={url}
         separator={'\n'}
-        title={
-          language === 'en'
-            ? `That would be something for the next visualization: Digital visualization - ${name}`
-            : `Das wäre doch etwas für die nächste Visualisierung: Digitale Visualisierung - ${name}`
-        }
+        title={`${t('page.whatsAppMessage')} - ${name}`}
       >
         <ShareIcon network="whatsapp" />
       </WhatsappShareButton>

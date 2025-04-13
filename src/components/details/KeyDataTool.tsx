@@ -1,53 +1,38 @@
 import { ToolPage } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import DetailItem from '../content/DetailItem'
 
 function KeyDataTool({
   toolpage,
-  language,
+  messages,
 }: {
   toolpage: ToolPage
-  language: string
+  messages: Record<string, any>
 }) {
-  if (language === 'en') {
-    return (
-      <>
-        <DetailItem name="Complexity" value={toolpage.complexity} />
-        {toolpage.platforms && (
-          <DetailItem name="Platform" value={toolpage.platforms.join(', ')} />
-        )}
-        <DetailItem name="Costs" value={toolpage.pricing} />
-        <DetailItem
-          name="Interactive output"
-          value={toolpage.interactiveOutput}
-        />
-        <DetailItem name="University license" value={toolpage.edulicense} />
-        <DetailItem name="Data location" value={toolpage.dataLocation} />
-        {toolpage.softwaretype && (
-          <DetailItem
-            name="Software type"
-            value={toolpage.softwaretype.join(', ')}
-          />
-        )}
-      </>
-    )
-  }
+  const t = useTranslations({ messages })
 
   return (
     <>
-      <DetailItem name="Komplexität" value={toolpage.complexity} />
+      <DetailItem name={t('tools.complexity')} value={toolpage.complexity} />
       {toolpage.platforms && (
-        <DetailItem name="Plattform" value={toolpage.platforms.join(', ')} />
+        <DetailItem
+          name={t('tools.platforms')}
+          value={toolpage.platforms.join(', ')}
+        />
       )}
-      <DetailItem name="Kosten" value={toolpage.pricing} />
+      <DetailItem name={t('tools.pricing')} value={toolpage.pricing} />
       <DetailItem
-        name="Interaktiver Output"
+        name={t('tools.interactiveOutput')}
         value={toolpage.interactiveOutput}
       />
-      <DetailItem name="Hochschullizenz" value={toolpage.edulicense} />
-      <DetailItem name="Datenstandort" value={toolpage.dataLocation} />
+      <DetailItem name={t('tools.edulicense')} value={toolpage.edulicense} />
+      <DetailItem
+        name={t('tools.dataLocation')}
+        value={toolpage.dataLocation}
+      />
       {toolpage.softwaretype && (
         <DetailItem
-          name="Softwaretyp"
+          name={t('tools.softwaretype')}
           value={toolpage.softwaretype.join(', ')}
         />
       )}

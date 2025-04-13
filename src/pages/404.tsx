@@ -29,7 +29,7 @@ function ErrorPage({
           showBackButton
           title={t('error.title')}
           subtitle={t('error.subtitle')}
-          language={locale}
+          messages={messages}
         />
       </DefaultLayout>
     </>

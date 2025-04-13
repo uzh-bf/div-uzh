@@ -6,40 +6,47 @@ import Content from '../../components/details/Content'
 import KeyDataMedia from '../../components/details/KeyDataMedia'
 import Header from '../../components/header/ContentHeader'
 import { MediaPage as MediaPageType } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import * as Util from '../../lib/util'
 
 function MediaPage({
   source,
   mediapage,
-  language,
+  messages,
+  locale,
 }: {
   source: MDXRemoteSerializeResult
   mediapage: MediaPageType
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
+
   return (
     <>
       <Head>
-        <title>Digitale Visualisierung - {mediapage.title}</title>
+        <title>
+          ${t('title')} - {mediapage.title}
+        </title>
         <meta charSet="utf-8" />
         <meta name="description" content={mediapage.subtitle} />
       </Head>
 
       <DefaultLayout
         background="#FFFFFF"
-        tag="Medien"
-        tagEN="Media"
-        language={language}
+        title={t('media.title')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
           title={mediapage.title}
           subtitle={mediapage.subtitle}
-          language={language}
+          messages={messages}
         />
         <ContentRow
           description={
-            <KeyDataMedia mediapage={mediapage} language={language} />
+            <KeyDataMedia mediapage={mediapage} messages={messages} />
           }
           content={
             <Content
@@ -50,7 +57,7 @@ function MediaPage({
                 image: mediapage.image,
                 link: mediapage.link,
               }}
-              language={language}
+              messages={messages}
             />
           }
         />
