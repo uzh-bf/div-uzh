@@ -6,38 +6,45 @@ import Content from '../../components/details/Content'
 import KeyDataTool from '../../components/details/KeyDataTool'
 import Header from '../../components/header/ContentHeader'
 import { ToolPage as ToolPageType } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import * as Util from '../../lib/util'
 
 function ToolPage({
   source,
   toolpage,
-  language,
+  messages,
+  locale,
 }: {
   source: MDXRemoteSerializeResult
   toolpage: ToolPageType
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
+
   return (
     <>
       <Head>
-        <title>Digitale Visualisierung - {toolpage.title}</title>
+        <title>
+          {t('title')} - {toolpage.title}
+        </title>
         <meta charSet="utf-8" />
         <meta name="description" content={toolpage.subtitle} />
       </Head>
       <DefaultLayout
         background="white"
-        tag="Werkzeuge"
-        tagEN="Tools"
-        language={language}
+        title={t('tools.title')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
           title={toolpage.title}
           subtitle={toolpage.subtitle}
-          language={language}
+          messages={messages}
         />
         <ContentRow
-          description={<KeyDataTool toolpage={toolpage} language={language} />}
+          description={<KeyDataTool toolpage={toolpage} messages={messages} />}
           content={
             <Content
               source={source}
@@ -47,7 +54,7 @@ function ToolPage({
                 image: toolpage.image,
                 link: toolpage.link,
               }}
-              language={language}
+              messages={messages}
             />
           }
         />

@@ -1,49 +1,29 @@
 import MenuIcon from '@mui/icons-material/Menu'
 import { Box, Button, Drawer } from '@mui/material'
-import React from 'react'
+import { useState } from 'react'
+import useMenuItems from '../../lib/useMenuItems'
 import LanguageButtons from './LanguageButtons'
 import MenuItemsDesktop from './MenuItemsDesktop'
 import MenuItemsMobile from './MenuItemsMobile'
 
 function PageMenu({
-  linkDE,
-  linkEN,
-  language,
+  link,
+  messages,
+  locale,
 }: {
-  linkDE: string
-  linkEN: string
-  language: string
+  link: string
+  messages: Record<string, any>
+  locale: string
 }) {
-  const linkItems: { key: string; link: string }[] =
-    language === 'en'
-      ? [
-          { key: 'Toolbox', link: '/en' },
-          { key: 'Icons', link: '/en/uzh_icons' },
-          { key: 'Visualizations', link: '/en/visualizations' },
-          { key: 'Lunchtalks', link: '/en/lunchtalks' },
-          { key: 'About div', link: '/en/about' },
-        ]
-      : [
-          { key: 'Werkzeugkasten', link: '/de' },
-          { key: 'Icons', link: '/de/uzh_icons' },
-          { key: 'Visualisierungen', link: '/de/visualizations' },
-          { key: 'Lunchtalks', link: '/de/lunchtalks' },
-          { key: 'Über div', link: '/de/about' },
-        ]
-
-  const [open, setOpen] = React.useState(false)
+  const [open, setOpen] = useState(false)
+  const menuItems = useMenuItems({ messages })
 
   return (
     <div>
       {/* desktop menu */}
       <div className="hidden lg:flex">
-        <MenuItemsDesktop linkItems={linkItems} />
-        <LanguageButtons
-          linkDE={linkDE}
-          linkEN={linkEN}
-          language={language}
-          isMobile={false}
-        />
+        <MenuItemsDesktop menuItems={menuItems} locale={locale} />
+        <LanguageButtons link={link} locale={locale} isMobile={false} />
       </div>
 
       {/* mobile menu */}
@@ -52,14 +32,9 @@ function PageMenu({
           <MenuIcon color="primary" />
         </Button>
         <Drawer anchor="right" open={open} onClose={() => setOpen(false)}>
-          <MenuItemsMobile linkItems={linkItems} toggleDrawer={setOpen} />
+          <MenuItemsMobile menuItems={menuItems} toggleDrawer={setOpen} />
           <Box className="float-right" onClick={() => setOpen(false)}>
-            <LanguageButtons
-              isMobile
-              linkDE={linkDE}
-              linkEN={linkEN}
-              language={language}
-            />
+            <LanguageButtons isMobile link={link} locale={locale} />
           </Box>
         </Drawer>
       </div>

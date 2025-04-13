@@ -1,25 +1,29 @@
 import Head from 'next/head'
-import React, { useState } from 'react'
+import React from 'react'
 import { prop, sortBy } from 'remeda'
 import ContactHint from '../../components/content/ContactHint'
 import GridBlock from '../../components/content/GridBlock'
 import MultiColumnBlock from '../../components/content/MultiColumnBlock'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
 import pickColor from '../../lib/colorPicker'
 import ParsedText from '../../lib/mdxParser'
 import { SimpleSite } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import * as Util from '../../lib/util'
 
 function Simplesite({
   simplesite,
-  language,
+  messages,
+  locale,
 }: {
   simplesite: SimpleSite
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
+
   const {
     title,
     subtitle,
@@ -31,7 +35,6 @@ function Simplesite({
   } = simplesite
   let textComponents: React.ReactNode[] = []
   const color = pickColor(title)
-  const [contactOpen, setContactOpen] = useState(false)
 
   if (textBlocks != null) {
     const orderedTextBlocks = sortBy(textBlocks, [prop('order'), 'asc'])
@@ -72,13 +75,7 @@ function Simplesite({
   }
 
   if (showContactHint === 'true') {
-    textComponents.push(
-      <ContactHint
-        setContactOpen={setContactOpen}
-        color={color}
-        language={language}
-      />
-    )
+    textComponents.push(<ContactHint color={color} messages={messages} />)
   }
 
   return (
@@ -90,22 +87,17 @@ function Simplesite({
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('about.title')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           title={title}
           subtitle={subtitle}
+          messages={messages}
           showBackButton={showBackButton === 'true'}
-          language={language}
         />
         {textComponents}
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
-        />
       </DefaultLayout>
     </>
   )

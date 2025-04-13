@@ -2,25 +2,24 @@ import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
 
 function LanguageButtons({
-  linkDE,
-  linkEN,
-  language,
+  link,
+  locale,
   isMobile,
 }: {
-  linkDE: string
-  linkEN: string
-  language: string
+  link: string
+  locale: string
   isMobile: boolean
 }) {
-  const link = language === 'de' ? linkEN : linkDE
-
   if (!isMobile) {
     return (
       <>
-        <Link href={link} passHref legacyBehavior>
+        <Link
+          href={locale === 'de' ? `/en${link}` : `/de${link}`}
+          passHref
+          legacyBehavior
+        >
           <Box
             marginLeft="16px"
-            key={link}
             display="flex"
             alignItems="center"
             component="a"
@@ -72,8 +71,12 @@ function LanguageButtons({
   }
 
   return (
-    <Link href={link} passHref legacyBehavior>
-      <Box key={link}>
+    <Link
+      href={locale === 'de' ? `/en${link}` : `/de${link}`}
+      passHref
+      legacyBehavior
+    >
+      <Box>
         <MenuItem>
           <Typography
             sx={{

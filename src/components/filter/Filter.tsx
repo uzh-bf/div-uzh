@@ -8,6 +8,7 @@ import {
   ToolFilterCategory,
   ToolPage,
 } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import TileGrid from '../grid/Grid'
 import FilterTab from './FilterTab'
 import reducer, {
@@ -27,7 +28,8 @@ function Filter({
   toolFilters,
   mediaPages,
   toolPages,
-  language,
+  messages,
+  locale,
 }: {
   mediaFilterCategories: MediaFilterCategory[]
   mediaFilters: MediaFilter[]
@@ -35,8 +37,10 @@ function Filter({
   toolFilters: ToolFilter[]
   mediaPages: MediaPage[]
   toolPages: ToolPage[]
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
   const [expandFilter, setExpandFilter] = useState(true)
   const [filters, setFilters] = useLocalStorage<FilterState>(
     'selected-filters',
@@ -55,11 +59,6 @@ function Filter({
     setFilters(state)
   }, [setFilters, state])
 
-  const nothingFoundText =
-    language === 'en'
-      ? "Oops... unfortunately we couldn't find a suitable medium for you!"
-      : 'Oops... leider konnten wir kein passendes Medium für dich finden!'
-
   const tabsContent = {
     media: (
       <>
@@ -72,7 +71,7 @@ function Filter({
           }
           searchTerm={state.mediaTerm}
           setSearchTerm={(term: string) => dispatch(termMedia(term))}
-          language={language}
+          messages={messages}
         />
         <TileGrid
           pathFolder="media"
@@ -81,8 +80,8 @@ function Filter({
           filterContent={mediaFilters}
           filterCategories={mediaFilterCategories}
           searchTerm={state.mediaTerm}
-          message={nothingFoundText}
-          language={language}
+          message={t('toolbox.nothingFound')}
+          locale={locale}
         />
       </>
     ),
@@ -95,7 +94,7 @@ function Filter({
           setFilter={(f: SingleFilter[]) => dispatch(addTools(f))}
           searchTerm={state.toolsTerm}
           setSearchTerm={(term: string) => dispatch(termTools(term))}
-          language={language}
+          messages={messages}
         />
         <TileGrid
           pathFolder="tools"
@@ -104,8 +103,8 @@ function Filter({
           filterContent={toolFilters}
           filterCategories={toolFilterCategories}
           searchTerm={state.toolsTerm}
-          message={nothingFoundText}
-          language={language}
+          message={t('toolbox.nothingFound')}
+          locale={locale}
         />
       </>
     ),
@@ -121,7 +120,7 @@ function Filter({
           setExpandFilter(true)
         }
       }}
-      language={language}
+      messages={messages}
     >
       {tabsContent[state.selectedTab as keyof typeof tabsContent]}
     </Tabs>

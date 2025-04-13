@@ -1,120 +1,54 @@
+import useTranslations from '../../lib/useTranslations'
 import ElementContentRow from '../content/ElementContentRow'
 import TextContentRow from '../content/TextContentRow'
 import IconsGrid from './IconsGrid'
 
-function IconsView({ language }: { language: string }) {
-  let description: any
-  let iconGridText = ''
-
-  if (language === 'en') {
-    description = (
-      <>
-        <TextContentRow
-          key="Desc"
-          description="About the Icons"
-          content={
-            <div className="space-y-4">
-              <div>
-                The icons were developed by Petra Dollinger, MELS/SIVIC for the
-                project &quot;Digital Visualisation for the Improvement of
-                University Teaching&quot;.
-              </div>
-              <div>
-                All icons can be downloaded as SVG and PNG images in various
-                colors.
-              </div>
-            </div>
-          }
-        />
-        <TextContentRow
-          key="License"
-          description="License"
-          content={
-            <div className="space-y-4">
-              <div>
-                The icons are licensed under CC BY-NC-ND 4.0. Attribution to the
-                creators is required:{' '}
-                <span className="font-bold">
-                  &quot;Icons by MELS, University of Zurich
-                  (www.div.uzh.ch)&quot;
-                </span>
-                . Usage with a primarily commercial intent as well as the
-                creation of derivative works is not permitted.
-              </div>
-              <div>
-                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-                  <img
-                    className="w-48"
-                    src="/by-nc-nd.png"
-                    alt="CC BY-NC-ND 4.0"
-                  />
-                </a>
-              </div>
-            </div>
-          }
-        />
-      </>
-    )
-    iconGridText = 'The Icons'
-  } else {
-    description = (
-      <>
-        <TextContentRow
-          key="Desc"
-          description="About the Icons"
-          content={
-            <div className="space-y-4">
-              <div>
-                Die Icons wur­den von Petra Dollinger, MELS/SIVIC für das
-                Projekt &quot;Digitale Visualisierung zur Verbesserung der
-                Hochschullehre&quot; gestaltet.
-              </div>
-              <div>
-                Alle Icons können im SVG- und PNG-Format in diversen Farben
-                heruntergeladen werden.
-              </div>
-            </div>
-          }
-        />
-        <TextContentRow
-          key="License"
-          description="License"
-          content={
-            <div className="space-y-4">
-              <div>
-                Die Icons sind unter CC BY-NC-ND 4.0 lizenziert. Die Nennung der
-                Urheberschaft ist erforderlich:{' '}
-                <span className="font-bold">
-                  &quot;Icons by MELS, University of Zurich
-                  (www.div.uzh.ch)&quot;
-                </span>
-                . Die Nutzung mit vorwiegend kommerzieller Absicht und die
-                Erstellung von Derivaten sind nicht erlaubt.
-              </div>
-              <div>
-                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
-                  <img
-                    className="w-48"
-                    src="/by-nc-nd.png"
-                    alt="CC BY-NC-ND 4.0"
-                  />
-                </a>
-              </div>
-            </div>
-          }
-        />
-      </>
-    )
-    iconGridText = 'Die Icons'
-  }
+function IconsView({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
-      {description}
+      <TextContentRow
+        description={t('icons.about.title')}
+        content={
+          <div className="space-y-4">
+            <div>{t('icons.about.description1')}</div>
+            <div>{t('icons.about.description2')}</div>
+          </div>
+        }
+      />
+      <TextContentRow
+        description={t('icons.license.title')}
+        content={
+          <div className="space-y-4">
+            <div>
+              {t('icons.license.description1')}
+              <span className="font-bold">
+                {t('icons.license.attribution')}
+              </span>
+              {t('icons.license.description2')}
+            </div>
+            <div>
+              <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+                <img
+                  className="w-48"
+                  src="/by-nc-nd.png"
+                  alt="CC BY-NC-ND 4.0"
+                />
+              </a>
+            </div>
+          </div>
+        }
+      />
       <ElementContentRow
-        key="Grid"
-        description={iconGridText}
-        content={<IconsGrid language={language} />}
+        description={t('icons.gridTitle')}
+        content={<IconsGrid messages={messages} locale={locale} />}
       />
     </>
   )

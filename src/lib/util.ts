@@ -30,7 +30,6 @@ export function getStaticProps(
 ): ({ params }: { params: Record<string, string> }) => Promise<{
   props: {
     source: MDXRemoteSerializeResult
-    language: string
     blogpost?: Blogpost
     simplesite?: SimpleSite
     mediafiltercategory?: MediaFilterCategory
@@ -39,14 +38,27 @@ export function getStaticProps(
     toolfilter?: ToolFilter
     mediapage?: MediaPage
     toolpage?: ToolPage
+    locale: string
+    messages: Record<string, any>
   }
 }> {
   return async ({ params }: { params: Record<string, string> }) => {
-    const language = params.lang || DEFAULT_LANG
+    const locale = params.locale || DEFAULT_LANG
+
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
+    const i18nPath = path.join(
+      process.cwd(),
+      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
+    )
+    const messages = fs.existsSync(i18nPath)
+      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
+      : {}
+
+    // get relevant markdown files with content
     const mdxPath = path.join(
       process.cwd(),
       `content/${dir_name ? `${dir_name}/` : ''}${params.slug}.${
-        params.lang || DEFAULT_LANG
+        params.locale || DEFAULT_LANG
       }.mdx`
     )
     const source = fs.readFileSync(mdxPath)
@@ -56,14 +68,14 @@ export function getStaticProps(
     if (dir_name === 'blogposts') {
       const blogpost = data as Blogpost
       return {
-        props: { source: mdxSource, blogpost, language },
+        props: { source: mdxSource, blogpost, locale, messages },
       }
     }
 
     if (dir_name === 'simplesites') {
       const simplesite = data as SimpleSite
       return {
-        props: { source: mdxSource, simplesite, language },
+        props: { source: mdxSource, simplesite, locale, messages },
       }
     }
 
@@ -73,7 +85,8 @@ export function getStaticProps(
         props: {
           source: mdxSource,
           mediafiltercategory,
-          language,
+          locale,
+          messages,
         },
       }
     }
@@ -81,7 +94,7 @@ export function getStaticProps(
     if (dir_name === 'mediafilter') {
       const mediafilter = data as MediaFilter
       return {
-        props: { source: mdxSource, mediafilter, language },
+        props: { source: mdxSource, mediafilter, locale, messages },
       }
     }
 
@@ -91,7 +104,8 @@ export function getStaticProps(
         props: {
           source: mdxSource,
           toolfiltercategory,
-          language,
+          locale,
+          messages,
         },
       }
     }
@@ -99,51 +113,39 @@ export function getStaticProps(
     if (dir_name === 'toolfilter') {
       const toolfilter = data as ToolFilter
       return {
-        props: { source: mdxSource, toolfilter, language },
+        props: { source: mdxSource, toolfilter, locale, messages },
       }
     }
 
     if (dir_name === 'mediapages') {
       const mediapage = data as MediaPage
       return {
-        props: { source: mdxSource, mediapage, language },
+        props: { source: mdxSource, mediapage, locale, messages },
       }
     }
 
     if (dir_name === 'toolpages') {
       const toolpage = data as ToolPage
       return {
-        props: { source: mdxSource, toolpage, language },
+        props: { source: mdxSource, toolpage, locale, messages },
       }
     }
 
     if (dir_name === 'simplesites') {
       const simplesite = data as SimpleSite
       return {
-        props: { source: mdxSource, simplesite, language },
+        props: { source: mdxSource, simplesite, locale, messages },
       }
     }
 
     return {
-      props: { source: mdxSource, language },
+      props: { source: mdxSource, locale, messages },
     }
-  }
-}
-
-export function getStaticPaths(dir_name: string) {
-  return async () => {
-    const paths = fs
-      .readdirSync(path.join(process.cwd(), `content/${dir_name}/`))
-      .filter((p) => /\.mdx?$/.test(p))
-      .map((p) => p.replace(/\.mdx?$/, '').split('.'))
-      .map(([slug, lang]) => ({ params: { slug, lang } }))
-    return { paths, fallback: false }
   }
 }
 
 // return type for folder props querying
 type StaticPropsFolder = {
-  language: string
   blogposts?: { source: MDXRemoteSerializeResult; blogpost: Blogpost }[]
   simplesites?: { source: MDXRemoteSerializeResult; simplesite: SimpleSite }[]
   mediafiltercategories?: {
@@ -161,6 +163,8 @@ type StaticPropsFolder = {
   toolfilters?: { source: MDXRemoteSerializeResult; toolfilter: ToolFilter }[]
   mediapages?: { source: MDXRemoteSerializeResult; mediapage: MediaPage }[]
   toolpages?: { source: MDXRemoteSerializeResult; toolpage: ToolPage }[]
+  locale: string
+  messages: Record<string, any>
 }
 
 // function to get the static props for the files in multipler folders at once
@@ -180,8 +184,19 @@ export function getStaticPropsFolders(
   props: StaticPropsFolder
 }> {
   return async ({ params }: { params?: Record<string, string> }) => {
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
+    const i18nPath = path.join(
+      process.cwd(),
+      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
+    )
+    const messages = fs.existsSync(i18nPath)
+      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
+      : {}
+
+    // initialize the props object
     const folderProps: StaticPropsFolder = {
-      language: params?.lang ?? DEFAULT_LANG,
+      locale: params?.locale ?? DEFAULT_LANG,
+      messages,
     }
 
     for (const folder of folders) {
@@ -192,12 +207,12 @@ export function getStaticPropsFolders(
         )
       }
 
-      // get all available files for this language from the folder
+      // get all available files for this locale from the folder
       const fileSlugs = fs
         .readdirSync(`content/${folder}`)
         .filter((file) => {
-          const fileLanguage = file.split('.')[1]
-          return fileLanguage === folderProps.language
+          const fileLocale = file.split('.')[1]
+          return fileLocale === folderProps.locale
         })
         .map((item) => item.split('.')[0])
 
@@ -205,7 +220,7 @@ export function getStaticPropsFolders(
       for (const slug of fileSlugs) {
         const filePath = path.join(
           process.cwd(),
-          `content/${folder}/${slug}.${folderProps.language}.mdx`
+          `content/${folder}/${slug}.${folderProps.locale}.mdx`
         )
 
         try {
@@ -263,7 +278,7 @@ export function getStaticPropsFolders(
           }
         } catch (error) {
           throw new Error(
-            `Error reading file ${slug}.${folderProps.language}.mdx: ${error}`
+            `Error reading file ${slug}.${folderProps.locale}.mdx: ${error}`
           )
         }
       }
@@ -275,15 +290,37 @@ export function getStaticPropsFolders(
   }
 }
 
-export function getStaticPathsSingleSite() {
-  return async () => ({
-    paths: [{ params: { lang: 'de' } }, { params: { lang: 'en' } }],
-    fallback: false,
-  })
+export function getStaticPropsLocale() {
+  return async ({ params }: { params?: Record<string, string> } = {}) => {
+    // load the content of i18n/de.json or i18n/en.json depending on the locale
+    const i18nPath = path.join(
+      process.cwd(),
+      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
+    )
+    const messages = fs.existsSync(i18nPath)
+      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
+      : {}
+
+    return {
+      props: { messages, locale: params?.locale ?? DEFAULT_LANG },
+    }
+  }
 }
 
-export function getStaticPropsLanguage() {
-  return async ({ params }: { params?: Record<string, string> } = {}) => ({
-    props: { language: params?.lang ?? DEFAULT_LANG },
+export function getStaticPaths(dir_name: string) {
+  return async () => {
+    const paths = fs
+      .readdirSync(path.join(process.cwd(), `content/${dir_name}/`))
+      .filter((p) => /\.mdx?$/.test(p))
+      .map((p) => p.replace(/\.mdx?$/, '').split('.'))
+      .map(([slug, locale]) => ({ params: { slug, locale } }))
+    return { paths, fallback: false }
+  }
+}
+
+export function getStaticPathsSingleSite() {
+  return async () => ({
+    paths: [{ params: { locale: 'de' } }, { params: { locale: 'en' } }],
+    fallback: false,
   })
 }

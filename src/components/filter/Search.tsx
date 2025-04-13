@@ -4,23 +4,16 @@ import { InputAdornment, TextField } from '@mui/material'
 function Search({
   value,
   onChange,
-  language,
+  placeholder,
 }: {
   value: string
   onChange: (term: string) => void
-  language: string
+  placeholder: string
 }) {
-  let placeholderText = ''
-  if (language === 'en') {
-    placeholderText = 'SEARCH'
-  } else {
-    placeholderText = 'SUCHE'
-  }
-
   return (
     <TextField
       id="search"
-      placeholder={placeholderText}
+      placeholder={placeholder}
       style={{ width: '12em' }}
       value={value}
       onChange={(e) => onChange(e.target.value)}

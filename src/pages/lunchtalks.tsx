@@ -4,21 +4,19 @@ import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import Lunchtalk from '../components/lunchtalks/Lunchtalk'
 import { Blogpost as BlogpostType } from '../lib/types'
+import useTranslations from '../lib/useTranslations'
 import { getStaticPropsFolders } from '../lib/util'
 
 function Lunchtalks({
   blogposts = [],
-  language,
+  messages,
+  locale,
 }: {
   blogposts?: { source: MDXRemoteSerializeResult; blogpost: BlogpostType }[]
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
-  const title = 'Lunchtalks'
-  const subtitle =
-    language === 'en'
-      ? 'Recordings of the lunchtalks on the topic of digital visualization in October 2019'
-      : 'Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019'
-
+  const t = useTranslations({ messages })
   const orderedBlogposts = blogposts.sort((a, b) => {
     const orderA = a.blogpost.order || 0
     const orderB = b.blogpost.order || 0
@@ -28,23 +26,27 @@ function Lunchtalks({
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('lunchtalks.title')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta name="description" content={t('lunchtalks.subtitle')} />
       </Head>
       <DefaultLayout
         background="#ffffff"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('lunchtalks.title')}
+        messages={messages}
+        locale={locale}
       >
-        <Header title="Lunchtalks" subtitle={subtitle} language={language} />
+        <Header
+          title={t('lunchtalks.title')}
+          subtitle={t('lunchtalks.subtitle')}
+          messages={messages}
+        />
         {orderedBlogposts.map((post) => (
           <Lunchtalk
             key={`lunchtalk-${post.blogpost.slug}`}
             source={post.source}
             talk={post.blogpost}
-            language={language}
+            messages={messages}
           />
         ))}
       </DefaultLayout>
@@ -52,7 +54,6 @@ function Lunchtalks({
   )
 }
 
-// Fix the getStaticProps function for the root path
 export const getStaticProps = async () =>
   await getStaticPropsFolders(['blogposts'])({})
 

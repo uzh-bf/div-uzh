@@ -1,15 +1,18 @@
 import { Typography } from '@mui/material'
 import { push } from '@socialgouv/matomo-next'
+import useTranslations from '../../lib/useTranslations'
 
 function LunchtalkVideoLink({
   link,
   color,
-  language,
+  messages,
 }: {
   link: string
   color: string
-  language: string
+  messages: Record<string, any>
 }) {
+  const t = useTranslations({ messages })
+
   return (
     <Typography variant="subtitle1">
       <a
@@ -21,7 +24,7 @@ function LunchtalkVideoLink({
           push(['trackEvent', 'Lunchtalks', 'Video Link clicked', link])
         }
       >
-        <b>&gt;</b> {language === 'en' ? 'Link to the Video' : 'Link zum Video'}
+        <b>&gt;</b> {t('lunchtalks.linkToVideo')}
       </a>
     </Typography>
   )

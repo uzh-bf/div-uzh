@@ -2,34 +2,41 @@ import Head from 'next/head'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import IconsView from '../components/icons/IconsView'
-import { getStaticPropsLanguage } from '../lib/util'
+import useTranslations from '../lib/useTranslations'
+import { getStaticPropsLocale } from '../lib/util'
 
-function UZHIcons({ language }: { language: string }) {
-  const title = language === 'en' ? 'Icons' : 'Icons'
-  const subtitle =
-    language === 'en'
-      ? 'Icons for Teaching and Research Use'
-      : 'Icons für den Einsatz in der Lehre und Forschung'
+function UZHIcons({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('icons.title')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta name="description" content={t('icons.subtitle')} />
       </Head>
       <DefaultLayout
         background="#fff"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('icons.title')}
+        messages={messages}
+        locale={locale}
       >
-        <Header title={title} subtitle={subtitle} language={language} />
-        <IconsView language={language} />
+        <Header
+          title={t('icons.title')}
+          subtitle={t('icons.subtitle')}
+          messages={messages}
+        />
+        <IconsView messages={messages} locale={locale} />
       </DefaultLayout>
     </>
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default UZHIcons

@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import ContactButton from '../feedback/ContactButton'
 import ScrollToTopComponent from '../scroll/ScrollToTop'
 
-function ButtonBar({ language }: { language: string }) {
+function ButtonBar({ messages }: { messages: Record<string, any> }) {
   const [visible, setVisible] = useState(false)
   const toggleVisibility = () => setVisible(window.pageYOffset > 300)
 
@@ -25,7 +25,7 @@ function ButtonBar({ language }: { language: string }) {
         >
           <Grid container spacing={1}>
             <Grid>
-              <ContactButton language={language} />
+              <ContactButton messages={messages} />
             </Grid>
             <Grid>
               <ScrollToTopComponent />

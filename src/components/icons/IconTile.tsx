@@ -5,10 +5,12 @@ import IconDialog from './IconDialog'
 
 function IconTile({
   icon,
-  language,
+  messages,
+  locale,
 }: {
   icon: IconBundleObject
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
   const [open, setOpen] = useState(false)
 
@@ -27,7 +29,8 @@ function IconTile({
         open={open}
         onClose={() => setOpen(false)}
         icon={icon}
-        language={language}
+        messages={messages}
+        locale={locale}
       />
     </Box>
   )

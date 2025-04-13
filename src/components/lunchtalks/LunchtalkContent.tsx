@@ -8,12 +8,12 @@ function LunchtalkContent({
   talk,
   source,
   color,
-  language,
+  messages,
 }: {
   talk: Blogpost
   source: MDXRemoteSerializeResult
   color: string
-  language: string
+  messages: Record<string, any>
 }) {
   const theme = useTheme()
 
@@ -51,7 +51,7 @@ function LunchtalkContent({
           <LunchtalkVideoLink
             link={talk.link}
             color={color}
-            language={language}
+            messages={messages}
           />
         </div>
       </Grid>

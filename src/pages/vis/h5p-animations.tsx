@@ -1,47 +1,47 @@
 import Head from 'next/head'
-import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import { getStaticPropsLanguage } from '../../lib/util'
+import useTranslations from '../../lib/useTranslations'
+import { getStaticPropsLocale } from '../../lib/util'
 
-function H5PAnimations({ language }: { language: string }) {
-  const [contactOpen, setContactOpen] = useState(false)
-  const title = language === 'en' ? 'H5P Animations' : 'H5P Animationen'
-  const subtitle =
-    language === 'en'
-      ? 'Animations for use in teaching and research'
-      : 'Animationen für den Einsatz in der Lehre und Forschung'
-  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
-  const descContent =
-    language === 'en'
-      ? 'The Teaching Center developed interactive files in which the students could apply what they had learned. The H5P animations thus serve to apply and reinforce the learning content.'
-      : 'Das Teaching Center entwickelte interaktive Dateien, in denen die Studenten das Gelernte anwenden konnten. Die H5P Animationen dienen somit der Anwendung und der Vertiefung der Lerninhalte.'
-  const contentTitle = language === 'en' ? 'Example' : 'Beispiel'
+function H5PAnimations({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('visualizations.h5p.pageTitle')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta
+          name="description"
+          content={t('visualizations.h5p.pageSubtitle')}
+        />
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('visualizations.h5p.pageTitle')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
-          title={title}
-          subtitle={subtitle}
-          language={language}
+          title={t('visualizations.h5p.pageTitle')}
+          subtitle={t('visualizations.h5p.pageSubtitle')}
+          messages={messages}
         />
-        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          title={contentTitle}
+          title={t('description')}
+          content={t('visualizations.h5p.description')}
+        />
+        <TextBlock
+          title={t('visualizations.h5p.example')}
           content={
             <div style={{ position: 'relative', paddingBottom: '56.25%' }}>
               <iframe
@@ -62,15 +62,10 @@ function H5PAnimations({ language }: { language: string }) {
             </div>
           }
         />
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
-        />
       </DefaultLayout>
     </>
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default H5PAnimations

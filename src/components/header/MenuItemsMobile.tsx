@@ -3,33 +3,37 @@ import Link from 'next/link'
 import { Dispatch, SetStateAction } from 'react'
 
 function MenuItemsMobile({
-  linkItems,
+  menuItems,
   toggleDrawer,
 }: {
-  linkItems: { key: string; link: string }[]
+  menuItems: { text: string; link: string }[]
   toggleDrawer: Dispatch<SetStateAction<boolean>>
 }) {
   return (
     <>
-      {linkItems.map((item) => (
+      {menuItems.map((item) => (
         <Link
           passHref
           href={item.link}
           key={`mobile-item-${item.link}`}
           legacyBehavior
         >
-          <Box key={item.key}>
+          <Box>
             <MenuItem
               onClick={() => toggleDrawer(false)}
               style={{
                 color: 'black',
                 boxShadow:
-                  window.location.pathname === item.link
+                  window.location.pathname === item.link ||
+                  (window.location.pathname.length === 3
+                    ? item.link === '/'
+                    : item.link !== '/' &&
+                      window.location.pathname.includes(item.link))
                     ? '0 1px 0 0 black'
                     : '',
               }}
             >
-              <Typography>{item.key}</Typography>
+              <Typography>{item.text}</Typography>
             </MenuItem>
           </Box>
         </Link>

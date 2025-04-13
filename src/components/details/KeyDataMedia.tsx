@@ -1,32 +1,23 @@
 import { MediaPage } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import DetailItem from '../content/DetailItem'
 
 function KeyDataMedia({
   mediapage,
-  language,
+  messages,
 }: {
   mediapage: MediaPage
-  language: string
+  messages: Record<string, any>
 }) {
-  if (language === 'en') {
-    return (
-      <div>
-        <DetailItem name="Media type" value={mediapage.mediatype} />
-        <DetailItem name="Style" value={mediapage.style} />
-        <DetailItem name="Selection" value={mediapage.selection} />
-        <DetailItem name="Costs" value={mediapage.pricing} />
-        <DetailItem name="License" value={mediapage.license} />
-      </div>
-    )
-  }
+  const t = useTranslations({ messages })
 
   return (
     <div>
-      <DetailItem name="Medientyp" value={mediapage.mediatype} />
-      <DetailItem name="Stil" value={mediapage.style} />
-      <DetailItem name="Auswahl" value={mediapage.selection} />
-      <DetailItem name="Kosten" value={mediapage.pricing} />
-      <DetailItem name="Lizenz" value={mediapage.license} />
+      <DetailItem name={t('media.mediaType')} value={mediapage.mediatype} />
+      <DetailItem name={t('media.style')} value={mediapage.style} />
+      <DetailItem name={t('media.selection')} value={mediapage.selection} />
+      <DetailItem name={t('media.pricing')} value={mediapage.pricing} />
+      <DetailItem name={t('media.license')} value={mediapage.license} />
     </div>
   )
 }

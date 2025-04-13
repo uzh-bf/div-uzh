@@ -1,47 +1,47 @@
 import Head from 'next/head'
-import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import { getStaticPropsLanguage } from '../../lib/util'
+import useTranslations from '../../lib/useTranslations'
+import { getStaticPropsLocale } from '../../lib/util'
 
-function DrawnIcons({ language }: { language: string }) {
-  const [contactOpen, setContactOpen] = useState(false)
-  const title = language === 'en' ? 'Drawn Icons' : 'Gezeichnete Icons'
-  const subtitle =
-    language === 'en'
-      ? 'Visualizations for simplified knowledge transfer'
-      : 'Visualisierungen für eine vereinfachte Wissensvermittlung'
-  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
-  const descContent =
-    language === 'en'
-      ? 'In cooperation with the lecturers, the Teaching Center created concepts for a visual accompaniment of the learning content. These concepts were then implemented manually.'
-      : 'In Zusammenarbeit mit den Dozierenden, erstellte das Teaching Center Konzepte für eine visuelle Begleitung der Lerninhalte. Diese Konzepte wurden anschiessend von Hand umgesetzt.'
-  const contentTitle = language === 'en' ? 'Icons' : 'Icons'
+function DrawnIcons({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('visualizations.drawnIcons.pageTitle')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta
+          name="description"
+          content={t('visualizations.drawnIcons.pageSubtitle')}
+        />
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('visualizations.drawnIcons.pageTitle')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
-          title={title}
-          subtitle={subtitle}
-          language={language}
+          title={t('visualizations.drawnIcons.pageTitle')}
+          subtitle={t('visualizations.drawnIcons.pageSubtitle')}
+          messages={messages}
         />
-        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          title={contentTitle}
+          title={t('description')}
+          content={t('visualizations.drawnIcons.description')}
+        />
+        <TextBlock
+          title={t('visualizations.drawnIcons.icons')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
@@ -107,15 +107,10 @@ function DrawnIcons({ language }: { language: string }) {
             </div>
           }
         />
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
-        />
       </DefaultLayout>
     </>
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default DrawnIcons

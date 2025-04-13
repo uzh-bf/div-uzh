@@ -1,51 +1,47 @@
 import Head from 'next/head'
-import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
-import ContactPopup from '../../components/feedback/ContactPopup'
 import Header from '../../components/header/ContentHeader'
-import { getStaticPropsLanguage } from '../../lib/util'
+import useTranslations from '../../lib/useTranslations'
+import { getStaticPropsLocale } from '../../lib/util'
 
-function Doodly({ language }: { language: string }) {
-  const [contactOpen, setContactOpen] = useState(false)
-  const title =
-    language === 'en'
-      ? 'Animated video with Doodly'
-      : 'Animiertes Video mit Doodly'
-  const subtitle =
-    language === 'en'
-      ? 'Animations for use in teaching and research'
-      : 'Animationen für den Einsatz in der Lehre und Forschung'
-  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
-  const descContent =
-    language === 'en'
-      ? 'In cooperation with the lecturers, the Teaching Center animated parts of the lecture Corporate Finance. The animations serve to provide an overview of more complex sections.'
-      : 'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center Teilbereiche der Vorlesung Corporate Finance. Die Animationen dienen zur Überblicksverschaffung bei komplexeren Teilbereichen.'
-  const contentTitle = language === 'en' ? 'Screenshots' : 'Screenshots'
-  const videosTitle = language === 'en' ? 'Videos' : 'Videos'
+function Doodly({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('visualizations.doodly.pageTitle')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta
+          name="description"
+          content={t('visualizations.doodly.pageSubtitle')}
+        />
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('visualizations.doodly.pageTitle')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
-          title={title}
-          subtitle={subtitle}
-          language={language}
+          title={t('visualizations.doodly.pageTitle')}
+          subtitle={t('visualizations.doodly.pageSubtitle')}
+          messages={messages}
         />
-        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          title={videosTitle}
+          title={t('description')}
+          content={t('visualizations.doodly.description')}
+        />
+        <TextBlock
+          title={t('visualizations.doodly.videos')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
@@ -68,7 +64,7 @@ function Doodly({ language }: { language: string }) {
           }
         />
         <TextBlock
-          title={contentTitle}
+          title={t('visualizations.doodly.screenshots')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
@@ -86,15 +82,10 @@ function Doodly({ language }: { language: string }) {
             </div>
           }
         />
-        <ContactPopup
-          open={contactOpen}
-          onClose={() => setContactOpen(false)}
-          language={language}
-        />
       </DefaultLayout>
     </>
   )
 }
 
-export const getStaticProps = getStaticPropsLanguage()
+export const getStaticProps = getStaticPropsLocale()
 export default Doodly

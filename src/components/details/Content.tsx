@@ -3,6 +3,7 @@ import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
 import { useState } from 'react'
 import pickColor from '../../lib/colorPicker'
 import useTheme from '../../lib/useTheme'
+import useTranslations from '../../lib/useTranslations'
 import ImageZoom from '../content/ImageZoom'
 import Share from '../social/Share'
 import ContentCustomLink from './ContentCustomLink'
@@ -10,16 +11,15 @@ import ContentCustomLink from './ContentCustomLink'
 function Content({
   source,
   content,
-  language,
+  messages,
 }: {
   source: MDXRemoteSerializeResult
   content: { title: string; subtitle: string; image: string; link: string }
-  language: string
+  messages: Record<string, any>
 }) {
   const theme = useTheme()
+  const t = useTranslations({ messages })
   const [imageModalOpen, setImageModalOpen] = useState(false)
-  const linkText =
-    language === 'en' ? 'Link to the Website' : 'Link zur Website'
 
   return (
     <Box
@@ -36,7 +36,7 @@ function Content({
       </div>
       <div className="md:self-end">
         <ContentCustomLink
-          text={linkText}
+          text={t('page.linkToWebsite')}
           link={content.link}
           color={pickColor(content.title)}
         />
@@ -46,7 +46,7 @@ function Content({
         <Share
           name={content.title}
           summary={content.subtitle}
-          language={language}
+          messages={messages}
         />
       </div>
       <Box

@@ -10,6 +10,7 @@ import {
   ToolFilterCategory,
   ToolPage,
 } from '../lib/types'
+import useTranslations from '../lib/useTranslations'
 import { getStaticPropsFolders } from '../lib/util'
 
 function Home({
@@ -19,7 +20,8 @@ function Home({
   toolfilters,
   mediapages,
   toolpages,
-  language,
+  messages,
+  locale,
 }: {
   mediafiltercategories?: {
     source: MDXRemoteSerializeResult
@@ -36,12 +38,15 @@ function Home({
   toolfilters?: { source: MDXRemoteSerializeResult; toolfilter: ToolFilter }[]
   mediapages?: { source: MDXRemoteSerializeResult; mediapage: MediaPage }[]
   toolpages?: { source: MDXRemoteSerializeResult; toolpage: ToolPage }[]
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
+
   return (
     <div>
       <Head>
-        <title>Digitale Visualisierung</title>
+        <title>{t('title')}</title>
         <meta charSet="utf-8" />
         <meta
           name="description"
@@ -52,9 +57,9 @@ function Home({
 
       <DefaultLayout
         background="transparent"
-        tag="Werkzeugkasten"
-        tagEN="Toolbox"
-        language={language}
+        title={t('toolbox.title')}
+        messages={messages}
+        locale={locale}
       >
         <Filter
           mediaFilterCategories={
@@ -71,7 +76,8 @@ function Home({
           toolFilters={toolfilters?.map((filter) => filter.toolfilter) || []}
           mediaPages={mediapages?.map((page) => page.mediapage) || []}
           toolPages={toolpages?.map((page) => page.toolpage) || []}
-          language={language}
+          messages={messages}
+          locale={locale}
         />
       </DefaultLayout>
     </div>
