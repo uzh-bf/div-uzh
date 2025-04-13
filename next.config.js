@@ -45,6 +45,11 @@ module.exports = {
         permanent: false,
       },
       {
+        source: '/404',
+        destination: '/de/404',
+        permanent: false,
+      },
+      {
         source: '/uzh_icons',
         destination: '/de/uzh_icons',
         permanent: false,

@@ -301,15 +301,26 @@ export function getStaticPropsFolders(
   }
 }
 
+export function getStaticPropsLocale() {
+  return async ({ params }: { params?: Record<string, string> } = {}) => {
+    // load the content of i18n/de.json or i18n/en.json depending on the language
+    const i18nPath = path.join(
+      process.cwd(),
+      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
+    )
+    const messages = fs.existsSync(i18nPath)
+      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
+      : {}
+
+    return {
+      props: { messages, locale: params?.locale ?? DEFAULT_LANG },
+    }
+  }
+}
+
 export function getStaticPathsSingleSite() {
   return async () => ({
     paths: [{ params: { locale: 'de' } }, { params: { locale: 'en' } }],
     fallback: false,
-  })
-}
-
-export function getStaticPropsLocale() {
-  return async ({ params }: { params?: Record<string, string> } = {}) => ({
-    props: { locale: params?.locale ?? DEFAULT_LANG },
   })
 }

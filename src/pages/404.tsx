@@ -1,50 +1,40 @@
 import Head from 'next/head'
-import { useEffect, useState } from 'react'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
+import useTranslations from '../lib/useTranslations'
+import { getStaticPropsLocale } from '../lib/util'
 
-function ErrorPage() {
-  const [lang, setLang] = useState('de')
-
-  useEffect(() => {
-    const regexDE = new RegExp('/de', 'g')
-    const regexEN = new RegExp('/en', 'g')
-    const currentPath = window.location.pathname
-
-    if (currentPath.match(regexDE) !== null) {
-      setLang('de')
-    } else if (currentPath.match(regexEN) !== null) {
-      setLang('en')
-    }
-  }, [])
-
-  const title = lang === 'de' ? 'Seite nicht gefunden' : 'Page not found'
-  const subtitle =
-    lang === 'de'
-      ? '404 - Diese Seite existiert nicht'
-      : '404 - This page does not exist'
+function ErrorPage({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('error.title')}</title>
         <meta charSet="utf-8" />
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={lang}
+        title={t('error.title')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
-          title={title}
-          subtitle={subtitle}
-          language={lang}
+          title={t('error.title')}
+          subtitle={t('error.subtitle')}
+          language={locale}
         />
       </DefaultLayout>
     </>
   )
 }
 
+export const getStaticProps = getStaticPropsLocale()
 export default ErrorPage

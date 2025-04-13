@@ -11,5 +11,9 @@
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"
+  },
+  "error": {
+    "title": "Seite nicht gefunden",
+    "subtitle": "404 - Diese Seite existiert nicht"
   }
 }
