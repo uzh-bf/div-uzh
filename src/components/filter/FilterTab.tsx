@@ -11,6 +11,7 @@ import {
   ToolFilter,
   ToolFilterCategory,
 } from '../../lib/types'
+import useTranslations from '../../lib/useTranslations'
 import Column from './FilterColumn'
 import { SingleFilter } from './reducer'
 import Search from './Search'
@@ -22,7 +23,7 @@ function FilterTab({
   setFilter,
   searchTerm,
   setSearchTerm,
-  language,
+  messages,
 }: {
   filterCategories: (MediaFilterCategory | ToolFilterCategory)[]
   filterContent: (MediaFilter | ToolFilter)[]
@@ -30,8 +31,9 @@ function FilterTab({
   setFilter: (newFilters: SingleFilter[]) => void
   searchTerm: string
   setSearchTerm: (term: string) => void
-  language: string
+  messages: Record<string, any>
 }) {
+  const t = useTranslations({ messages })
   const [expandFilter, setExpandFilter] = useState(true)
   const orderedFilterCategories = sortBy(
     filterCategories,
@@ -58,7 +60,7 @@ function FilterTab({
                 <Search
                   value={searchTerm}
                   onChange={setSearchTerm}
-                  language={language}
+                  placeholder={t('toolbox.filters.search')}
                 />
               </div>
               <div style={{ justifyContent: 'flex-start' }}>
@@ -75,7 +77,7 @@ function FilterTab({
                   )}
                 >
                   <ClearOutlinedIcon className="mr-2.5" />
-                  {language === 'en' ? 'Clear Filters' : 'Filter löschen'}
+                  {t('toolbox.filters.clearFilters')}
                 </Button>
               </div>
             </Grid>

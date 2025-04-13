@@ -15,13 +15,13 @@ function GridTile({
   pathFolder,
   filterContent,
   filterCategories,
-  language,
+  locale,
 }: {
   page: MediaPage | ToolPage
   pathFolder: string
   filterContent: MediaFilter[] | ToolFilter[]
   filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
-  language: string
+  locale: string
 }) {
   const mainCategory = filterCategories.filter(
     (categories) => categories.mainfilter === true
@@ -34,9 +34,9 @@ function GridTile({
   // hardcoded Link for UZH-Icons-Tile (redirects do not work for this usecase) - only for div-Website needed
   let link = ''
   if (page.title.replace(/\s+/g, '-').toLowerCase() === 'uzh-icons') {
-    link = `${language}/uzh_icons`
+    link = `${locale}/uzh_icons`
   } else {
-    link = `${language}/${pathFolder}/${page.title
+    link = `${locale}/${pathFolder}/${page.title
       .replace(/\s+/g, '-')
       .toLowerCase()}`
   }

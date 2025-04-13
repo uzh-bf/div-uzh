@@ -20,6 +20,17 @@
     "linkURL": "/en/impressum",
     "contactLink": "Contact"
   },
+  "toolbox": {
+    "title": "Toolbox",
+    "description": "Media and tools on the topic of 'Digital Visualization'",
+    "foundNothing": "Oops... unfortunately we couldn't find a suitable medium for you!",
+    "media": "Media",
+    "tools": "Tools",
+    "filters": {
+      "search": "SEARCH",
+      "clearFilters": "Clear Filters"
+    }
+  },
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019",

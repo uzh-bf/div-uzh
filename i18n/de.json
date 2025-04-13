@@ -20,6 +20,17 @@
     "linkURL": "/de/impressum",
     "contactLink": "Kontakt"
   },
+  "toolbox": {
+    "title": "Werkzeugkasten",
+    "description": "Medien und Tools zum Thema 'Digitale Visualisierung'",
+    "foundNothing": "Oops... leider konnten wir kein passendes Medium für dich finden!",
+    "media": "Medien",
+    "tools": "Werkzeuge",
+    "filters": {
+      "search": "SUCHE",
+      "clearFilters": "Filter zurücksetzen"
+    }
+  },
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019",

@@ -1,19 +1,19 @@
 import { Box, Button } from '@mui/material'
 import React from 'react'
+import useTranslations from '../../lib/useTranslations'
 
 function TabHead({
   name,
   isSelected,
   onClick,
-  language,
+  messages,
 }: {
   name: string
   isSelected: boolean
   onClick: (event: React.MouseEvent | React.KeyboardEvent) => void
-  language: string
+  messages: Record<string, any>
 }) {
-  const nameStringEn = name === 'media' ? 'Media' : 'Tools'
-  const nameStringDe = name === 'media' ? 'Medien' : 'Werkzeuge'
+  const t = useTranslations({ messages })
 
   return (
     <Box
@@ -34,7 +34,7 @@ function TabHead({
         }}
         onClick={onClick}
       >
-        {language === 'en' ? nameStringEn : nameStringDe}
+        {name === 'media' ? t('toolbox.media') : t('toolbox.tools')}
       </Button>
     </Box>
   )
