@@ -1,4 +1,5 @@
 import { Grid, MenuItem, TextField } from '@mui/material'
+import useTranslations from '../../lib/useTranslations'
 import IconColor from './IconColor'
 import IconDownload from './IconDownload'
 
@@ -14,7 +15,7 @@ function IconSettings({
   setFormat,
   size,
   setSize,
-  language,
+  messages,
 }: {
   name: string
   color: string
@@ -23,18 +24,16 @@ function IconSettings({
   setFormat: (newFormat: string) => void
   size: number
   setSize: (newSize: number) => void
-  language: string
+  messages: Record<string, any>
 }) {
-  const colorText = language === 'en' ? 'Color' : 'Farbe'
-  const formatText = language === 'en' ? 'Format' : 'Format'
-  const sizeText = language === 'en' ? 'Size' : 'Grösse'
+  const t = useTranslations({ messages })
 
   return (
     <Grid container spacing={1}>
       <Grid size={12}>
         <TextField
           fullWidth
-          label={colorText}
+          label={t('icons.color')}
           variant="outlined"
           size="small"
           margin="dense"
@@ -58,7 +57,7 @@ function IconSettings({
         <TextField
           fullWidth
           select
-          label={formatText}
+          label={t('icons.format')}
           variant="outlined"
           size="small"
           margin="dense"
@@ -89,7 +88,7 @@ function IconSettings({
           variant="outlined"
           size="small"
           margin="dense"
-          label={sizeText}
+          label={t('icons.size')}
           value={size}
           onChange={(event) => setSize(parseInt(event.target.value, 10))}
           sx={{
@@ -110,7 +109,13 @@ function IconSettings({
         </TextField>
       </Grid>
       <Grid size={12}>
-        <IconDownload iconId={iconId} name={name} format={format} size={size} />
+        <IconDownload
+          iconId={iconId}
+          name={name}
+          format={format}
+          size={size}
+          messages={messages}
+        />
       </Grid>
     </Grid>
   )

@@ -53,6 +53,28 @@
     "dataLocation": "Data location",
     "softwaretype": "Software type"
   },
+  "icons": {
+    "title": "Icons",
+    "subtitle": "Icons for teaching and research use",
+    "icon": "Icon",
+    "about": {
+      "title": "About the Icons",
+      "description1": "The icons were developed by Petra Dollinger, MELS/SIVIC for the project \"Digital Visualisation for the Improvement of University Teaching\".",
+      "description2": "All icons can be downloaded as SVG and PNG images in various colors."
+    },
+    "license": {
+      "title": "License",
+      "description1": "The icons are licensed under CC BY-NC-ND 4.0. Attribution to the creators is required: ",
+      "attribution": "\"Icons by MELS, University of Zurich (www.div.uzh.ch)\"",
+      "description2": ". Usage with a primarily commercial intent as well as the creation of derivative works is not permitted."
+    },
+    "gridTitle": "The Icons",
+    "disclaimer": "The copyright of the icons is held by the University of Zurich, Central Informatics, MELS/SIVIC and must be stated when used outside of teaching and research at the University of Zurich.",
+    "color": "Color",
+    "format": "Format",
+    "size": "Size",
+    "download": "Download"
+  },
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019",

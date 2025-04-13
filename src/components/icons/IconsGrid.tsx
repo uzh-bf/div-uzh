@@ -2,7 +2,13 @@ import { Grid } from '@mui/material'
 import useIcons from './collection/useIcons'
 import IconTile from './IconTile'
 
-function IconsGrid({ language }: { language: string }) {
+function IconsGrid({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
   const icons = useIcons()
 
   return (
@@ -17,7 +23,7 @@ function IconsGrid({ language }: { language: string }) {
             lg: 3,
           }}
         >
-          <IconTile icon={icon} language={language} />
+          <IconTile icon={icon} messages={messages} locale={locale} />
         </Grid>
       ))}
     </Grid>

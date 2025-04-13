@@ -1,18 +1,23 @@
 import { Box, Button } from '@mui/material'
 import { push } from '@socialgouv/matomo-next'
 import saveSvgAsPng from 'save-svg-as-png'
+import useTranslations from '../../lib/useTranslations'
 
 function IconDownload({
   iconId,
   name,
   format,
   size,
+  messages,
 }: {
   iconId: string
   name: string
   format: string
   size: number
+  messages: Record<string, any>
 }) {
+  const t = useTranslations({ messages })
+
   return (
     <Box className="flex justify-end">
       <Button
@@ -41,7 +46,7 @@ function IconDownload({
         }}
         style={{ marginLeft: 'auto', marginRight: 0 }}
       >
-        Download
+        {t('icons.download')}
       </Button>
     </Box>
   )

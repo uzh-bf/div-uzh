@@ -17,7 +17,7 @@ function Header({
   const t = useTranslations({ messages })
 
   return (
-    <div className="mb-8 flex flex-col">
+    <div className="mt-14 mb-8 flex flex-col">
       {showBackButton ? (
         <Button
           onClick={() => window.history.back()}

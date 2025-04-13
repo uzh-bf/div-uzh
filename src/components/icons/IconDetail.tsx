@@ -1,40 +1,22 @@
 import { Box, Grid } from '@mui/material'
 import { useState } from 'react'
+import useTranslations from '../../lib/useTranslations'
 import { IconBundleObject } from './collection/useIcons'
 import IconSettings, { iconId } from './IconSettings'
 
 function IconDetail({
   icon,
-  language,
+  messages,
+  locale,
 }: {
   icon: IconBundleObject
-  language: string
+  messages: Record<string, any>
+  locale: string
 }) {
+  const t = useTranslations({ messages })
   const [size, setSize] = useState(256)
   const [format, setFormat] = useState('PNG')
   const [color, setColor] = useState('#000000')
-  let iconName = ''
-  let disclaimer: any
-
-  if (language === 'en') {
-    iconName = icon.nameEN
-    disclaimer = (
-      <div className="mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
-        The copyright of the icons is held by the University of Zurich, Central
-        Informatics, MELS/SIVIC and must be stated when used outside of teaching
-        and research at the University of Zurich.
-      </div>
-    )
-  } else {
-    iconName = icon.name
-    disclaimer = (
-      <div className="-mt-4 mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
-        Das Copyright der Icons liegt bei der Universität Zürich, Zentrale
-        Informatik, MELS/SIVIC und muss bei einer Verwendung ausserhalb der
-        Lehre und Forschung an der Universität Zürich angegeben werden.
-      </div>
-    )
-  }
 
   // white needs a special background
   return (
@@ -60,17 +42,19 @@ function IconDetail({
         }}
       >
         <IconSettings
-          name={iconName}
+          name={locale === 'en' ? icon.nameEN : icon.name}
           color={color}
           setColor={(newColor: string) => setColor(newColor)}
           format={format}
           setFormat={(newFormat: string) => setFormat(newFormat)}
           size={size}
           setSize={(newSize: number) => setSize(newSize)}
-          language={language}
+          messages={messages}
         />
       </Grid>
-      {disclaimer}
+      <div className="-mt-4 mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
+        {t('icons.disclaimer')}
+      </div>
     </Grid>
   )
 }
