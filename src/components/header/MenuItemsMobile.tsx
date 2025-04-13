@@ -3,15 +3,15 @@ import Link from 'next/link'
 import { Dispatch, SetStateAction } from 'react'
 
 function MenuItemsMobile({
-  linkItems,
+  menuItems,
   toggleDrawer,
 }: {
-  linkItems: { text: string; link: string }[]
+  menuItems: { text: string; link: string }[]
   toggleDrawer: Dispatch<SetStateAction<boolean>>
 }) {
   return (
     <>
-      {linkItems.map((item) => (
+      {menuItems.map((item) => (
         <Link
           passHref
           href={item.link}

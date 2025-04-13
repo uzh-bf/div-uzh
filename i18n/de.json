@@ -8,6 +8,30 @@
     "lunchtalks": "Lunchtalks",
     "about": "Über div"
   },
+  "footer": {
+    "partnerTitle": "Die Partner",
+    "projectTitle": "Das Projekt",
+    "structureTitle": "Der Aufbau",
+    "projectDesc": "Das Projekt \"Digitale Visualisierung zur Verbesserung der Hochschullehre\" wurde durch das Institut für Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.",
+    "linkNames": [
+      "Werkzeugkasten",
+      "Icons",
+      "Visualisierungen",
+      "Lunchtalks",
+      "Über div"
+    ],
+    "linkValues": [
+      "/de",
+      "/de/uzh_icons",
+      "/de/visualizations",
+      "/de/lunchtalks",
+      "/de/about"
+    ],
+    "uzhText": "Universität Zürich",
+    "impressumLink": "Impressum und Datenschutzerklärung",
+    "linkURL": "/de/impressum",
+    "contactLink": "Kontakt"
+  },
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"

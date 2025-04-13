@@ -1,74 +1,21 @@
 import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'
+import useMenuItems from '../../lib/useMenuItems'
+import useTranslations from '../../lib/useTranslations'
 import ContactPopup from '../feedback/ContactPopup'
 
-function PageFooter({ language }: { language: string }) {
+function PageFooter({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
   const [contactOpen, setContactOpen] = useState(false)
-
-  let partnerTitle = ''
-  let projectTitle = ''
-  let structureTitle = ''
-  let projectDesc = ''
-  let linkNames: Array<string>
-  linkNames = []
-  let linkValues: Array<string>
-  linkValues = []
-  let uzhText = ''
-  let impressumLink = ''
-  let linkURL = ''
-  let contactLink = ''
+  const menuItems = useMenuItems({ messages })
   const date = new Date()
-
-  if (language === 'en') {
-    partnerTitle = 'The Partners'
-    projectTitle = 'The Project'
-    structureTitle = 'The Structure'
-    projectDesc =
-      'The project "Digital Visualization to Improve University Teaching" was realized by the Department of Finance at the University of Zurich and financially supported by swissuniversities.'
-    linkNames = [
-      'Toolbox',
-      'Icons',
-      'Visualizations',
-      'Lunchtalks',
-      'About div',
-    ]
-    linkValues = [
-      '/en',
-      '/en/uzh_icons',
-      '/en/visualizations',
-      '/en/lunchtalks',
-      '/en/about',
-    ]
-    uzhText = 'University of Zurich'
-    impressumLink = 'Legal Notice and Privacy Policy'
-    linkURL = '/en/impressum'
-    contactLink = 'Contact'
-  } else {
-    partnerTitle = 'Die Partner'
-    projectTitle = 'Das Projekt'
-    structureTitle = 'Der Aufbau'
-    projectDesc =
-      'Das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" wurde durch das Institut für Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.'
-    linkNames = [
-      'Werkzeugkasten',
-      'Icons',
-      'Visualisierungen',
-      'Lunchtalks',
-      'Über div',
-    ]
-    linkValues = [
-      '/de',
-      '/de/uzh_icons',
-      '/de/visualizations',
-      '/de/lunchtalks',
-      '/de/about',
-    ]
-    uzhText = 'Universität Zürich'
-    impressumLink = 'Impressum und Datenschutzerklärung'
-    linkURL = '/de/impressum'
-    contactLink = 'Kontakt'
-  }
 
   return (
     <Box paddingTop="60px" paddingBottom="20px">
@@ -88,7 +35,7 @@ function PageFooter({ language }: { language: string }) {
             }}
           >
             <Typography style={{ marginBottom: 20 }}>
-              <b>{partnerTitle}</b>
+              <b>{t('footer.partnerTitle')}</b>
             </Typography>
             <Grid container spacing={3}>
               <Grid
@@ -145,9 +92,9 @@ function PageFooter({ language }: { language: string }) {
             }}
           >
             <Typography style={{ marginBottom: 20 }}>
-              <b>{projectTitle}</b>
+              <b>{t('footer.projectTitle')}</b>
             </Typography>
-            <Typography>{projectDesc}</Typography>
+            <Typography>{t('footer.projectDesc')}</Typography>
           </Grid>
           <Grid
             size={{
@@ -158,80 +105,43 @@ function PageFooter({ language }: { language: string }) {
             }}
           >
             <Typography style={{ marginBottom: 20 }}>
-              <b>{structureTitle}</b>
+              <b>{t('footer.structureTitle')}</b>
             </Typography>
-            <Link passHref href={linkValues[0]} legacyBehavior>
-              <Typography
-                style={{
-                  color: '#F088A5',
-                  textDecoration: 'none',
-                  cursor: 'pointer',
-                }}
+            {menuItems.map((item) => (
+              <Link
+                key={item.text}
+                passHref
+                href={`/${locale}${item.link}`}
+                legacyBehavior
               >
-                <b>&gt;</b> {linkNames[0]}
-              </Typography>
-            </Link>
-            <Link passHref href={linkValues[1]} legacyBehavior>
-              <Typography
-                style={{
-                  color: '#F088A5',
-                  textDecoration: 'none',
-                  cursor: 'pointer',
-                }}
-              >
-                <b>&gt;</b> {linkNames[1]}
-              </Typography>
-            </Link>
-            <Link passHref href={linkValues[2]} legacyBehavior>
-              <Typography
-                style={{
-                  color: '#F088A5',
-                  textDecoration: 'none',
-                  cursor: 'pointer',
-                }}
-              >
-                <b>&gt;</b> {linkNames[2]}
-              </Typography>
-            </Link>
-            <Link passHref href={linkValues[3]} legacyBehavior>
-              <Typography
-                style={{
-                  color: '#F088A5',
-                  textDecoration: 'none',
-                  cursor: 'pointer',
-                }}
-              >
-                <b>&gt;</b> {linkNames[3]}
-              </Typography>
-            </Link>
-            <Link passHref href={linkValues[4]} legacyBehavior>
-              <Typography
-                style={{
-                  color: '#F088A5',
-                  textDecoration: 'none',
-                  cursor: 'pointer',
-                }}
-              >
-                <b>&gt;</b> {linkNames[4]}
-              </Typography>
-            </Link>
+                <Typography
+                  style={{
+                    color: '#F088A5',
+                    textDecoration: 'none',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <b>&gt;</b> {item.text}
+                </Typography>
+              </Link>
+            ))}
           </Grid>
         </Grid>
       </Box>
       <Divider />
       <Box paddingTop="20px">
         <div style={{ fontSize: '0.7em' }}>
-          © {uzhText} | {date.getFullYear()} |{' '}
+          © {t('footer.uzhText')} | {date.getFullYear()} |{' '}
           <Link
             passHref
-            href={linkURL}
+            href={t('footer.linkURL')}
             style={{
               color: '#F088A5',
               textDecoration: 'none',
               cursor: 'pointer',
             }}
           >
-            {impressumLink}
+            {t('footer.impressumLink')}
           </Link>{' '}
           |{' '}
           <Typography
@@ -244,13 +154,13 @@ function PageFooter({ language }: { language: string }) {
             }}
             onClick={() => setContactOpen(true)}
           >
-            {contactLink}
+            {t('footer.contactLink')}
           </Typography>
         </div>
         <ContactPopup
           open={contactOpen}
           onClose={() => setContactOpen(false)}
-          language={language}
+          language={locale}
         />
       </Box>
     </Box>

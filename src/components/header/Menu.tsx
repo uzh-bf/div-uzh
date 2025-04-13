@@ -1,7 +1,7 @@
 import MenuIcon from '@mui/icons-material/Menu'
 import { Box, Button, Drawer } from '@mui/material'
 import { useState } from 'react'
-import useTranslations from '../../lib/useTranslations'
+import useMenuItems from '../../lib/useMenuItems'
 import LanguageButtons from './LanguageButtons'
 import MenuItemsDesktop from './MenuItemsDesktop'
 import MenuItemsMobile from './MenuItemsMobile'
@@ -16,21 +16,13 @@ function PageMenu({
   locale: string
 }) {
   const [open, setOpen] = useState(false)
-  const t = useTranslations({ messages })
-
-  const linkItems: { text: string; link: string }[] = [
-    { text: t('menu.toolbox'), link: '/' },
-    { text: t('menu.icons'), link: '/uzh_icons' },
-    { text: t('menu.visualizations'), link: '/visualizations' },
-    { text: t('menu.lunchtalks'), link: '/lunchtalks' },
-    { text: t('menu.about'), link: '/about' },
-  ]
+  const menuItems = useMenuItems({ messages })
 
   return (
     <div>
       {/* desktop menu */}
       <div className="hidden lg:flex">
-        <MenuItemsDesktop linkItems={linkItems} locale={locale} />
+        <MenuItemsDesktop menuItems={menuItems} locale={locale} />
         <LanguageButtons link={link} locale={locale} isMobile={false} />
       </div>
 
@@ -40,7 +32,7 @@ function PageMenu({
           <MenuIcon color="primary" />
         </Button>
         <Drawer anchor="right" open={open} onClose={() => setOpen(false)}>
-          <MenuItemsMobile linkItems={linkItems} toggleDrawer={setOpen} />
+          <MenuItemsMobile menuItems={menuItems} toggleDrawer={setOpen} />
           <Box className="float-right" onClick={() => setOpen(false)}>
             <LanguageButtons isMobile link={link} locale={locale} />
           </Box>

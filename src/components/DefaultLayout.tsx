@@ -59,7 +59,7 @@ function DefaultLayout({
             margin="auto"
             width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
           >
-            <PageFooter language={locale} />
+            <PageFooter messages={messages} locale={locale} />
           </Box>
         </Box>
       </Box>

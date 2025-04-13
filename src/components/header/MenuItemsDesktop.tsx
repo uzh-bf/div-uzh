@@ -2,13 +2,13 @@ import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
 
 function MenuItemsDesktop({
-  linkItems,
+  menuItems,
   locale,
 }: {
-  linkItems: { text: string; link: string }[]
+  menuItems: { text: string; link: string }[]
   locale: string
 }) {
-  return linkItems.map((item) => (
+  return menuItems.map((item) => (
     <Link
       passHref
       href={`/${locale}${item.link}`}

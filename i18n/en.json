@@ -8,6 +8,30 @@
     "lunchtalks": "Lunchtalks",
     "about": "About div"
   },
+  "footer": {
+    "partnerTitle": "The Partners",
+    "projectTitle": "The Project",
+    "structureTitle": "The Structure",
+    "projectDesc": "The project \"Digital Visualization to Improve University Teaching\" was realized by the Department of Finance at the University of Zurich and financially supported by swissuniversities.",
+    "linkNames": [
+      "Toolbox",
+      "Icons",
+      "Visualizations",
+      "Lunchtalks",
+      "About div"
+    ],
+    "linkValues": [
+      "/en",
+      "/en/uzh_icons",
+      "/en/visualizations",
+      "/en/lunchtalks",
+      "/en/about"
+    ],
+    "uzhText": "University of Zurich",
+    "impressumLink": "Legal Notice and Privacy Policy",
+    "linkURL": "/en/impressum",
+    "contactLink": "Contact"
+  },
   "lunchtalks": {
     "title": "Lunchtalks",
     "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019"
