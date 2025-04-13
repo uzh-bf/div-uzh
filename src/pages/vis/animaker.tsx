@@ -1,49 +1,47 @@
 import Head from 'next/head'
-import { useState } from 'react'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import Header from '../../components/header/ContentHeader'
+import useTranslations from '../../lib/useTranslations'
 import { getStaticPropsLocale } from '../../lib/util'
 
-function Animaker({ language }: { language: string }) {
-  const [contactOpen, setContactOpen] = useState(false)
-  const title =
-    language === 'en'
-      ? 'Animated video with Animaker'
-      : 'Animiertes Video mit Animaker'
-  const subtitle =
-    language === 'en'
-      ? 'Animations for use in teaching and research'
-      : 'Animationen für den Einsatz in der Lehre und Forschung'
-  const descTitle = language === 'en' ? 'Description' : 'Beschreibung'
-  const descContent =
-    language === 'en'
-      ? 'In cooperation with the lecturers, the Teaching Center animated different learning contents. The interactive form of presentation serves the multimodal acquisition of the content.'
-      : 'In Zusammenarbeit mit den Dozierenden, animierte das Teaching Center unterschiedliche Lerninhalte. Die interaktive Darstellungsform dient der multimodalen Aneignung der Inhalte.'
-  const contentTitle = language === 'en' ? 'Screenshots' : 'Screenshots'
+function Animaker({
+  messages,
+  locale,
+}: {
+  messages: Record<string, any>
+  locale: string
+}) {
+  const t = useTranslations({ messages })
 
   return (
     <>
       <Head>
-        <title>{title}</title>
+        <title>{t('visualizations.animaker.pageTitle')}</title>
         <meta charSet="utf-8" />
-        <meta name="description" content={subtitle} />
+        <meta
+          name="description"
+          content={t('visualizations.animaker.pageSubtitle')}
+        />
       </Head>
       <DefaultLayout
         background="#FFFFFF"
-        tag={title}
-        tagEN={title}
-        language={language}
+        title={t('visualizations.animaker.pageTitle')}
+        messages={messages}
+        locale={locale}
       >
         <Header
           showBackButton
-          title={title}
-          subtitle={subtitle}
-          language={language}
+          title={t('visualizations.animaker.pageTitle')}
+          subtitle={t('visualizations.animaker.pageSubtitle')}
+          messages={messages}
         />
-        <TextBlock title={descTitle} content={descContent} />
         <TextBlock
-          title={contentTitle}
+          title={t('description')}
+          content={t('visualizations.animaker.description')}
+        />
+        <TextBlock
+          title={t('visualizations.animaker.screenshots')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div>
