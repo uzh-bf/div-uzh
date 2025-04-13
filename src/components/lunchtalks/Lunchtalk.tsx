@@ -8,11 +8,11 @@ import LunchtalkDescription from './LunchtalkDescription'
 function Lunchtalk({
   source,
   talk,
-  language,
+  messages,
 }: {
   source: MDXRemoteSerializeResult
   talk: Blogpost
-  language: string
+  messages: Record<string, any>
 }) {
   const color = pickColor('Lunchtalks')
 
@@ -25,7 +25,7 @@ function Lunchtalk({
           talk={talk}
           source={source}
           color={color}
-          language={language}
+          messages={messages}
         />
       }
     />

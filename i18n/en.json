@@ -1,6 +1,7 @@
 {
   "title": "Digital Visualization",
   "subtitle": "Tools and media for teaching",
+  "back": "Back",
   "menu": {
     "toolbox": "Toolbox",
     "icons": "Icons",
@@ -13,20 +14,6 @@
     "projectTitle": "The Project",
     "structureTitle": "The Structure",
     "projectDesc": "The project \"Digital Visualization to Improve University Teaching\" was realized by the Department of Finance at the University of Zurich and financially supported by swissuniversities.",
-    "linkNames": [
-      "Toolbox",
-      "Icons",
-      "Visualizations",
-      "Lunchtalks",
-      "About div"
-    ],
-    "linkValues": [
-      "/en",
-      "/en/uzh_icons",
-      "/en/visualizations",
-      "/en/lunchtalks",
-      "/en/about"
-    ],
     "uzhText": "University of Zurich",
     "impressumLink": "Legal Notice and Privacy Policy",
     "linkURL": "/en/impressum",
@@ -34,7 +21,11 @@
   },
   "lunchtalks": {
     "title": "Lunchtalks",
-    "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019"
+    "subtitle": "Recordings of the lunchtalks on the topic of digital visualization in October 2019",
+    "linkToVideo": "Link to the Video"
+  },
+  "about": {
+    "title": "About div"
   },
   "error": {
     "title": "Page not found",
@@ -43,6 +34,9 @@
   "contact": {
     "title": "Contact",
     "message": "Do you know a useful tool, have questions about the project or problems with the website?\n\nSend us a message and we'll get back to you.",
-    "fillInForm": "Please click here to fill out the form."
+    "fillInForm": "Please click here to fill out the form.",
+    "questionOrSuggestion": "Questions or suggestions?",
+    "contactUs": "Contact us",
+    "here": "here"
   }
 }

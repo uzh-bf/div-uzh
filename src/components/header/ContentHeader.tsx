@@ -1,18 +1,21 @@
 import { Button, Typography } from '@mui/material'
 import pickColor from '../../lib/colorPicker'
+import useTranslations from '../../lib/useTranslations'
 
 function Header({
   title,
   subtitle,
-  language,
+  messages,
   showBackButton = false,
 }: {
   title: string
   subtitle: string
-  language: string
+  messages: Record<string, any>
   showBackButton?: boolean
 }) {
   const color = pickColor(title)
+  const t = useTranslations({ messages })
+
   return (
     <div className="mb-8 flex flex-col">
       {showBackButton ? (
@@ -21,7 +24,7 @@ function Header({
           sx={{ textTransform: 'none' }}
           className="mb-0 flex cursor-pointer flex-row gap-1.5 self-end text-xl text-black md:-mb-8"
         >
-          <b>&lt;</b> {language === 'en' ? 'Back' : 'Zurück'}
+          <b>&lt;</b> {t('back')}
         </Button>
       ) : null}
       <div className="grid grid-cols-1 items-end gap-6 md:grid-cols-12">

@@ -9,12 +9,10 @@ import { getStaticPropsFolders } from '../lib/util'
 
 function Lunchtalks({
   blogposts = [],
-  language,
   messages,
   locale,
 }: {
   blogposts?: { source: MDXRemoteSerializeResult; blogpost: BlogpostType }[]
-  language: string
   messages: Record<string, any>
   locale: string
 }) {
@@ -41,14 +39,14 @@ function Lunchtalks({
         <Header
           title={t('lunchtalks.title')}
           subtitle={t('lunchtalks.subtitle')}
-          language={language}
+          messages={messages}
         />
         {orderedBlogposts.map((post) => (
           <Lunchtalk
             key={`lunchtalk-${post.blogpost.slug}`}
             source={post.source}
             talk={post.blogpost}
-            language={language}
+            messages={messages}
           />
         ))}
       </DefaultLayout>

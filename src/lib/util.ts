@@ -144,17 +144,6 @@ export function getStaticProps(
   }
 }
 
-export function getStaticPaths(dir_name: string) {
-  return async () => {
-    const paths = fs
-      .readdirSync(path.join(process.cwd(), `content/${dir_name}/`))
-      .filter((p) => /\.mdx?$/.test(p))
-      .map((p) => p.replace(/\.mdx?$/, '').split('.'))
-      .map(([slug, lang]) => ({ params: { slug, lang } }))
-    return { paths, fallback: false }
-  }
-}
-
 // return type for folder props querying
 type StaticPropsFolder = {
   blogposts?: { source: MDXRemoteSerializeResult; blogpost: Blogpost }[]
@@ -315,6 +304,17 @@ export function getStaticPropsLocale() {
     return {
       props: { messages, locale: params?.locale ?? DEFAULT_LANG },
     }
+  }
+}
+
+export function getStaticPaths(dir_name: string) {
+  return async () => {
+    const paths = fs
+      .readdirSync(path.join(process.cwd(), `content/${dir_name}/`))
+      .filter((p) => /\.mdx?$/.test(p))
+      .map((p) => p.replace(/\.mdx?$/, '').split('.'))
+      .map(([slug, locale]) => ({ params: { slug, locale } }))
+    return { paths, fallback: false }
   }
 }
 

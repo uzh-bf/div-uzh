@@ -1,6 +1,7 @@
 {
   "title": "Digitale Visualisierung",
   "subtitle": "Werkzeuge und Medien für die Lehre",
+  "back": "Zurück",
   "menu": {
     "toolbox": "Werkzeugkasten",
     "icons": "Icons",
@@ -13,20 +14,6 @@
     "projectTitle": "Das Projekt",
     "structureTitle": "Der Aufbau",
     "projectDesc": "Das Projekt \"Digitale Visualisierung zur Verbesserung der Hochschullehre\" wurde durch das Institut für Finance der Universität Zürich realisiert und von swissuniversities finanziell gefördert.",
-    "linkNames": [
-      "Werkzeugkasten",
-      "Icons",
-      "Visualisierungen",
-      "Lunchtalks",
-      "Über div"
-    ],
-    "linkValues": [
-      "/de",
-      "/de/uzh_icons",
-      "/de/visualizations",
-      "/de/lunchtalks",
-      "/de/about"
-    ],
     "uzhText": "Universität Zürich",
     "impressumLink": "Impressum und Datenschutzerklärung",
     "linkURL": "/de/impressum",
@@ -34,7 +21,11 @@
   },
   "lunchtalks": {
     "title": "Lunchtalks",
-    "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019"
+    "subtitle": "Aufzeichnungen der Lunchtalks zum Thema Digitale Visualisierung im Oktober 2019",
+    "linkToVideo": "Link zum Video"
+  },
+  "about": {
+    "title": "Über div"
   },
   "error": {
     "title": "Seite nicht gefunden",
@@ -43,6 +34,9 @@
   "contact": {
     "title": "Kontakt",
     "message": "Kennst du ein nützliches Tool, hast du Fragen zum Projekt oder Probleme mit der Website?\n\nSchreib uns eine Nachricht und wir melden uns bei dir.",
-    "fillInForm": "Bitte hier klicken, um das Formular auszufüllen."
+    "fillInForm": "Bitte hier klicken, um das Formular auszufüllen.",
+    "questionOrSuggestion": "Fragen oder Anregungen?",
+    "contactUs": "Kontaktiere uns",
+    "here": "hier"
   }
 }
