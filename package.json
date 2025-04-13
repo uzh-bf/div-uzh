@@ -22,6 +22,7 @@
     "@mui/icons-material": "^7.0.2",
     "@mui/material": "^7.0.2",
     "@socialgouv/matomo-next": "^1.9.2",
+    "@uidotdev/usehooks": "^2.4.1",
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
     "hyphenated-de": "^1.2.0",

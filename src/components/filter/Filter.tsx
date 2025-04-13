@@ -1,4 +1,5 @@
-import { useReducer, useState } from 'react'
+import { useLocalStorage } from '@uidotdev/usehooks'
+import { useEffect, useReducer, useState } from 'react'
 import {
   MediaFilter,
   MediaFilterCategory,
@@ -37,29 +38,22 @@ function Filter({
   language: string
 }) {
   const [expandFilter, setExpandFilter] = useState(true)
+  const [filters, setFilters] = useLocalStorage<FilterState>(
+    'selected-filters',
+    {
+      mediaFilter: [],
+      mediaTerm: '',
+      toolsFilter: [],
+      toolsTerm: '',
+      selectedTab: 'media', // media and tool tab are available
+    }
+  )
+  const [state, dispatch] = useReducer(reducer, filters)
 
-  // TODO: replace this status management with useLocalStorage from useHooks as soon as switch to React 18 has been successful
-  let initialState: FilterState = {
-    mediaFilter: [],
-    mediaTerm: '',
-    toolsFilter: [],
-    toolsTerm: '',
-    selectedTab: 'media', // media and tool tab are available
-  }
-
-  if (
-    typeof window !== 'undefined' &&
-    localStorage.getItem('SelectedFilters') !== null
-  ) {
-    const temp = localStorage.getItem('SelectedFilters')
-    initialState = temp !== null ? JSON.parse(temp) : initialState
-  }
-
-  const [state, dispatch] = useReducer(reducer, initialState)
-
-  if (typeof window !== 'undefined') {
-    localStorage.setItem('SelectedFilters', JSON.stringify(state))
-  }
+  // if the reducer state changes, update the information stored in local storage
+  useEffect(() => {
+    setFilters(state)
+  }, [setFilters, state])
 
   const nothingFoundText =
     language === 'en'
