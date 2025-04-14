@@ -28,6 +28,7 @@
     "hyphenated-de": "^1.2.0",
     "js-search": "^2.0.1",
     "next": "^15.3.0",
+    "next-export-i18n": "^2.4.3",
     "next-mdx-remote": "^5.0.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",

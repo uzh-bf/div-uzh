@@ -1,10 +1,10 @@
+import { useTranslation } from 'next-export-i18n'
 import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import Head from 'next/head'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
 import Lunchtalk from '../components/lunchtalks/Lunchtalk'
 import { Blogpost as BlogpostType } from '../lib/types'
-import useTranslations from '../lib/useTranslations'
 import { getStaticPropsFolders } from '../lib/util'
 
 function Lunchtalks({
@@ -16,7 +16,10 @@ function Lunchtalks({
   messages: Record<string, any>
   locale: string
 }) {
-  const t = useTranslations({ messages })
+  // const t = useTranslations({ messages })
+
+  const { t } = useTranslation()
+
   const orderedBlogposts = blogposts.sort((a, b) => {
     const orderA = a.blogpost.order || 0
     const orderB = b.blogpost.order || 0
