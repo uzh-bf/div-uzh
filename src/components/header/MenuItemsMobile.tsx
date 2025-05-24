@@ -5,16 +5,18 @@ import { Dispatch, SetStateAction } from 'react'
 function MenuItemsMobile({
   menuItems,
   toggleDrawer,
+  locale,
 }: {
   menuItems: { text: string; link: string }[]
   toggleDrawer: Dispatch<SetStateAction<boolean>>
+  locale: string
 }) {
   return (
     <>
       {menuItems.map((item) => (
         <Link
           passHref
-          href={item.link}
+          href={`/${locale}${item.link}`}
           key={`mobile-item-${item.link}`}
           legacyBehavior
         >

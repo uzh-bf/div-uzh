@@ -23,7 +23,7 @@ function PageMenu({
       {/* desktop menu */}
       <div className="hidden lg:flex">
         <MenuItemsDesktop menuItems={menuItems} locale={locale} />
-        <LanguageButtons link={link} locale={locale} isMobile={false} />
+        <LanguageButtons isMobile={false} link={link} locale={locale} />
       </div>
 
       {/* mobile menu */}
@@ -32,7 +32,11 @@ function PageMenu({
           <MenuIcon color="primary" />
         </Button>
         <Drawer anchor="right" open={open} onClose={() => setOpen(false)}>
-          <MenuItemsMobile menuItems={menuItems} toggleDrawer={setOpen} />
+          <MenuItemsMobile
+            menuItems={menuItems}
+            locale={locale}
+            toggleDrawer={setOpen}
+          />
           <Box className="float-right" onClick={() => setOpen(false)}>
             <LanguageButtons isMobile link={link} locale={locale} />
           </Box>
