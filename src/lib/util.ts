@@ -45,14 +45,15 @@ export function getStaticProps(
   return async ({ params }: { params: Record<string, string> }) => {
     const locale = params.locale || DEFAULT_LANG
 
-    // load the content of i18n/de.json or i18n/en.json depending on the locale
-    const i18nPath = path.join(
-      process.cwd(),
-      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
-    )
-    const messages = fs.existsSync(i18nPath)
-      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
-      : {}
+    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    let messages = {}
+    try {
+      // dynamic import for the translation file
+      const translationModule = await import(`../../i18n/${locale}.ts`)
+      messages = translationModule.default
+    } catch (error) {
+      console.error(`Error loading translation file for ${locale}:`, error)
+    }
 
     // get relevant markdown files with content
     const mdxPath = path.join(
@@ -184,14 +185,16 @@ export function getStaticPropsFolders(
   props: StaticPropsFolder
 }> {
   return async ({ params }: { params?: Record<string, string> }) => {
-    // load the content of i18n/de.json or i18n/en.json depending on the locale
-    const i18nPath = path.join(
-      process.cwd(),
-      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
-    )
-    const messages = fs.existsSync(i18nPath)
-      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
-      : {}
+    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    const locale = params?.locale ?? DEFAULT_LANG
+    let messages = {}
+    try {
+      // dynamic import for the translation file
+      const translationModule = await import(`../../i18n/${locale}.ts`)
+      messages = translationModule.default
+    } catch (error) {
+      console.error(`Error loading translation file for ${locale}:`, error)
+    }
 
     // initialize the props object
     const folderProps: StaticPropsFolder = {
@@ -292,14 +295,16 @@ export function getStaticPropsFolders(
 
 export function getStaticPropsLocale() {
   return async ({ params }: { params?: Record<string, string> } = {}) => {
-    // load the content of i18n/de.json or i18n/en.json depending on the locale
-    const i18nPath = path.join(
-      process.cwd(),
-      `i18n/${params?.locale ?? DEFAULT_LANG}.json`
-    )
-    const messages = fs.existsSync(i18nPath)
-      ? JSON.parse(fs.readFileSync(i18nPath, 'utf8'))
-      : {}
+    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    const locale = params?.locale ?? DEFAULT_LANG
+    let messages = {}
+    try {
+      // dynamic import for the translation file
+      const translationModule = await import(`../../i18n/${locale}.ts`)
+      messages = translationModule.default
+    } catch (error) {
+      console.error(`Error loading translation file for ${locale}:`, error)
+    }
 
     return {
       props: { messages, locale: params?.locale ?? DEFAULT_LANG },

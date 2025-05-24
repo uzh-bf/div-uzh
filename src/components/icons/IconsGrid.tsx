@@ -9,13 +9,13 @@ function IconsGrid({
   messages: Record<string, any>
   locale: string
 }) {
-  const icons = useIcons()
+  const icons = useIcons({ messages })
 
   return (
     <Grid container>
       {icons.map((icon) => (
         <Grid
-          key={icon.name}
+          key={icon.id}
           size={{
             xs: 12,
             sm: 6,

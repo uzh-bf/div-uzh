@@ -1,3 +1,4 @@
+import useTranslations from '../../../lib/useTranslations'
 import {
   ArtificialIntelligenceIcon,
   BankIcon,
@@ -58,227 +59,194 @@ import {
 } from './iconCollection'
 
 export interface IconBundleObject {
+  id: string
   name: string
-  nameEN: string
   icon: (color?: string, id?: string) => React.ReactNode
 }
 
-function createIconSupplier(
-  name: string,
-  nameEN: string,
+function useIconSupplier(
+  id: string,
+  messages: Record<string, any>,
   supplier: (color?: string, id?: string) => React.ReactNode
 ): IconBundleObject {
-  return { name, nameEN, icon: supplier }
+  const t = useTranslations({ messages })
+  return { id, name: t(`icons.single.${id}`), icon: supplier }
 }
 
-function compare(a: IconBundleObject, b: IconBundleObject) {
-  const iconA = a.name.toUpperCase()
-  const iconB = b.name.toUpperCase()
-
-  if (iconA > iconB) {
-    return 1
-  }
-  if (iconA < iconB) {
-    return -1
-  }
-  return 0
-}
-
-function useIcons() {
+function useIcons({ messages }: { messages: any }): IconBundleObject[] {
+  const t = useTranslations({ messages })
   const icons = [
-    createIconSupplier('Bücher', 'Books', (color, id) => (
+    useIconSupplier('books', messages, (color, id) => (
       <BuecherIcon fill={color} id={id} />
     )),
-    createIconSupplier('Einzelarbeit', 'Individual Work', (color, id) => (
+    useIconSupplier('individualWork', messages, (color, id) => (
       <EinzelarbeitIcon fill={color} id={id} />
     )),
-    createIconSupplier('Gruppenarbeit', 'Group Work', (color, id) => (
+    useIconSupplier('groupWork', messages, (color, id) => (
       <GruppenarbeitIcon fill={color} id={id} />
     )),
-    createIconSupplier('Professoren', 'Professors', (color, id) => (
+    useIconSupplier('professors', messages, (color, id) => (
       <ProfessorenIcon fill={color} id={id} />
     )),
-    createIconSupplier("Professoren'", "Professors'", (color, id) => (
+    useIconSupplier('professors2', messages, (color, id) => (
       <Professoren2Icon fill={color} id={id} />
     )),
-    createIconSupplier('Studierende', 'Students', (color, id) => (
+    useIconSupplier('students', messages, (color, id) => (
       <StudierendeIcon fill={color} id={id} />
     )),
-    createIconSupplier('Forschung', 'Research', (color, id) => (
+    useIconSupplier('research', messages, (color, id) => (
       <ForschungIcon fill={color} id={id} />
     )),
-    createIconSupplier('Mitarbeitende', 'Employees', (color, id) => (
+    useIconSupplier('employees', messages, (color, id) => (
       <MitarbeitendeIcon fill={color} id={id} />
     )),
-    createIconSupplier('Stift', 'Pencil', (color, id) => (
+    useIconSupplier('pencil', messages, (color, id) => (
       <StiftIcon fill={color} id={id} />
     )),
-    createIconSupplier('Studium', 'Studies', (color, id) => (
+    useIconSupplier('studies', messages, (color, id) => (
       <StudiumIcon fill={color} id={id} />
     )),
-    createIconSupplier('Hauptgebäude', 'Main Building', (color, id) => (
+    useIconSupplier('mainBuilding', messages, (color, id) => (
       <HauptgebaeudeIcon fill={color} id={id} />
     )),
-    createIconSupplier('Computer', 'Computer', (color, id) => (
+    useIconSupplier('computer', messages, (color, id) => (
       <ComputerIcon fill={color} id={id} />
     )),
-    createIconSupplier('Bank', 'Bank', (color, id) => (
+    useIconSupplier('bank', messages, (color, id) => (
       <BankIcon fill={color} id={id} />
     )),
-    createIconSupplier('Definition', 'Definition', (color, id) => (
+    useIconSupplier('definition', messages, (color, id) => (
       <DefinitionIcon fill={color} id={id} />
     )),
-    createIconSupplier('Digitalisierung', 'Digitization', (color, id) => (
+    useIconSupplier('digitization', messages, (color, id) => (
       <DigitalisierungIcon fill={color} id={id} />
     )),
-    createIconSupplier('Geld', 'Money', (color, id) => (
+    useIconSupplier('money', messages, (color, id) => (
       <GeldIcon fill={color} id={id} />
     )),
-    createIconSupplier('Innovation', 'Innovation', (color, id) => (
+    useIconSupplier('innovation', messages, (color, id) => (
       <InnovationIcon fill={color} id={id} />
     )),
-    createIconSupplier('Laptop', 'Laptop', (color, id) => (
+    useIconSupplier('laptop', messages, (color, id) => (
       <LaptopIcon fill={color} id={id} />
     )),
-    createIconSupplier('Lernziele', 'Learning objectives', (color, id) => (
+    useIconSupplier('learningObjectives', messages, (color, id) => (
       <LernzieleIcon fill={color} id={id} />
     )),
-    createIconSupplier('Prozess', 'Process', (color, id) => (
+    useIconSupplier('process', messages, (color, id) => (
       <ProzessIcon fill={color} id={id} />
     )),
-    createIconSupplier('Smartphone', 'Smartphone', (color, id) => (
+    useIconSupplier('smartphone', messages, (color, id) => (
       <SmartphoneIcon fill={color} id={id} />
     )),
-    createIconSupplier('Stadt', 'Town', (color, id) => (
+    useIconSupplier('town', messages, (color, id) => (
       <StadtIcon fill={color} id={id} />
     )),
-    createIconSupplier('Tablet', 'Tablet', (color, id) => (
+    useIconSupplier('tablet', messages, (color, id) => (
       <TabletIcon fill={color} id={id} />
     )),
-    createIconSupplier('Unternehmen', 'Company', (color, id) => (
+    useIconSupplier('company', messages, (color, id) => (
       <UnternehmenIcon fill={color} id={id} />
     )),
-    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+    useIconSupplier('lecture', messages, (color, id) => (
       <VorlesungIcon fill={color} id={id} />
     )),
-    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+    useIconSupplier('lecture2', messages, (color, id) => (
       <Vorlesung2Icon fill={color} id={id} />
     )),
-    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+    useIconSupplier('lecture3', messages, (color, id) => (
       <Vorlesung3Icon fill={color} id={id} />
     )),
-    createIconSupplier('Vorlesung', 'Lecture', (color, id) => (
+    useIconSupplier('lecture4', messages, (color, id) => (
       <Vorlesung4Icon fill={color} id={id} />
     )),
-    createIconSupplier('Baum', 'Tree', (color, id) => (
+    useIconSupplier('tree', messages, (color, id) => (
       <BaumIcon fill={color} id={id} />
     )),
-    createIconSupplier('Berg', 'Mountain', (color, id) => (
+    useIconSupplier('mountain', messages, (color, id) => (
       <BergIcon fill={color} id={id} />
     )),
-    createIconSupplier('Datenanalyse', 'Data Analysis', (color, id) => (
+    useIconSupplier('dataAnalysis', messages, (color, id) => (
       <DatenanalyseIcon fill={color} id={id} />
     )),
-    createIconSupplier(
-      'Evaluation: Umfrage',
-      'Evaluation: Survey',
-      (color, id) => <EvaluationUmfrageIcon fill={color} id={id} />
-    ),
-    createIconSupplier('Experiment', 'Experiment', (color, id) => (
+    useIconSupplier('evaluationSurvey', messages, (color, id) => (
+      <EvaluationUmfrageIcon fill={color} id={id} />
+    )),
+    useIconSupplier('experiment', messages, (color, id) => (
       <ExperimentIcon fill={color} id={id} />
     )),
-    createIconSupplier('Feuer', 'Fire', (color, id) => (
+    useIconSupplier('fire', messages, (color, id) => (
       <FeuerIcon fill={color} id={id} />
     )),
-    createIconSupplier('Fluss', 'River', (color, id) => (
+    useIconSupplier('river', messages, (color, id) => (
       <FlussIcon fill={color} id={id} />
     )),
-    createIconSupplier('Gehirn', 'Brain', (color, id) => (
+    useIconSupplier('brain', messages, (color, id) => (
       <GehirnIcon fill={color} id={id} />
     )),
-    createIconSupplier('Netzwerk', 'Network', (color, id) => (
+    useIconSupplier('network', messages, (color, id) => (
       <NetzwerkIcon fill={color} id={id} />
     )),
-    createIconSupplier('Rechtssetzung', 'Legislation', (color, id) => (
+    useIconSupplier('legislation', messages, (color, id) => (
       <RechtssetzungIcon fill={color} id={id} />
     )),
-    createIconSupplier('Wasser', 'Water', (color, id) => (
+    useIconSupplier('water', messages, (color, id) => (
       <WasserIcon fill={color} id={id} />
     )),
-    createIconSupplier('Wifi-Symbol', 'Wifi Symbol', (color, id) => (
+    useIconSupplier('wifiSymbol', messages, (color, id) => (
       <WifiIcon fill={color} id={id} />
     )),
-    createIconSupplier(
-      'Künstliche Intelligenz',
-      'Artificial Intelligence',
-      (color, id) => <ArtificialIntelligenceIcon fill={color} id={id} />
-    ),
-    createIconSupplier('Cloud', 'Cloud', (color, id) => (
+    useIconSupplier('artificialIntelligence', messages, (color, id) => (
+      <ArtificialIntelligenceIcon fill={color} id={id} />
+    )),
+    useIconSupplier('cloud', messages, (color, id) => (
       <CloudIcon fill={color} id={id} />
     )),
-    createIconSupplier('FAQ', 'FAQ', (color, id) => (
+    useIconSupplier('faq', messages, (color, id) => (
       <FAQIcon fill={color} id={id} />
     )),
-    createIconSupplier('Finance', 'Finance', (color, id) => (
+    useIconSupplier('finance', messages, (color, id) => (
       <FinanceIcon fill={color} id={id} />
     )),
-    createIconSupplier('Forum', 'Forum', (color, id) => (
+    useIconSupplier('forum', messages, (color, id) => (
       <ForumIcon fill={color} id={id} />
     )),
-    createIconSupplier(
-      'Game-Based Learning',
-      'Game-Based Learning',
-      (color, id) => <GameBasedLearningIcon fill={color} id={id} />
-    ),
-    createIconSupplier('Gamification', 'Gamification', (color, id) => (
+    useIconSupplier('gameBasedLearning', messages, (color, id) => (
+      <GameBasedLearningIcon fill={color} id={id} />
+    )),
+    useIconSupplier('gamification', messages, (color, id) => (
       <GamificationIcon fill={color} id={id} />
     )),
-    createIconSupplier(
-      'Prüfungsform Präsenz',
-      'Examination Mode Presence',
-      (color, id) => <PruefungsformPraesenzIcon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Prüfungsform Remote',
-      'Examination Mode Remote',
-      (color, id) => <PruefungsformRemoteIcon fill={color} id={id} />
-    ),
-    createIconSupplier('Sustainability', 'Sustainability', (color, id) => (
+    useIconSupplier('examinationModePresence', messages, (color, id) => (
+      <PruefungsformPraesenzIcon fill={color} id={id} />
+    )),
+    useIconSupplier('examinationModeRemote', messages, (color, id) => (
+      <PruefungsformRemoteIcon fill={color} id={id} />
+    )),
+    useIconSupplier('sustainability', messages, (color, id) => (
       <SustainabilityIcon fill={color} id={id} />
     )),
-    createIconSupplier(
-      'Unterrichtsform Hybrid',
-      'Hybrid Teaching',
-      (color, id) => <UnterrichtsformHybridIcon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Unterrichtsform Hybrid',
-      'Hybrid Teaching',
-      (color, id) => <UnterrichtsformHybrid2Icon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Unterrichtsform Präsenz',
-      'Presence Teaching',
-      (color, id) => <UnterrichtsformPraesenzIcon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Unterrichtsform Präsenz',
-      'Presence Teaching',
-      (color, id) => <UnterrichtsformPraesenz2Icon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Unterrichtsform Remote',
-      'Remote Teaching',
-      (color, id) => <UnterrichtsformRemoteIcon fill={color} id={id} />
-    ),
-    createIconSupplier(
-      'Unterrichtsform Remote',
-      'Remote Teaching',
-      (color, id) => <UnterrichtsformRemote2Icon fill={color} id={id} />
-    ),
+    useIconSupplier('hybridTeaching', messages, (color, id) => (
+      <UnterrichtsformHybridIcon fill={color} id={id} />
+    )),
+    useIconSupplier('hybridTeaching2', messages, (color, id) => (
+      <UnterrichtsformHybrid2Icon fill={color} id={id} />
+    )),
+    useIconSupplier('presenceTeaching', messages, (color, id) => (
+      <UnterrichtsformPraesenzIcon fill={color} id={id} />
+    )),
+    useIconSupplier('presenceTeaching2', messages, (color, id) => (
+      <UnterrichtsformPraesenz2Icon fill={color} id={id} />
+    )),
+    useIconSupplier('remoteTeaching', messages, (color, id) => (
+      <UnterrichtsformRemoteIcon fill={color} id={id} />
+    )),
+    useIconSupplier('remoteTeaching2', messages, (color, id) => (
+      <UnterrichtsformRemote2Icon fill={color} id={id} />
+    )),
   ]
 
-  return icons.sort(compare)
+  return icons.sort((a, b) => (a.id > b.id ? 1 : -1))
 }
 
 export default useIcons
