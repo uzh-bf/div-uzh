@@ -31,7 +31,7 @@ function ContentBlock({
           <div className="p-4 md:p-8">
             <Typography variant="h2">{title}</Typography>
             {content && (
-              <p className="prose md:prose-lg mt-4 mb-1">{content}</p>
+              <p className="prose md:prose-lg mb-1 mt-4">{content}</p>
             )}
             <Typography variant="subtitle1">
               <a
