@@ -42,7 +42,7 @@ function IconDetail({
         }}
       >
         <IconSettings
-          name={locale === 'en' ? icon.nameEN : icon.name}
+          name={icon.name}
           color={color}
           setColor={(newColor: string) => setColor(newColor)}
           format={format}

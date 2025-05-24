@@ -22,7 +22,7 @@ function IconDialog({
   return (
     <Dialog onClose={onClose} open={open} PaperProps={{ square: true }}>
       <CustomDialogHeader onClose={onClose}>
-        {t('icons.icon')}: {locale === 'en' ? icon.nameEN : icon.name}
+        {`${t('icons.icon')}: ${icon.name}`}
       </CustomDialogHeader>
       <DialogContent sx={{ padding: 0 }}>
         <IconDetail icon={icon} messages={messages} locale={locale} />
