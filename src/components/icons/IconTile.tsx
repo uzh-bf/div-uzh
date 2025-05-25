@@ -22,7 +22,7 @@ function IconTile({
         onClick={() => setOpen(true)}
       >
         <Box className="absolute bottom-0 left-0 right-0 top-0">
-          {icon.icon()}
+          {icon.icon(icon.id)}
         </Box>
       </Button>
       <IconDialog
