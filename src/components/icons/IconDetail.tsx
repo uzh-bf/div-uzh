@@ -30,7 +30,7 @@ function IconDetail({
         }}
       >
         <Box color={color === '#FFFFFF' ? '#A9A9A9' : undefined}>
-          {icon.icon(color, iconId)}
+          {icon.icon(iconId, color)}
         </Box>
       </Grid>
       <Grid
