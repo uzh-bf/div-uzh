@@ -1,4 +1,3 @@
-import dynamic from 'next/dynamic'
 import { useMemo } from 'react'
 import useTranslations from '../../lib/useTranslations'
 
@@ -36,11 +35,8 @@ iconContext.keys().forEach((key) => {
   // extract the filename without extension
   const iconName = key.replace(/^\.\//, '').replace(/\.tsx$/, '')
 
-  // create a dynamic component for this icon
-  iconComponents[iconName] = dynamic(
-    () => import(`./collection/${iconName}`).then((mod) => mod.default),
-    { loading: () => null }
-  ) as IconComponent
+  // get the corresponding component
+  iconComponents[iconName] = iconContext(key).default as IconComponent
 })
 
 function useIcons({
