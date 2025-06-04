@@ -1,8 +1,8 @@
 import { Box, Grid } from '@mui/material'
 import { useState } from 'react'
 import useTranslations from '../../lib/useTranslations'
-import { IconBundleObject } from './collection/useIcons'
 import IconSettings, { iconId } from './IconSettings'
+import { IconBundleObject } from './useIcons'
 
 function IconDetail({
   icon,

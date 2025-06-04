@@ -1,8 +1,8 @@
 import { Dialog, DialogContent } from '@mui/material'
 import useTranslations from '../../lib/useTranslations'
 import CustomDialogHeader from '../feedback/CustomDialogHeader'
-import { IconBundleObject } from './collection/useIcons'
 import IconDetail from './IconDetail'
+import { IconBundleObject } from './useIcons'
 
 function IconDialog({
   open,

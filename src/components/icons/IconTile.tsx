@@ -1,7 +1,7 @@
 import { Box, Button } from '@mui/material'
 import { useState } from 'react'
-import { IconBundleObject } from './collection/useIcons'
 import IconDialog from './IconDialog'
+import { IconBundleObject } from './useIcons'
 
 function IconTile({
   icon,

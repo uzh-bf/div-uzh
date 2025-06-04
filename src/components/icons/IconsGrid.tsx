@@ -1,6 +1,6 @@
 import { Grid } from '@mui/material'
-import useIcons from './collection/useIcons'
 import IconTile from './IconTile'
+import useIcons from './useIcons'
 
 function IconsGrid({
   messages,
