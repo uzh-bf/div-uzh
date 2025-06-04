@@ -53,7 +53,11 @@ function IconDetail({
         />
       </Grid>
       <div className="-mt-4 mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
-        {t('icons.disclaimer')}
+        <div>
+          {t('icons.license.description1')}
+          <span className="font-bold">{t('icons.license.attribution')}</span>
+          {t('icons.license.description2')}
+        </div>
       </div>
     </Grid>
   )

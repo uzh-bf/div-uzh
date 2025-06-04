@@ -64,7 +64,7 @@ const DETranslations = {
     about: {
       title: 'About the Icons',
       description1:
-        'Die Icons wur­den von Petra Dollinger, MELS/SIVIC für das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" gestaltet.',
+        'Die Icons wurden von Petra Dollinger, MELS/SIVIC für das Projekt "Digitale Visualisierung zur Verbesserung der Hochschullehre" gestaltet.',
       description2:
         'Alle Icons können im SVG- und PNG-Format in diversen Farben heruntergeladen werden.',
     },
@@ -74,11 +74,9 @@ const DETranslations = {
         'Die Icons sind unter CC BY-NC-ND 4.0 lizenziert. Die Nennung der Urheberschaft ist erforderlich: ',
       attribution: '"Icons by MELS, University of Zurich (www.div.uzh.ch)"',
       description2:
-        '. Die Nutzung mit vorwiegend kommerzieller Absicht und die Erstellung von Derivaten sind nicht erlaubt.',
+        '. Die Nutzung mit vorwiegend kommerzieller Absicht und die Erstellung von Derivaten sind nicht erlaubt. Durch den Download eines Icons stimmen Sie den Lizenzbedingungen zu.',
     },
     gridTitle: 'Die Icons',
-    disclaimer:
-      'Das Copyright der Icons liegt bei der Universität Zürich, Zentrale Informatik, MELS/SIVIC und muss bei einer Verwendung ausserhalb der Lehre und Forschung an der Universität Zürich angegeben werden.',
     color: 'Farbe',
     format: 'Format',
     size: 'Grösse',

@@ -74,11 +74,9 @@ const ENTranslations = {
         'The icons are licensed under CC BY-NC-ND 4.0. Attribution to the creators is required: ',
       attribution: '"Icons by MELS, University of Zurich (www.div.uzh.ch)"',
       description2:
-        '. Usage with a primarily commercial intent as well as the creation of derivative works is not permitted.',
+        '. Usage with a primarily commercial intent as well as the creation of derivative works is not permitted. By downloading any icon, you agree to the license terms.',
     },
     gridTitle: 'The Icons',
-    disclaimer:
-      'The copyright of the icons is held by the University of Zurich, Central Informatics, MELS/SIVIC and must be stated when used outside of teaching and research at the University of Zurich.',
     color: 'Color',
     format: 'Format',
     size: 'Size',
