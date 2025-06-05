@@ -1,9 +1,42 @@
 import Head from 'next/head'
+import { useState } from 'react'
+import ImageZoom from '../../components/content/ImageZoom'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import Header from '../../components/header/ContentHeader'
 import useTranslations from '../../lib/useTranslations'
 import { getStaticPropsLocale } from '../../lib/util'
+
+const IMAGES = [
+  {
+    src: '/assets/visualizations_animaker_1.png',
+    alt: 'Animaker visualization example 1',
+  },
+  {
+    src: '/assets/visualizations_animaker_2.png',
+    alt: 'Animaker visualization example 2',
+  },
+  {
+    src: '/assets/visualizations_animaker_3.png',
+    alt: 'Animaker visualization example 3',
+  },
+  {
+    src: '/assets/visualizations_animaker_4.png',
+    alt: 'Animaker visualization example 4',
+  },
+  {
+    src: '/assets/visualizations_animaker_5.png',
+    alt: 'Animaker visualization example 5',
+  },
+  {
+    src: '/assets/visualizations_animaker_6.png',
+    alt: 'Animaker visualization example 6',
+  },
+  {
+    src: '/assets/visualizations_animaker_7.png',
+    alt: 'Animaker visualization example 7',
+  },
+]
 
 function Animaker({
   messages,
@@ -13,6 +46,10 @@ function Animaker({
   locale: string
 }) {
   const t = useTranslations({ messages })
+  const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
+    index: -1,
+    open: false,
+  })
 
   return (
     <>
@@ -29,6 +66,7 @@ function Animaker({
         title={t('visualizations.animaker.pageTitle')}
         messages={messages}
         locale={locale}
+        onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
@@ -44,50 +82,28 @@ function Animaker({
           title={t('visualizations.animaker.screenshots')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_1.png"
-                  alt="Animaker visualization example 1"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_2.png"
-                  alt="Animaker visualization example 2"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_3.png"
-                  alt="Animaker visualization example 3"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_6.png"
-                  alt="Animaker visualization example 6"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_5.png"
-                  alt="Animaker visualization example 5"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_4.png"
-                  alt="Animaker visualization example 4"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_animaker_7.png"
-                  alt="Animaker visualization example 7"
-                />
-              </div>
+              {IMAGES.map((image, index) => (
+                <div key={index}>
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    className="cursor-pointer"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      setModalOpen({ index, open: true })
+                    }}
+                  />
+                </div>
+              ))}
             </div>
           }
+        />
+        <ImageZoom
+          open={modalOpen.open}
+          onClose={() => setModalOpen({ index: -1, open: false })}
+          screenshot={IMAGES[modalOpen.index]?.src ?? ''}
+          alt={IMAGES[modalOpen.index]?.alt ?? ''}
+          width="60%"
         />
       </DefaultLayout>
     </>

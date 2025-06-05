@@ -10,12 +10,14 @@ function DefaultLayout({
   title,
   messages,
   locale,
+  onClick,
 }: {
   children: React.ReactNode
   background: string
   title: string
   messages: Record<string, any>
   locale: string
+  onClick?: () => void
 }) {
   const [link, setLink] = useState('/')
 
@@ -32,7 +34,12 @@ function DefaultLayout({
 
   return (
     <NoSsr>
-      <Box flexDirection="column" display="flex" height="100%">
+      <Box
+        flexDirection="column"
+        display="flex"
+        height="100%"
+        onClick={onClick}
+      >
         <Box
           margin="auto"
           width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}

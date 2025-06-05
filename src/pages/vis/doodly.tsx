@@ -1,9 +1,22 @@
 import Head from 'next/head'
+import { useState } from 'react'
+import ImageZoom from '../../components/content/ImageZoom'
 import TextBlock from '../../components/content/TextBlock'
 import DefaultLayout from '../../components/DefaultLayout'
 import Header from '../../components/header/ContentHeader'
 import useTranslations from '../../lib/useTranslations'
 import { getStaticPropsLocale } from '../../lib/util'
+
+const SCREENSHOTS = [
+  {
+    src: '/assets/visualizations_doodly_1.png',
+    alt: 'Screenshot of Doodly animation showing Corporate Finance concepts',
+  },
+  {
+    src: '/assets/visualizations_doodly_2.png',
+    alt: 'Second screenshot of Doodly animation illustrating Corporate Finance principles',
+  },
+]
 
 function Doodly({
   messages,
@@ -13,6 +26,10 @@ function Doodly({
   locale: string
 }) {
   const t = useTranslations({ messages })
+  const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
+    index: -1,
+    open: false,
+  })
 
   return (
     <>
@@ -29,6 +46,7 @@ function Doodly({
         title={t('visualizations.doodly.pageTitle')}
         messages={messages}
         locale={locale}
+        onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
@@ -67,20 +85,28 @@ function Doodly({
           title={t('visualizations.doodly.screenshots')}
           content={
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div>
-                <img
-                  src="/assets/visualizations_doodly_1.png"
-                  alt="Screenshot of Doodly animation showing Corporate Finance concepts"
-                />
-              </div>
-              <div>
-                <img
-                  src="/assets/visualizations_doodly_2.png"
-                  alt="Second screenshot of Doodly animation illustrating Corporate Finance principles"
-                />
-              </div>
+              {SCREENSHOTS.map((image, index) => (
+                <div key={index}>
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    className="cursor-pointer"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      setModalOpen({ index, open: true })
+                    }}
+                  />
+                </div>
+              ))}
             </div>
           }
+        />
+        <ImageZoom
+          open={modalOpen.open}
+          onClose={() => setModalOpen({ index: -1, open: false })}
+          screenshot={SCREENSHOTS[modalOpen.index]?.src ?? ''}
+          alt={SCREENSHOTS[modalOpen.index]?.alt ?? ''}
+          width="60%"
         />
       </DefaultLayout>
     </>
