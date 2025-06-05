@@ -1,8 +1,8 @@
-function useTranslations({
-  messages,
-}: {
-  messages: Record<string, any>
-}): (key: string) => string {
+import { useTranslationContext } from './TranslationContext'
+
+function useTranslations(): (key: string) => string {
+  const { messages } = useTranslationContext()
+
   return (key: string) => {
     const objectKeys = key.split('.')
     let value = messages

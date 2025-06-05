@@ -5,16 +5,14 @@ import useTranslations from '../../lib/useTranslations'
 function Header({
   title,
   subtitle,
-  messages,
   showBackButton = false,
 }: {
   title: string
   subtitle: string
-  messages: Record<string, any>
   showBackButton?: boolean
 }) {
   const color = pickColor(title)
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <div className="mb-8 mt-14 flex flex-col">

@@ -8,12 +8,10 @@ function LunchtalkContent({
   talk,
   source,
   color,
-  messages,
 }: {
   talk: Blogpost
   source: MDXRemoteSerializeResult
   color: string
-  messages: Record<string, any>
 }) {
   const theme = useTheme()
 
@@ -48,11 +46,7 @@ function LunchtalkContent({
           <MDXRemote {...source} />
         </div>
         <div className="md:self-end">
-          <LunchtalkVideoLink
-            link={talk.link}
-            color={color}
-            messages={messages}
-          />
+          <LunchtalkVideoLink link={talk.link} color={color} />
         </div>
       </Grid>
     </Grid>

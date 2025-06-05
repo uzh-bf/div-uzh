@@ -1,5 +1,6 @@
 import { Box, NoSsr } from '@mui/material'
 import React, { useEffect, useState } from 'react'
+import { useTranslationContext } from '../lib/TranslationContext'
 import ButtonBar from './footer/ButtonBar'
 import PageFooter from './footer/PageFooter'
 import PageHeader from './header/PageHeader'
@@ -8,18 +9,15 @@ function DefaultLayout({
   children,
   background,
   title,
-  messages,
-  locale,
   onClick,
 }: {
   children: React.ReactNode
   background: string
   title: string
-  messages: Record<string, any>
-  locale: string
   onClick?: () => void
 }) {
   const [link, setLink] = useState('/')
+  const { locale } = useTranslationContext()
 
   useEffect(() => {
     const regex = new RegExp(`/${locale}`, 'g')
@@ -44,12 +42,7 @@ function DefaultLayout({
           margin="auto"
           width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
         >
-          <PageHeader
-            tag={title}
-            link={link}
-            messages={messages}
-            locale={locale}
-          />
+          <PageHeader tag={title} link={link} />
         </Box>
         <Box style={{ background }} flexGrow="1" marginTop="60px">
           <Box
@@ -66,11 +59,11 @@ function DefaultLayout({
             margin="auto"
             width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}
           >
-            <PageFooter messages={messages} locale={locale} />
+            <PageFooter />
           </Box>
         </Box>
       </Box>
-      <ButtonBar messages={messages} />
+      <ButtonBar />
     </NoSsr>
   )
 }

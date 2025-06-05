@@ -8,11 +8,9 @@ import LunchtalkDescription from './LunchtalkDescription'
 function Lunchtalk({
   source,
   talk,
-  messages,
 }: {
   source: MDXRemoteSerializeResult
   talk: Blogpost
-  messages: Record<string, any>
 }) {
   const color = pickColor('Lunchtalks')
 
@@ -20,14 +18,7 @@ function Lunchtalk({
     <ContentRow
       key={talk.title}
       description={<LunchtalkDescription talk={talk} />}
-      content={
-        <LunchtalkContent
-          talk={talk}
-          source={source}
-          color={color}
-          messages={messages}
-        />
-      }
+      content={<LunchtalkContent talk={talk} source={source} color={color} />}
     />
   )
 }

@@ -15,7 +15,6 @@ function IconSettings({
   setFormat,
   size,
   setSize,
-  messages,
 }: {
   name: string
   color: string
@@ -24,9 +23,8 @@ function IconSettings({
   setFormat: (newFormat: string) => void
   size: number
   setSize: (newSize: number) => void
-  messages: Record<string, any>
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <Grid container spacing={1}>
@@ -109,13 +107,7 @@ function IconSettings({
         </TextField>
       </Grid>
       <Grid size={12}>
-        <IconDownload
-          iconId={iconId}
-          name={name}
-          format={format}
-          size={size}
-          messages={messages}
-        />
+        <IconDownload iconId={iconId} name={name} format={format} size={size} />
       </Grid>
     </Grid>
   )

@@ -8,16 +8,12 @@ function IconDialog({
   open,
   onClose,
   icon,
-  messages,
-  locale,
 }: {
   open: boolean
   onClose: () => void
   icon: IconBundleObject
-  messages: Record<string, any>
-  locale: string
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <Dialog onClose={onClose} open={open} PaperProps={{ square: true }}>
@@ -25,7 +21,7 @@ function IconDialog({
         {`${t('icons.icon')}: ${icon.name}`}
       </CustomDialogHeader>
       <DialogContent sx={{ padding: 0 }}>
-        <IconDetail icon={icon} messages={messages} locale={locale} />
+        <IconDetail icon={icon} />
       </DialogContent>
     </Dialog>
   )

@@ -8,14 +8,12 @@ function Tabs({
   expand,
   dispatch,
   selectedTab,
-  messages,
   children,
 }: {
   tabs: Record<string, React.ReactNode>
   expand: () => void
   dispatch: React.Dispatch<FilterAction>
   selectedTab: string
-  messages: Record<string, any>
   children?: React.ReactNode
 }) {
   const handleTabClick =
@@ -41,7 +39,6 @@ function Tabs({
             name={tabName}
             isSelected={tabName === selectedTab}
             onClick={handleTabClick(tabName)}
-            messages={messages}
           />
         ))}
       </Box>

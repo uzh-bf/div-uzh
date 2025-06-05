@@ -20,8 +20,6 @@ function Home({
   toolfilters,
   mediapages,
   toolpages,
-  messages,
-  locale,
 }: {
   mediafiltercategories?: {
     source: MDXRemoteSerializeResult
@@ -38,10 +36,8 @@ function Home({
   toolfilters?: { source: MDXRemoteSerializeResult; toolfilter: ToolFilter }[]
   mediapages?: { source: MDXRemoteSerializeResult; mediapage: MediaPage }[]
   toolpages?: { source: MDXRemoteSerializeResult; toolpage: ToolPage }[]
-  messages: Record<string, any>
-  locale: string
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <div>
@@ -55,12 +51,7 @@ function Home({
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <DefaultLayout
-        background="transparent"
-        title={t('toolbox.title')}
-        messages={messages}
-        locale={locale}
-      >
+      <DefaultLayout background="transparent" title={t('toolbox.title')}>
         <Filter
           mediaFilterCategories={
             mediafiltercategories?.map(
@@ -76,8 +67,6 @@ function Home({
           toolFilters={toolfilters?.map((filter) => filter.toolfilter) || []}
           mediaPages={mediapages?.map((page) => page.mediapage) || []}
           toolPages={toolpages?.map((page) => page.toolpage) || []}
-          messages={messages}
-          locale={locale}
         />
       </DefaultLayout>
     </div>

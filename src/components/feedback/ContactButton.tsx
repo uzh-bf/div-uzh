@@ -3,7 +3,7 @@ import { Button } from '@mui/material'
 import { useState } from 'react'
 import ContactPopup from './ContactPopup'
 
-function ContactButton({ messages }: { messages: Record<string, any> }) {
+function ContactButton() {
   const [modalOpen, setModalOpen] = useState(false)
 
   return (
@@ -17,11 +17,7 @@ function ContactButton({ messages }: { messages: Record<string, any> }) {
       >
         <FeedbackOutlinedIcon />
       </Button>
-      <ContactPopup
-        open={modalOpen}
-        onClose={() => setModalOpen(false)}
-        messages={messages}
-      />
+      <ContactPopup open={modalOpen} onClose={() => setModalOpen(false)} />
     </>
   )
 }

@@ -1,7 +1,7 @@
 import useTranslations from './useTranslations'
 
-function useMenuItems({ messages }: { messages: Record<string, any> }) {
-  const t = useTranslations({ messages })
+function useMenuItems() {
+  const t = useTranslations()
 
   return [
     { text: t('menu.toolbox'), link: '/' },

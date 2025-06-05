@@ -5,15 +5,9 @@ import useTranslations from '../../lib/useTranslations'
 import ContactPopup from '../feedback/ContactPopup'
 import ContentRow from './ContentRow'
 
-function ContactHint({
-  color,
-  messages,
-}: {
-  color: string
-  messages: Record<string, any>
-}) {
+function ContactHint({ color }: { color: string }) {
   const theme = useTheme()
-  const t = useTranslations({ messages })
+  const t = useTranslations()
   const [contactOpen, setContactOpen] = useState(false)
 
   return (
@@ -42,11 +36,7 @@ function ContactHint({
           </div>
         }
       />
-      <ContactPopup
-        open={contactOpen}
-        onClose={() => setContactOpen(false)}
-        messages={messages}
-      />
+      <ContactPopup open={contactOpen} onClose={() => setContactOpen(false)} />
     </>
   )
 }

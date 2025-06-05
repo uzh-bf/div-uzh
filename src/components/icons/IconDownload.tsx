@@ -8,15 +8,13 @@ function IconDownload({
   name,
   format,
   size,
-  messages,
 }: {
   iconId: string
   name: string
   format: string
   size: number
-  messages: Record<string, any>
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <Box className="flex justify-end">

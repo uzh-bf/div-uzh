@@ -2,16 +2,8 @@ import { Typography } from '@mui/material'
 import { push } from '@socialgouv/matomo-next'
 import useTranslations from '../../lib/useTranslations'
 
-function LunchtalkVideoLink({
-  link,
-  color,
-  messages,
-}: {
-  link: string
-  color: string
-  messages: Record<string, any>
-}) {
-  const t = useTranslations({ messages })
+function LunchtalkVideoLink({ link, color }: { link: string; color: string }) {
+  const t = useTranslations()
 
   return (
     <Typography variant="subtitle1">

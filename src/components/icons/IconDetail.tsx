@@ -4,16 +4,8 @@ import useTranslations from '../../lib/useTranslations'
 import IconSettings, { iconId } from './IconSettings'
 import { IconBundleObject } from './useIcons'
 
-function IconDetail({
-  icon,
-  messages,
-  locale,
-}: {
-  icon: IconBundleObject
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function IconDetail({ icon }: { icon: IconBundleObject }) {
+  const t = useTranslations()
   const [size, setSize] = useState(256)
   const [format, setFormat] = useState('PNG')
   const [color, setColor] = useState('#000000')
@@ -49,7 +41,6 @@ function IconDetail({
           setFormat={(newFormat: string) => setFormat(newFormat)}
           size={size}
           setSize={(newSize: number) => setSize(newSize)}
-          messages={messages}
         />
       </Grid>
       <div className="-mt-4 mb-4 w-full rounded-md bg-yellow-200 p-3 font-serif text-sm">

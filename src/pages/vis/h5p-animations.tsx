@@ -5,14 +5,8 @@ import Header from '../../components/header/ContentHeader'
 import useTranslations from '../../lib/useTranslations'
 import { getStaticPropsLocale } from '../../lib/util'
 
-function H5PAnimations({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function H5PAnimations() {
+  const t = useTranslations()
 
   return (
     <>
@@ -27,14 +21,11 @@ function H5PAnimations({
       <DefaultLayout
         background="#FFFFFF"
         title={t('visualizations.h5p.pageTitle')}
-        messages={messages}
-        locale={locale}
       >
         <Header
           showBackButton
           title={t('visualizations.h5p.pageTitle')}
           subtitle={t('visualizations.h5p.pageSubtitle')}
-          messages={messages}
         />
         <TextBlock
           title={t('description')}

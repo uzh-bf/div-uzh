@@ -6,14 +6,12 @@ function TabHead({
   name,
   isSelected,
   onClick,
-  messages,
 }: {
   name: string
   isSelected: boolean
   onClick: (event: React.MouseEvent | React.KeyboardEvent) => void
-  messages: Record<string, any>
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <Box

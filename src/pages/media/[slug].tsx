@@ -12,15 +12,11 @@ import * as Util from '../../lib/util'
 function MediaPage({
   source,
   mediapage,
-  messages,
-  locale,
 }: {
   source: MDXRemoteSerializeResult
   mediapage: MediaPageType
-  messages: Record<string, any>
-  locale: string
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <>
@@ -32,22 +28,14 @@ function MediaPage({
         <meta name="description" content={mediapage.subtitle} />
       </Head>
 
-      <DefaultLayout
-        background="#FFFFFF"
-        title={t('media.title')}
-        messages={messages}
-        locale={locale}
-      >
+      <DefaultLayout background="#FFFFFF" title={t('media.title')}>
         <Header
           showBackButton
           title={mediapage.title}
           subtitle={mediapage.subtitle}
-          messages={messages}
         />
         <ContentRow
-          description={
-            <KeyDataMedia mediapage={mediapage} messages={messages} />
-          }
+          description={<KeyDataMedia mediapage={mediapage} />}
           content={
             <Content
               source={source}
@@ -57,7 +45,6 @@ function MediaPage({
                 image: mediapage.image,
                 link: mediapage.link,
               }}
-              messages={messages}
             />
           }
         />
