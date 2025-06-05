@@ -11,14 +11,12 @@ import ContentCustomLink from './ContentCustomLink'
 function Content({
   source,
   content,
-  messages,
 }: {
   source: MDXRemoteSerializeResult
   content: { title: string; subtitle: string; image: string; link: string }
-  messages: Record<string, any>
 }) {
   const theme = useTheme()
-  const t = useTranslations({ messages })
+  const t = useTranslations()
   const [imageModalOpen, setImageModalOpen] = useState(false)
 
   return (
@@ -43,11 +41,7 @@ function Content({
       </div>
       <br />
       <div className="md:self-end">
-        <Share
-          name={content.title}
-          summary={content.subtitle}
-          messages={messages}
-        />
+        <Share name={content.title} summary={content.subtitle} />
       </div>
       <Box
         marginTop="40px"

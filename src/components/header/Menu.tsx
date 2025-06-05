@@ -6,24 +6,16 @@ import LanguageButtons from './LanguageButtons'
 import MenuItemsDesktop from './MenuItemsDesktop'
 import MenuItemsMobile from './MenuItemsMobile'
 
-function PageMenu({
-  link,
-  messages,
-  locale,
-}: {
-  link: string
-  messages: Record<string, any>
-  locale: string
-}) {
+function PageMenu({ link }: { link: string }) {
   const [open, setOpen] = useState(false)
-  const menuItems = useMenuItems({ messages })
+  const menuItems = useMenuItems()
 
   return (
     <div>
       {/* desktop menu */}
       <div className="hidden lg:flex">
-        <MenuItemsDesktop menuItems={menuItems} locale={locale} />
-        <LanguageButtons isMobile={false} link={link} locale={locale} />
+        <MenuItemsDesktop menuItems={menuItems} />
+        <LanguageButtons isMobile={false} link={link} />
       </div>
 
       {/* mobile menu */}
@@ -32,13 +24,9 @@ function PageMenu({
           <MenuIcon color="primary" />
         </Button>
         <Drawer anchor="right" open={open} onClose={() => setOpen(false)}>
-          <MenuItemsMobile
-            menuItems={menuItems}
-            locale={locale}
-            toggleDrawer={setOpen}
-          />
+          <MenuItemsMobile menuItems={menuItems} toggleDrawer={setOpen} />
           <Box className="float-right" onClick={() => setOpen(false)}>
-            <LanguageButtons isMobile link={link} locale={locale} />
+            <LanguageButtons isMobile link={link} />
           </Box>
         </Drawer>
       </div>

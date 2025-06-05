@@ -6,13 +6,11 @@ import CustomDialogHeader from './CustomDialogHeader'
 function ContactPopup({
   open,
   onClose,
-  messages,
 }: {
   open: boolean
   onClose: () => void
-  messages: Record<string, any>
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   useEffect(() => {
     const s: any = document.createElement('script')

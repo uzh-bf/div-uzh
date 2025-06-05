@@ -50,14 +50,8 @@ const IMAGES = [
   },
 ]
 
-function DrawnIcons({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function DrawnIcons() {
+  const t = useTranslations()
   const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
     index: -1,
     open: false,
@@ -76,15 +70,12 @@ function DrawnIcons({
       <DefaultLayout
         background="#FFFFFF"
         title={t('visualizations.drawnIcons.pageTitle')}
-        messages={messages}
-        locale={locale}
         onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
           title={t('visualizations.drawnIcons.pageTitle')}
           subtitle={t('visualizations.drawnIcons.pageSubtitle')}
-          messages={messages}
         />
         <TextBlock
           title={t('description')}

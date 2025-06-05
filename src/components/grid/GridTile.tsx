@@ -1,6 +1,7 @@
 import { Box, CardActionArea, Chip, Grow, Typography } from '@mui/material'
 import Link from 'next/link'
 import pickColor from '../../lib/colorPicker'
+import { useTranslationContext } from '../../lib/TranslationContext'
 import {
   MediaFilter,
   MediaFilterCategory,
@@ -15,14 +16,13 @@ function GridTile({
   pathFolder,
   filterContent,
   filterCategories,
-  locale,
 }: {
   page: MediaPage | ToolPage
   pathFolder: string
   filterContent: MediaFilter[] | ToolFilter[]
   filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
-  locale: string
 }) {
+  const { locale } = useTranslationContext()
   const mainCategory = filterCategories.filter(
     (categories) => categories.mainfilter === true
   )

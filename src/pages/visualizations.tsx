@@ -3,17 +3,13 @@ import ContentBlock from '../components/content/ContentBlock'
 import ContentRow from '../components/content/ContentRow'
 import DefaultLayout from '../components/DefaultLayout'
 import Header from '../components/header/ContentHeader'
+import { useTranslationContext } from '../lib/TranslationContext'
 import useTranslations from '../lib/useTranslations'
 import { getStaticPropsLocale } from '../lib/util'
 
-function Visualizations({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function Visualizations() {
+  const t = useTranslations()
+  const { locale } = useTranslationContext()
 
   return (
     <>
@@ -22,16 +18,10 @@ function Visualizations({
         <meta charSet="utf-8" />
         <meta name="description" content={t('visualizations.subtitle')} />
       </Head>
-      <DefaultLayout
-        background="#fff"
-        title={t('visualizations.title')}
-        messages={messages}
-        locale={locale}
-      >
+      <DefaultLayout background="#fff" title={t('visualizations.title')}>
         <Header
           title={t('visualizations.title')}
           subtitle={t('visualizations.subtitle')}
-          messages={messages}
         />
         <div className="-mt-3">
           {[

@@ -12,15 +12,11 @@ import * as Util from '../../lib/util'
 function ToolPage({
   source,
   toolpage,
-  messages,
-  locale,
 }: {
   source: MDXRemoteSerializeResult
   toolpage: ToolPageType
-  messages: Record<string, any>
-  locale: string
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
 
   return (
     <>
@@ -31,20 +27,14 @@ function ToolPage({
         <meta charSet="utf-8" />
         <meta name="description" content={toolpage.subtitle} />
       </Head>
-      <DefaultLayout
-        background="white"
-        title={t('tools.title')}
-        messages={messages}
-        locale={locale}
-      >
+      <DefaultLayout background="white" title={t('tools.title')}>
         <Header
           showBackButton
           title={toolpage.title}
           subtitle={toolpage.subtitle}
-          messages={messages}
         />
         <ContentRow
-          description={<KeyDataTool toolpage={toolpage} messages={messages} />}
+          description={<KeyDataTool toolpage={toolpage} />}
           content={
             <Content
               source={source}
@@ -54,7 +44,6 @@ function ToolPage({
                 image: toolpage.image,
                 link: toolpage.link,
               }}
-              messages={messages}
             />
           }
         />

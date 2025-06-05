@@ -3,6 +3,7 @@ import matter from 'gray-matter'
 import { MDXRemoteSerializeResult } from 'next-mdx-remote'
 import { serialize } from 'next-mdx-remote/serialize'
 import path from 'path'
+import { DEFAULT_LANG } from './TranslationContext'
 import {
   Blogpost,
   MediaFilter,
@@ -13,8 +14,6 @@ import {
   ToolFilterCategory,
   ToolPage,
 } from './types'
-
-export const DEFAULT_LANG = 'de'
 
 // function to get the static props for a single file
 export function getStaticProps(
@@ -45,7 +44,7 @@ export function getStaticProps(
   return async ({ params }: { params: Record<string, string> }) => {
     const locale = params.locale || DEFAULT_LANG
 
-    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    // load the content from the translation files
     let messages = {}
     try {
       // dynamic import for the translation file
@@ -185,7 +184,7 @@ export function getStaticPropsFolders(
   props: StaticPropsFolder
 }> {
   return async ({ params }: { params?: Record<string, string> }) => {
-    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    // load the content from the translation files
     const locale = params?.locale ?? DEFAULT_LANG
     let messages = {}
     try {
@@ -295,7 +294,7 @@ export function getStaticPropsFolders(
 
 export function getStaticPropsLocale() {
   return async ({ params }: { params?: Record<string, string> } = {}) => {
-    // load the content of i18n/de.ts or i18n/en.ts depending on the locale
+    // load the content from the translation files
     const locale = params?.locale ?? DEFAULT_LANG
     let messages = {}
     try {

@@ -23,7 +23,6 @@ function FilterTab({
   setFilter,
   searchTerm,
   setSearchTerm,
-  messages,
 }: {
   filterCategories: (MediaFilterCategory | ToolFilterCategory)[]
   filterContent: (MediaFilter | ToolFilter)[]
@@ -31,9 +30,8 @@ function FilterTab({
   setFilter: (newFilters: SingleFilter[]) => void
   searchTerm: string
   setSearchTerm: (term: string) => void
-  messages: Record<string, any>
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
   const [expandFilter, setExpandFilter] = useState(true)
   const orderedFilterCategories = sortBy(
     filterCategories,

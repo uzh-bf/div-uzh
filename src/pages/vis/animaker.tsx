@@ -38,14 +38,8 @@ const IMAGES = [
   },
 ]
 
-function Animaker({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function Animaker() {
+  const t = useTranslations()
   const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
     index: -1,
     open: false,
@@ -64,15 +58,12 @@ function Animaker({
       <DefaultLayout
         background="#FFFFFF"
         title={t('visualizations.animaker.pageTitle')}
-        messages={messages}
-        locale={locale}
         onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
           title={t('visualizations.animaker.pageTitle')}
           subtitle={t('visualizations.animaker.pageSubtitle')}
-          messages={messages}
         />
         <TextBlock
           title={t('description')}

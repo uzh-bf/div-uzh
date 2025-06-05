@@ -13,16 +13,8 @@ import { SimpleSite } from '../../lib/types'
 import useTranslations from '../../lib/useTranslations'
 import * as Util from '../../lib/util'
 
-function Simplesite({
-  simplesite,
-  messages,
-  locale,
-}: {
-  simplesite: SimpleSite
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function Simplesite({ simplesite }: { simplesite: SimpleSite }) {
+  const t = useTranslations()
 
   const {
     title,
@@ -75,7 +67,7 @@ function Simplesite({
   }
 
   if (showContactHint === 'true') {
-    textComponents.push(<ContactHint color={color} messages={messages} />)
+    textComponents.push(<ContactHint color={color} />)
   }
 
   return (
@@ -85,16 +77,10 @@ function Simplesite({
         <meta charSet="utf-8" />
         <meta name="description" content={subtitle} />
       </Head>
-      <DefaultLayout
-        background="#FFFFFF"
-        title={t('about.title')}
-        messages={messages}
-        locale={locale}
-      >
+      <DefaultLayout background="#FFFFFF" title={t('about.title')}>
         <Header
           title={title}
           subtitle={subtitle}
-          messages={messages}
           showBackButton={showBackButton === 'true'}
         />
         {textComponents}

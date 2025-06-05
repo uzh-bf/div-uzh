@@ -18,14 +18,8 @@ const SCREENSHOTS = [
   },
 ]
 
-function Doodly({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function Doodly() {
+  const t = useTranslations()
   const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
     index: -1,
     open: false,
@@ -44,15 +38,12 @@ function Doodly({
       <DefaultLayout
         background="#FFFFFF"
         title={t('visualizations.doodly.pageTitle')}
-        messages={messages}
-        locale={locale}
         onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
           title={t('visualizations.doodly.pageTitle')}
           subtitle={t('visualizations.doodly.pageSubtitle')}
-          messages={messages}
         />
         <TextBlock
           title={t('description')}

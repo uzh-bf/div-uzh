@@ -1,13 +1,14 @@
 import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
+import { useTranslationContext } from '../../lib/TranslationContext'
 
 function MenuItemsDesktop({
   menuItems,
-  locale,
 }: {
   menuItems: { text: string; link: string }[]
-  locale: string
 }) {
+  const { locale } = useTranslationContext()
+
   return menuItems.map((item) => (
     <Link
       passHref

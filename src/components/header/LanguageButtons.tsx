@@ -1,15 +1,16 @@
 import { Box, MenuItem, Typography } from '@mui/material'
 import Link from 'next/link'
+import { useTranslationContext } from '../../lib/TranslationContext'
 
 function LanguageButtons({
   link,
-  locale,
   isMobile,
 }: {
   link: string
-  locale: string
   isMobile: boolean
 }) {
+  const { locale } = useTranslationContext()
+
   if (!isMobile) {
     return (
       <>

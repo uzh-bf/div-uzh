@@ -5,14 +5,8 @@ import IconsView from '../components/icons/IconsView'
 import useTranslations from '../lib/useTranslations'
 import { getStaticPropsLocale } from '../lib/util'
 
-function UZHIcons({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function UZHIcons() {
+  const t = useTranslations()
 
   return (
     <>
@@ -21,18 +15,9 @@ function UZHIcons({
         <meta charSet="utf-8" />
         <meta name="description" content={t('icons.subtitle')} />
       </Head>
-      <DefaultLayout
-        background="#fff"
-        title={t('icons.title')}
-        messages={messages}
-        locale={locale}
-      >
-        <Header
-          title={t('icons.title')}
-          subtitle={t('icons.subtitle')}
-          messages={messages}
-        />
-        <IconsView messages={messages} locale={locale} />
+      <DefaultLayout background="#fff" title={t('icons.title')}>
+        <Header title={t('icons.title')} subtitle={t('icons.subtitle')} />
+        <IconsView />
       </DefaultLayout>
     </>
   )

@@ -3,18 +3,8 @@ import Link from 'next/link'
 import useTranslations from '../../lib/useTranslations'
 import PageMenu from './Menu'
 
-function Header({
-  tag,
-  link,
-  messages,
-  locale,
-}: {
-  tag: string
-  link: string
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function Header({ tag, link }: { tag: string; link: string }) {
+  const t = useTranslations()
 
   return (
     <>
@@ -27,7 +17,7 @@ function Header({
             color="primary"
           />
           <Box flexGrow={1} />
-          <PageMenu link={link} messages={messages} locale={locale} />
+          <PageMenu link={link} />
         </Box>
         <Box display="flex">
           <Link href="/" passHref legacyBehavior>

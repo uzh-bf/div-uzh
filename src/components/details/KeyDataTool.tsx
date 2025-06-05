@@ -2,14 +2,8 @@ import { ToolPage } from '../../lib/types'
 import useTranslations from '../../lib/useTranslations'
 import DetailItem from '../content/DetailItem'
 
-function KeyDataTool({
-  toolpage,
-  messages,
-}: {
-  toolpage: ToolPage
-  messages: Record<string, any>
-}) {
-  const t = useTranslations({ messages })
+function KeyDataTool({ toolpage }: { toolpage: ToolPage }) {
+  const t = useTranslations()
 
   return (
     <>

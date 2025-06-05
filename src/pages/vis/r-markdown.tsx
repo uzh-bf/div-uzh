@@ -38,14 +38,8 @@ const IMAGES = [
   },
 ]
 
-function RMarkdown({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function RMarkdown() {
+  const t = useTranslations()
   const [modalOpen, setModalOpen] = useState<{ index: number; open: boolean }>({
     index: -1,
     open: false,
@@ -64,15 +58,12 @@ function RMarkdown({
       <DefaultLayout
         background="#FFFFFF"
         title={t('visualizations.rMarkdown.pageTitle')}
-        messages={messages}
-        locale={locale}
         onClick={() => setModalOpen({ index: -1, open: false })}
       >
         <Header
           showBackButton
           title={t('visualizations.rMarkdown.pageTitle')}
           subtitle={t('visualizations.rMarkdown.pageSubtitle')}
-          messages={messages}
         />
         <TextBlock
           title={t('description')}

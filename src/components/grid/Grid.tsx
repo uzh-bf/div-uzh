@@ -21,7 +21,6 @@ function TileGrid({
   searchTerm,
   message,
   pathFolder,
-  locale,
 }: {
   pathFolder: 'media' | 'tools'
   selectedFilters: SingleFilter[]
@@ -30,7 +29,6 @@ function TileGrid({
   filterCategories: MediaFilterCategory[] | ToolFilterCategory[]
   searchTerm: string
   message: string
-  locale: string
 }) {
   const result = React.useMemo(() => {
     let filteredData = searchByFilter({ selectedFilters, pagesData })
@@ -61,7 +59,6 @@ function TileGrid({
               pathFolder={pathFolder}
               filterContent={filterContent}
               filterCategories={filterCategories}
-              locale={locale}
             />
           </Grid>
         ))}

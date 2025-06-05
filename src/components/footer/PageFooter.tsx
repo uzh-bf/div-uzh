@@ -1,20 +1,17 @@
 import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'
+import { useTranslationContext } from '../../lib/TranslationContext'
 import useMenuItems from '../../lib/useMenuItems'
 import useTranslations from '../../lib/useTranslations'
 import ContactPopup from '../feedback/ContactPopup'
 
-function PageFooter({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function PageFooter() {
+  const t = useTranslations()
+  const menuItems = useMenuItems()
+  const { locale } = useTranslationContext()
+
   const [contactOpen, setContactOpen] = useState(false)
-  const menuItems = useMenuItems({ messages })
   const date = new Date()
 
   return (
@@ -160,7 +157,6 @@ function PageFooter({
         <ContactPopup
           open={contactOpen}
           onClose={() => setContactOpen(false)}
-          messages={messages}
         />
       </Box>
     </Box>

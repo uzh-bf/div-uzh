@@ -8,16 +8,8 @@ import {
 import useTranslations from '../../lib/useTranslations'
 import ShareIcon from './ShareIcon'
 
-function Social({
-  name,
-  summary,
-  messages,
-}: {
-  name: string
-  summary: string
-  messages: Record<string, any>
-}) {
-  const t = useTranslations({ messages })
+function Social({ name, summary }: { name: string; summary: string }) {
+  const t = useTranslations()
   const url = typeof window !== 'undefined' ? `${window.location.href}/` : ''
   const subject = `${t('title')} - ${name}`
 

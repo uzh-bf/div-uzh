@@ -3,14 +3,8 @@ import ElementContentRow from '../content/ElementContentRow'
 import TextContentRow from '../content/TextContentRow'
 import IconsGrid from './IconsGrid'
 
-function IconsView({
-  messages,
-  locale,
-}: {
-  messages: Record<string, any>
-  locale: string
-}) {
-  const t = useTranslations({ messages })
+function IconsView() {
+  const t = useTranslations()
 
   return (
     <>
@@ -48,7 +42,7 @@ function IconsView({
       />
       <ElementContentRow
         description={t('icons.gridTitle')}
-        content={<IconsGrid messages={messages} locale={locale} />}
+        content={<IconsGrid />}
       />
     </>
   )

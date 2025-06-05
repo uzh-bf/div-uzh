@@ -3,15 +3,7 @@ import { useState } from 'react'
 import IconDialog from './IconDialog'
 import { IconBundleObject } from './useIcons'
 
-function IconTile({
-  icon,
-  messages,
-  locale,
-}: {
-  icon: IconBundleObject
-  messages: Record<string, any>
-  locale: string
-}) {
+function IconTile({ icon }: { icon: IconBundleObject }) {
   const [open, setOpen] = useState(false)
 
   return (
@@ -24,13 +16,7 @@ function IconTile({
           {icon.icon(icon.id)}
         </Box>
       </Button>
-      <IconDialog
-        open={open}
-        onClose={() => setOpen(false)}
-        icon={icon}
-        messages={messages}
-        locale={locale}
-      />
+      <IconDialog open={open} onClose={() => setOpen(false)} icon={icon} />
     </Box>
   )
 }

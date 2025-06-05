@@ -28,8 +28,6 @@ function Filter({
   toolFilters,
   mediaPages,
   toolPages,
-  messages,
-  locale,
 }: {
   mediaFilterCategories: MediaFilterCategory[]
   mediaFilters: MediaFilter[]
@@ -37,10 +35,8 @@ function Filter({
   toolFilters: ToolFilter[]
   mediaPages: MediaPage[]
   toolPages: ToolPage[]
-  messages: Record<string, any>
-  locale: string
 }) {
-  const t = useTranslations({ messages })
+  const t = useTranslations()
   const [expandFilter, setExpandFilter] = useState(true)
   const [filters, setFilters] = useLocalStorage<FilterState>(
     'selected-filters',
@@ -71,7 +67,6 @@ function Filter({
           }
           searchTerm={state.mediaTerm}
           setSearchTerm={(term: string) => dispatch(termMedia(term))}
-          messages={messages}
         />
         <TileGrid
           pathFolder="media"
@@ -81,7 +76,6 @@ function Filter({
           filterCategories={mediaFilterCategories}
           searchTerm={state.mediaTerm}
           message={t('toolbox.nothingFound')}
-          locale={locale}
         />
       </>
     ),
@@ -94,7 +88,6 @@ function Filter({
           setFilter={(f: SingleFilter[]) => dispatch(addTools(f))}
           searchTerm={state.toolsTerm}
           setSearchTerm={(term: string) => dispatch(termTools(term))}
-          messages={messages}
         />
         <TileGrid
           pathFolder="tools"
@@ -104,7 +97,6 @@ function Filter({
           filterCategories={toolFilterCategories}
           searchTerm={state.toolsTerm}
           message={t('toolbox.nothingFound')}
-          locale={locale}
         />
       </>
     ),
@@ -120,7 +112,6 @@ function Filter({
           setExpandFilter(true)
         }
       }}
-      messages={messages}
     >
       {tabsContent[state.selectedTab as keyof typeof tabsContent]}
     </Tabs>

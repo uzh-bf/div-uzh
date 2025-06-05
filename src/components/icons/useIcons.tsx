@@ -39,12 +39,8 @@ iconContext.keys().forEach((key) => {
   iconComponents[iconName] = iconContext(key).default as IconComponent
 })
 
-function useIcons({
-  messages,
-}: {
-  messages: Record<string, any>
-}): IconBundleObject[] {
-  const t = useTranslations({ messages })
+function useIcons(): IconBundleObject[] {
+  const t = useTranslations()
 
   const icons = useMemo(() => {
     const result: IconBundleObject[] = []

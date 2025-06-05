@@ -2,14 +2,8 @@ import { MediaPage } from '../../lib/types'
 import useTranslations from '../../lib/useTranslations'
 import DetailItem from '../content/DetailItem'
 
-function KeyDataMedia({
-  mediapage,
-  messages,
-}: {
-  mediapage: MediaPage
-  messages: Record<string, any>
-}) {
-  const t = useTranslations({ messages })
+function KeyDataMedia({ mediapage }: { mediapage: MediaPage }) {
+  const t = useTranslations()
 
   return (
     <div>
