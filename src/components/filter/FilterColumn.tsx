@@ -22,8 +22,8 @@ function FilterColumn({
   selected: SingleFilter[]
 }) {
   return (
-    <FormControl style={{ paddingLeft: '0.5em' }}>
-      <FormLabel style={{ color: 'black' }}>{category.display_name}</FormLabel>
+    <FormControl className="pl-2">
+      <FormLabel className="text-black">{category.display_name}</FormLabel>
       <FormGroup>
         {filters
           .filter((filter) => filter.filterCategory === category.name)

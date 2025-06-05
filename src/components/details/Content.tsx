@@ -51,7 +51,7 @@ function Content({
       </div>
       <Box
         marginTop="40px"
-        style={{ cursor: 'zoom-in' }}
+        className="cursor-zoom-in"
         onClick={() => setImageModalOpen(true)}
       >
         <img

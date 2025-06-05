@@ -21,7 +21,7 @@ function Header({
       <Box marginTop="40px">
         <Box display="flex" marginBottom="10px">
           <Chip
-            style={{ borderRadius: '8px' }}
+            className="rounded-md"
             label={tag}
             variant="outlined"
             color="primary"

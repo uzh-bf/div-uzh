@@ -10,7 +10,7 @@ function ScrollToTopComponent() {
       disableElevation
       variant="contained"
       color="secondary"
-      style={{ height: '60px', width: '60px' }}
+      className="h-[60px] w-[60px]"
     >
       <ExpandLessOutlinedIcon />
     </Button>

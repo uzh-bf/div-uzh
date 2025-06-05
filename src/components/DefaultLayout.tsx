@@ -61,7 +61,7 @@ function DefaultLayout({
             {children}
           </Box>
         </Box>
-        <Box style={{ background: 'white' }} marginTop="20px">
+        <Box marginTop="20px" className="bg-white">
           <Box
             margin="auto"
             width={{ xs: '95%', md: '80%', sm: '80%', lg: '1260px' }}

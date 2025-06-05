@@ -26,7 +26,7 @@ function MediaPage({
     <>
       <Head>
         <title>
-          ${t('title')} - {mediapage.title}
+          {t('title')} - {mediapage.title}
         </title>
         <meta charSet="utf-8" />
         <meta name="description" content={mediapage.subtitle} />

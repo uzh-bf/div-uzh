@@ -17,15 +17,10 @@ function IconColor({ setColor }: { setColor: (newColor: string) => void }) {
   return (
     <Grid container spacing={1}>
       {colors.map((color) => (
-        <Grid style={{ width: '20%' }} key={color}>
+        <Grid className="w-[20%]" key={color}>
           <CardActionArea
             onClick={() => setColor(color)}
-            style={{
-              borderRadius: 0,
-              width: '100%',
-              paddingTop: '100%',
-              position: 'relative',
-            }}
+            className="relative w-full rounded-none pt-[100%]"
           >
             <Box
               bgcolor={color}

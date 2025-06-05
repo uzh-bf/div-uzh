@@ -15,14 +15,7 @@ function ButtonBar({ messages }: { messages: Record<string, any> }) {
   if (visible) {
     return (
       <Grow in mountOnEnter unmountOnExit>
-        <Box
-          style={{
-            position: 'fixed',
-            bottom: '2rem',
-            right: '2rem',
-            cursor: 'pointer',
-          }}
-        >
+        <Box className="fixed bottom-8 right-8">
           <Grid container spacing={1}>
             <Grid>
               <ContactButton messages={messages} />

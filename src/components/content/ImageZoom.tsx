@@ -18,20 +18,11 @@ function ImageZoom({
     <Modal
       disableAutoFocus
       open={open}
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-      }}
+      className="flex items-center justify-center"
     >
       <>
         <IconButton
-          style={{
-            position: 'fixed',
-            right: '10px',
-            top: '10px',
-            zIndex: 1,
-          }}
+          className="fixed right-2 top-2 z-10"
           onClick={onClose}
           size="large"
         >
@@ -51,14 +42,7 @@ function ImageZoom({
             >
               <img
                 src={screenshot}
-                style={{
-                  cursor: 'zoom-out',
-                  width: 'auto',
-                  height: 'auto',
-                  maxWidth: '100%',
-                  maxHeight: '85vh',
-                  objectFit: 'contain',
-                }}
+                className="h-auto max-h-[85vh] w-auto max-w-full cursor-zoom-out object-contain"
                 alt={alt ?? 'screenshot'}
               />
             </Box>

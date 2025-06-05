@@ -14,7 +14,6 @@ function Search({
     <TextField
       id="search"
       placeholder={placeholder}
-      style={{ width: '12em' }}
       value={value}
       onChange={(e) => onChange(e.target.value)}
       variant="outlined"

@@ -41,13 +41,7 @@ function FilterTab({
   ) // display main filters first (true values first)
 
   return (
-    <Box
-      style={{
-        flexGrow: 1,
-        backgroundColor: 'white',
-      }}
-      marginBottom="1em"
-    >
+    <Box className="flex-grow bg-white" marginBottom="1em">
       <Collapse in={expandFilter}>
         <Box padding="1em 1em 1em 1em">
           <Box padding="1em 0 1.5em 0">
@@ -56,14 +50,14 @@ function FilterTab({
               justifyContent="space-between"
               alignItems="flex-start"
             >
-              <div style={{ justifyContent: 'flex-start' }}>
+              <div>
                 <Search
                   value={searchTerm}
                   onChange={setSearchTerm}
                   placeholder={t('toolbox.filters.search')}
                 />
               </div>
-              <div style={{ justifyContent: 'flex-start' }}>
+              <div>
                 <Button
                   disabled={selectedData.length <= 0 && searchTerm === ''}
                   onClick={() => {

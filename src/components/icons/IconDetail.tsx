@@ -52,7 +52,7 @@ function IconDetail({
           messages={messages}
         />
       </Grid>
-      <div className="-mt-4 mb-4 w-full rounded-md border border-solid bg-yellow-100 p-2 font-serif text-sm">
+      <div className="-mt-4 mb-4 w-full rounded-md bg-yellow-200 p-3 font-serif text-sm">
         <div>
           {t('icons.license.description1')}
           <span className="font-bold">{t('icons.license.attribution')}</span>

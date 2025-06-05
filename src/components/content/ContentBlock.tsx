@@ -23,10 +23,7 @@ function ContentBlock({
 
   return (
     <div className="-mt-8 rounded-md md:-mt-0">
-      <div
-        className="m-auto flex max-w-6xl flex-row shadow-md"
-        style={{ minHeight: '350px' }}
-      >
+      <div className="m-auto flex min-h-[350px] max-w-6xl flex-row shadow-md">
         <div className="w-1/2 flex-1">
           <div className="p-4 md:p-8">
             <Typography variant="h2">{title}</Typography>

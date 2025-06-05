@@ -45,46 +45,24 @@ function GridTile({
     <Link href={link} passHref legacyBehavior>
       <Grow in mountOnEnter unmountOnExit>
         <Box
+          className="relative w-full"
           style={{
             background: pickColor(page.title),
-            width: '100%',
             paddingTop: '100%',
-            position: 'relative',
           }}
         >
-          <CardActionArea
-            style={{
-              position: 'absolute',
-              top: 0,
-              left: 0,
-              bottom: 0,
-              right: 0,
-            }}
-          >
+          <CardActionArea className="absolute bottom-0 left-0 right-0 top-0">
             <Box height="100%" padding="48px 16px 16px 16px">
-              <Typography
-                variant="h2"
-                color="primary"
-                style={{ marginBottom: 13 }}
-              >
+              <Typography variant="h2" color="primary" className="mb-3">
                 {page.title}
               </Typography>
-              <Typography
-                variant="subtitle2"
-                color="primary"
-                style={{ marginBottom: 17 }}
-              >
+              <Typography variant="subtitle2" color="primary" className="mb-4">
                 {page.subtitle}
               </Typography>
               {chips.map((chip) => (
                 <Chip
                   key={chip}
-                  style={{
-                    borderRadius: '8px',
-                    marginRight: '8px',
-                    marginBottom: '8px',
-                    cursor: 'pointer',
-                  }}
+                  className="mb-2 mr-2 cursor-pointer rounded-md"
                   label={chip}
                   variant="outlined"
                   color="primary"

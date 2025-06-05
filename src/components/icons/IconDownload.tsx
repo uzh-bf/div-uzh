@@ -44,7 +44,6 @@ function IconDownload({
             `Format: ${format}, Size: ${size}`,
           ])
         }}
-        style={{ marginLeft: 'auto', marginRight: 0 }}
       >
         {t('icons.download')}
       </Button>

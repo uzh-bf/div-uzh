@@ -17,8 +17,7 @@ function IconTile({
   return (
     <Box>
       <Button
-        className="relative w-full hover:bg-gray-100"
-        style={{ paddingTop: '100%' }}
+        className="relative w-full pt-[100%] hover:bg-gray-100"
         onClick={() => setOpen(true)}
       >
         <Box className="absolute bottom-0 left-0 right-0 top-0">

@@ -34,7 +34,7 @@ function PageFooter({
               lg: 6,
             }}
           >
-            <Typography style={{ marginBottom: 20 }}>
+            <Typography className="mb-5">
               <b>{t('footer.partnerTitle')}</b>
             </Typography>
             <Grid container spacing={3}>
@@ -91,7 +91,7 @@ function PageFooter({
               lg: 3,
             }}
           >
-            <Typography style={{ marginBottom: 20 }}>
+            <Typography className="mb-5">
               <b>{t('footer.projectTitle')}</b>
             </Typography>
             <Typography>{t('footer.projectDesc')}</Typography>
@@ -104,7 +104,7 @@ function PageFooter({
               lg: 3,
             }}
           >
-            <Typography style={{ marginBottom: 20 }}>
+            <Typography className="mb-5">
               <b>{t('footer.structureTitle')}</b>
             </Typography>
             {menuItems.map((item) => (

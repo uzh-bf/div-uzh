@@ -45,12 +45,7 @@ function LanguageButtons({
             >
               DE
             </Typography>
-            <Typography
-              color="primary"
-              style={{ paddingBottom: '6px', paddingTop: '6px' }}
-            >
-              /
-            </Typography>
+            <Typography color="primary">/</Typography>
             <Typography
               color="primary"
               sx={{
