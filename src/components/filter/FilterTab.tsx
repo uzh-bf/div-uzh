@@ -116,12 +116,13 @@ function FilterTab({
       </Collapse>
       <Button
         onClick={() => setExpandFilter(!expandFilter)}
-        style={{
-          width: '100%',
-          height: '30px',
-        }}
+        className="h-6 w-full hover:bg-gray-100"
       >
-        {expandFilter ? <ExpandLessOutlinedIcon /> : <ExpandMoreOutlinedIcon />}
+        {expandFilter ? (
+          <ExpandLessOutlinedIcon className="text-black" />
+        ) : (
+          <ExpandMoreOutlinedIcon className="text-black" />
+        )}
       </Button>
     </Box>
   )
