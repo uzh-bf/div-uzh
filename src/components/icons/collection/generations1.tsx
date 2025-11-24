@@ -3,7 +3,7 @@ import { IconProps } from '../useIcons'
 function Icon({ id, fill }: IconProps) {
   return (
     <svg id={id} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-      <title>Generationen 1</title>
+      <title>Generationen</title>
       <g fill={fill ?? '#000000'}>
         <g>
           <path d="M78.1,122.19c-2.11,1.33-5.01,1.33-7.12,0-.93-.59-2.17-.31-2.76.63-.59.93-.31,2.17.63,2.76,1.69,1.07,3.66,1.63,5.69,1.63s4-.56,5.69-1.63c.93-.59,1.22-1.82.63-2.76-.59-.93-1.82-1.22-2.76-.63Z" />
