@@ -6,7 +6,7 @@ function IconsGrid() {
   const icons = useIcons()
 
   return (
-    <Grid container>
+    <Grid container spacing={2}>
       {icons.map((icon) => (
         <Grid
           key={icon.id}
@@ -14,7 +14,7 @@ function IconsGrid() {
             xs: 12,
             sm: 6,
             md: 4,
-            lg: 3,
+            lg: 2,
           }}
         >
           <IconTile icon={icon} />

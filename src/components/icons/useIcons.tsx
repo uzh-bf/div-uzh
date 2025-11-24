@@ -39,6 +39,13 @@ iconContext.keys().forEach((key) => {
   iconComponents[iconName] = iconContext(key).default as IconComponent
 })
 
+function humanizeId(id: string): string {
+  return id
+    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+    .replace(/([A-Za-z])([0-9]+)/g, '$1 $2')
+    .replace(/^./, (c) => c.toUpperCase())
+}
+
 function useIcons(): IconBundleObject[] {
   const t = useTranslations()
 
@@ -47,9 +54,16 @@ function useIcons(): IconBundleObject[] {
 
     // process the icons into the required format
     Object.entries(iconComponents).forEach(([id, Component]) => {
+      const key = `icons.single.${id}`
+      const rawName = t(key)
+      const name =
+        rawName === key || rawName === 'Translation not found!'
+          ? humanizeId(id)
+          : rawName
+
       result.push({
         id,
-        name: t(`icons.single.${id}`),
+        name,
         icon: (iconId: string, color?: string) => (
           <Component id={iconId} fill={color} />
         ),
