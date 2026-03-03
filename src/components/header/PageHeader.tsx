@@ -1,10 +1,12 @@
 import { Box, Chip, Typography } from '@mui/material'
 import Link from 'next/link'
+import { useTranslationContext } from '../../lib/TranslationContext'
 import useTranslations from '../../lib/useTranslations'
 import PageMenu from './Menu'
 
 function Header({ tag, link }: { tag: string; link: string }) {
   const t = useTranslations()
+  const { locale } = useTranslationContext()
 
   return (
     <>
@@ -20,7 +22,7 @@ function Header({ tag, link }: { tag: string; link: string }) {
           <PageMenu link={link} />
         </Box>
         <Box display="flex">
-          <Link href="/" passHref legacyBehavior>
+          <Link href={`/${locale}`} passHref legacyBehavior>
             <Typography variant="h1" color="primary">
               {t('title')}
             </Typography>
