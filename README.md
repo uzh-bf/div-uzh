@@ -1,5 +1,6 @@
 # Digital Visualizations
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build](https://github.com/uzh-bf/div-uzh/actions/workflows/build.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/build.yml)
 [![Lint](https://github.com/uzh-bf/div-uzh/actions/workflows/check-lint.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/check-lint.yml)
 [![Types](https://github.com/uzh-bf/div-uzh/actions/workflows/check-types.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/check-types.yml)
