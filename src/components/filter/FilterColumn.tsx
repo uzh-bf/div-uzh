@@ -23,7 +23,9 @@ function FilterColumn({
 }) {
   return (
     <FormControl className="pl-2">
-      <FormLabel className="text-black">{category.display_name}</FormLabel>
+      <FormLabel className="text-black" focused={false}>
+        {category.display_name}
+      </FormLabel>
       <FormGroup>
         {filters
           .filter((filter) => filter.filterCategory === category.name)
