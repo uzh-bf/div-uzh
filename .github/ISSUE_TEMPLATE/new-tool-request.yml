@@ -1,0 +1,131 @@
+name: New Tool Request
+description: Suggest a new tool for the DIV catalog
+title: "[Tool]: "
+labels: ["new-tool"]
+body:
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      placeholder: e.g. Canva
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Brief description of what the tool does and why it is useful for teaching.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Complexity
+      options:
+        - Low
+        - Medium
+        - High
+
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Platforms
+      options:
+        - label: macOS
+        - label: Windows
+        - label: Linux
+        - label: iOS
+        - label: Android
+
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options:
+        - Free
+        - Freemium
+        - Paid
+
+  - type: checkboxes
+    id: softwaretype
+    attributes:
+      label: Software type
+      options:
+        - label: Online-Tool
+        - label: Software / App
+        - label: Code-Based
+
+  - type: checkboxes
+    id: visualization-types
+    attributes:
+      label: Visualization types
+      options:
+        - label: 3D-Modell
+        - label: Animation
+        - label: Chart
+        - label: Film / Erklaervideos
+        - label: Grafik
+        - label: Map
+        - label: Praesentation
+        - label: Screen-Recording
+        - label: Wordle
+
+  - type: checkboxes
+    id: output-formats
+    attributes:
+      label: Output formats
+      options:
+        - label: Bild
+        - label: Code
+        - label: Inspiration
+        - label: PDF
+        - label: PowerPoint
+        - label: Video
+        - label: Website / iFrame to Embed
+
+  - type: textarea
+    id: ai-capabilities
+    attributes:
+      label: AI capabilities
+      description: If this is an AI-powered tool, describe its AI features (e.g. text generation, image generation, code assistance, translation, summarization).
+      placeholder: e.g. text generation, image generation, chatbot
+
+  - type: dropdown
+    id: data-privacy
+    attributes:
+      label: Data privacy
+      description: How does the tool handle user input data?
+      options:
+        - No training on input
+        - Opt-out available
+        - Input used for training
+        - Unknown
+
+  - type: checkboxes
+    id: ai-hosting
+    attributes:
+      label: AI hosting region
+      description: Where is the AI model hosted / where is data processed?
+      options:
+        - label: Local / On-Premise
+        - label: Switzerland
+        - label: EU
+        - label: US
+        - label: China
+        - label: Other / Unknown
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Any other information, screenshots, or links.
