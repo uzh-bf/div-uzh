@@ -25,24 +25,18 @@ Site content and pages are stored as MDX files under the `content/` directory; s
 
 This repository is the canonical source for the public website. Editors and maintainers use it to author content, review changes, and deploy updates to the live site.
 
-## Content editing and CMS
-
-### Access
-
-The project includes a Netlify CMS configuration to provide a web-based editing interface. Access to the CMS requires repository permissions.
-
-### Workflow
-
-Edits made via the CMS are committed to the `dev` branch and should be reviewed and merged before being published to the public site.
-
 ## Local development
+
+### Prerequisites
+
+This project uses [Volta](https://volta.sh/) for automatic Node.js and pnpm version management. Install Volta, then the correct versions will be set up automatically.
 
 ### Install
 
-Install dependencies with npm (yarn is not supported for local development in this project):
+Install dependencies with pnpm:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Run
@@ -50,7 +44,7 @@ npm install
 Start the development server with:
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open http://localhost:3000 after starting the dev server.

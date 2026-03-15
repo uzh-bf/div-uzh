@@ -1,5 +1,4 @@
-// ! Type definitions for objects fetched from netlify CMS
-// ! This file is NOT auto-generated and needs to be kept in sync with the config.yml file
+// Type definitions for content objects used across the site
 
 export interface Blogpost {
   slug: string // identifier_field
