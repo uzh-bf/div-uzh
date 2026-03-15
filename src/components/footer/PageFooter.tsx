@@ -1,3 +1,4 @@
+import GitHubIcon from '@mui/icons-material/GitHub'
 import { Box, Divider, Grid, Typography } from '@mui/material'
 import Link from 'next/link'
 import { useState } from 'react'
@@ -152,7 +153,24 @@ function PageFooter() {
             onClick={() => setContactOpen(true)}
           >
             {t('footer.contactLink')}
-          </Typography>
+          </Typography>{' '}
+          |{' '}
+          <Link
+            passHref
+            href="https://github.com/uzh-bf/div-uzh"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              color: '#F088A5',
+              textDecoration: 'none',
+              cursor: 'pointer',
+            }}
+          >
+            <GitHubIcon
+              sx={{ fontSize: '1em', verticalAlign: 'middle', mr: '2px' }}
+            />
+            {t('footer.githubLink')}
+          </Link>
         </div>
         <ContactPopup
           open={contactOpen}

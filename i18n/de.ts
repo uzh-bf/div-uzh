@@ -20,6 +20,7 @@ const DETranslations = {
     impressumLink: 'Impressum und Datenschutzerklärung',
     linkURL: '/de/impressum',
     contactLink: 'Kontakt',
+    githubLink: 'GitHub',
   },
   toolbox: {
     title: 'Werkzeugkasten',

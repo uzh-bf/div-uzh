@@ -20,6 +20,7 @@ const ENTranslations = {
     impressumLink: 'Legal Notice and Privacy Policy',
     linkURL: '/en/impressum',
     contactLink: 'Contact',
+    githubLink: 'GitHub',
   },
   toolbox: {
     title: 'Toolbox',
