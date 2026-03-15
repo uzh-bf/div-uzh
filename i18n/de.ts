@@ -57,6 +57,9 @@ const DETranslations = {
     edulicense: 'Hochschullizenz',
     dataLocation: 'Datenstandort',
     softwaretype: 'Softwaretyp',
+    aiCapabilities: 'KI-Fähigkeiten',
+    dataPrivacy: 'Datenschutz',
+    aiHosting: 'KI-Hosting-Region',
   },
   icons: {
     title: 'Icons',

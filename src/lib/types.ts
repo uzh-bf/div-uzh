@@ -98,4 +98,7 @@ export interface ToolPage {
   link: string
   image: string
   filterAttributes: string[] | null // relation to ToolFilter.name (multiple)
+  aiCapabilities?: string | null
+  dataPrivacy?: string | null
+  aiHosting?: string[] | null
 }

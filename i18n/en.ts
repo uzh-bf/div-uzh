@@ -57,6 +57,9 @@ const ENTranslations = {
     edulicense: 'University license',
     dataLocation: 'Data location',
     softwaretype: 'Software type',
+    aiCapabilities: 'AI capabilities',
+    dataPrivacy: 'Data privacy',
+    aiHosting: 'AI hosting region',
   },
   icons: {
     title: 'Icons',

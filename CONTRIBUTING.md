@@ -49,6 +49,11 @@ The site runs at `http://localhost:3000`.
      - macOS
      - Windows
      - Online-Tool
+   # Optional AI fields (omit if not applicable):
+   aiCapabilities: Text generation, image generation  # free text
+   dataPrivacy: Opt-out available  # "No training on input" | "Opt-out available" | "Input used for training" | "Unknown"
+   aiHosting:                      # hosting regions (must also appear in filterAttributes)
+     - US
    ---
    ```
 
