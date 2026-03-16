@@ -39,3 +39,6 @@ tsconfig.tsbuildinfo
 
 # vs code
 .vscode
+
+# AI Agents
+.factory/

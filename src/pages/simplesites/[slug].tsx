@@ -25,46 +25,50 @@ function Simplesite({ simplesite }: { simplesite: SimpleSite }) {
     showContactHint,
     showBackButton,
   } = simplesite
-  let textComponents: React.ReactNode[] = []
   const color = pickColor(title)
 
-  if (textBlocks != null) {
-    const orderedTextBlocks = sortBy(textBlocks, [prop('order'), 'asc'])
-    textComponents = textComponents.concat(
-      orderedTextBlocks.map((block) => (
-        <TextBlock
-          key={block.title}
-          title={block.title}
-          content={<ParsedText content={block.content} />}
-        />
-      ))
-    )
-  }
+  const allBlocks = [
+    ...(textBlocks ?? []).map((b) => ({
+      type: 'text' as const,
+      order: b.order,
+      data: b,
+    })),
+    ...(multiColumnBlocks ?? []).map((b) => ({
+      type: 'multiColumn' as const,
+      order: b.order,
+      data: b,
+    })),
+    ...(gridBlocks ?? []).map((b) => ({
+      type: 'grid' as const,
+      order: b.order,
+      data: b,
+    })),
+  ]
 
-  if (multiColumnBlocks != null) {
-    const orderedMultiColumnBlocks = sortBy(multiColumnBlocks, [
-      prop('order'),
-      'asc',
-    ])
-    textComponents = textComponents.concat(
-      orderedMultiColumnBlocks.map((block) => (
-        <MultiColumnBlock
-          key={block.title}
-          color={color}
-          multiColumnBlock={block}
-        />
-      ))
-    )
-  }
+  const orderedBlocks = sortBy(allBlocks, [prop('order'), 'asc'])
 
-  if (gridBlocks != null) {
-    const orderedGridBlocks = sortBy(gridBlocks, [prop('order'), 'asc'])
-    textComponents = textComponents.concat(
-      orderedGridBlocks.map((block) => (
-        <GridBlock key={block.title} gridBlock={block} />
-      ))
-    )
-  }
+  const textComponents: React.ReactNode[] = orderedBlocks.map((block) => {
+    switch (block.type) {
+      case 'text':
+        return (
+          <TextBlock
+            key={block.data.title}
+            title={block.data.title}
+            content={<ParsedText content={block.data.content} />}
+          />
+        )
+      case 'multiColumn':
+        return (
+          <MultiColumnBlock
+            key={block.data.title}
+            color={color}
+            multiColumnBlock={block.data}
+          />
+        )
+      case 'grid':
+        return <GridBlock key={block.data.title} gridBlock={block.data} />
+    }
+  })
 
   if (showContactHint === 'true') {
     textComponents.push(<ContactHint color={color} />)

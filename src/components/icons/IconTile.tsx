@@ -7,10 +7,12 @@ function IconTile({ icon }: { icon: IconBundleObject }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <Box>
+    <Box className="flex flex-col items-center">
       <Button
         className="relative w-full pt-[100%] hover:bg-gray-100"
         onClick={() => setOpen(true)}
+        title={icon.name}
+        aria-label={icon.name}
       >
         <Box className="absolute bottom-0 left-0 right-0 top-0">
           {icon.icon(icon.id)}
