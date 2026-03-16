@@ -28,9 +28,21 @@ function Simplesite({ simplesite }: { simplesite: SimpleSite }) {
   const color = pickColor(title)
 
   const allBlocks = [
-    ...(textBlocks ?? []).map((b) => ({ type: 'text' as const, order: b.order, data: b })),
-    ...(multiColumnBlocks ?? []).map((b) => ({ type: 'multiColumn' as const, order: b.order, data: b })),
-    ...(gridBlocks ?? []).map((b) => ({ type: 'grid' as const, order: b.order, data: b })),
+    ...(textBlocks ?? []).map((b) => ({
+      type: 'text' as const,
+      order: b.order,
+      data: b,
+    })),
+    ...(multiColumnBlocks ?? []).map((b) => ({
+      type: 'multiColumn' as const,
+      order: b.order,
+      data: b,
+    })),
+    ...(gridBlocks ?? []).map((b) => ({
+      type: 'grid' as const,
+      order: b.order,
+      data: b,
+    })),
   ]
 
   const orderedBlocks = sortBy(allBlocks, [prop('order'), 'asc'])
