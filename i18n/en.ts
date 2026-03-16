@@ -20,6 +20,7 @@ const ENTranslations = {
     impressumLink: 'Legal Notice and Privacy Policy',
     linkURL: '/en/impressum',
     contactLink: 'Contact',
+    githubLink: 'GitHub',
   },
   toolbox: {
     title: 'Toolbox',
@@ -56,6 +57,9 @@ const ENTranslations = {
     edulicense: 'University license',
     dataLocation: 'Data location',
     softwaretype: 'Software type',
+    aiCapabilities: 'AI capabilities',
+    dataPrivacy: 'Data privacy',
+    aiHosting: 'AI hosting region',
   },
   icons: {
     title: 'Icons',

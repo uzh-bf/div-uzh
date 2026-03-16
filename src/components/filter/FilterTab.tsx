@@ -34,7 +34,7 @@ function FilterTab({
   const t = useTranslations()
   const [expandFilter, setExpandFilter] = useState(true)
   const orderedFilterCategories = sortBy(
-    filterCategories,
+    filterCategories.filter((c) => c.name !== 'AI-Hosting'),
     (category) => !category.mainfilter
   ) // display main filters first (true values first)
 

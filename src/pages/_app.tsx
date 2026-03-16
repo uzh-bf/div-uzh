@@ -5,7 +5,20 @@ import { useEffect } from 'react'
 import '../globals.css'
 import { TranslationProvider } from '../lib/TranslationContext'
 import useTheme from '../lib/useTheme'
-import '../styles/fonts.css'
+
+import { Bitter, IBM_Plex_Sans } from 'next/font/google'
+
+const ibmPlexSans = IBM_Plex_Sans({
+  subsets: ['latin'],
+  weight: ['300', '400', '700'],
+  variable: '--font-ibm-plex-sans',
+})
+
+const bitter = Bitter({
+  subsets: ['latin'],
+  weight: ['300', '400'],
+  variable: '--font-bitter',
+})
 
 const MATOMO_URL = process.env.NEXT_PUBLIC_MATOMO_URL
 const MATOMO_SITE_ID = process.env.NEXT_PUBLIC_MATOMO_SITE_ID
@@ -24,7 +37,9 @@ function App({ Component, pageProps }: AppProps) {
     <StyledEngineProvider injectFirst>
       <ThemeProvider theme={theme}>
         <TranslationProvider locale={locale} messages={messages}>
-          <Component {...pageProps} />
+          <main className={`${ibmPlexSans.variable} ${bitter.variable}`}>
+            <Component {...pageProps} />
+          </main>
         </TranslationProvider>
       </ThemeProvider>
     </StyledEngineProvider>

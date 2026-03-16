@@ -20,6 +20,7 @@ const DETranslations = {
     impressumLink: 'Impressum und Datenschutzerklärung',
     linkURL: '/de/impressum',
     contactLink: 'Kontakt',
+    githubLink: 'GitHub',
   },
   toolbox: {
     title: 'Werkzeugkasten',
@@ -56,6 +57,9 @@ const DETranslations = {
     edulicense: 'Hochschullizenz',
     dataLocation: 'Datenstandort',
     softwaretype: 'Softwaretyp',
+    aiCapabilities: 'KI-Fähigkeiten',
+    dataPrivacy: 'Datenschutz',
+    aiHosting: 'KI-Hosting-Region',
   },
   icons: {
     title: 'Icons',
