@@ -1,17 +1,61 @@
 # Digital Visualizations
 
-## About this Repository
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Build](https://github.com/uzh-bf/div-uzh/actions/workflows/build.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/build.yml)
+[![Lint](https://github.com/uzh-bf/div-uzh/actions/workflows/check-lint.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/check-lint.yml)
+[![Types](https://github.com/uzh-bf/div-uzh/actions/workflows/check-types.yml/badge.svg)](https://github.com/uzh-bf/div-uzh/actions/workflows/check-types.yml)
 
-This repository contains all website data and code corresponding to the "digital visualizations" project at the Teaching Center of the Department Finance (University of Zurich): [www.div.uzh.ch](https://www.div.uzh.ch)
+Digital Visualizations is the public website for the Teaching Center of the Department of Finance at the University of Zurich. This repository contains the site's source code, content, and assets.
 
-## Project Structure
+## Key points
 
-The project is structured in a way that development can take place on the (default) dev-branch, while only finished and deployed versions of the site should be merged into the master-branch. Furthermore, all content of the development branch is automatically deployed to Vercel under [https://div-uzh.vercel.app](https://div-uzh.vercel.app).
+### Website
 
-Thanks to the included netlifyCMS, most of the content can be modified with an easy UI under [https://div-uzh.vercel.app/admin/index.html](https://div-uzh.vercel.app/admin/index.html). Please consider the following things when working with the CMS:
+The site is published at www.div.uzh.ch.
 
-- In order to log into the CMS, you need corresponding access rights to this repository
-- Everything you change will be commited onto the dev-branch of this repository in your name
-- Things changed through the CMS and committed to the dev-branch will not be automatically deployed to the project website [www.div.uzh.ch](https://www.div.uzh.ch)
+### Tech stack
 
-As the website is mainly build upon `NextJS` and `React`, a local instance on [http://localhost:3000](http://localhost:3000) can easily be run by using the commands `npm run dev` or `yarn dev`.
+Next.js, React, TypeScript, Tailwind CSS, MUI (Material UI), and MDX for content pages.
+
+### Content
+
+Site content and pages are stored as MDX files under the `content/` directory; static assets are in `public/`.
+
+## Repository purpose
+
+This repository is the canonical source for the public website. Editors and maintainers use it to author content, review changes, and deploy updates to the live site.
+
+## Local development
+
+### Prerequisites
+
+This project uses [Volta](https://volta.sh/) for automatic Node.js and pnpm version management. Install Volta, then the correct versions will be set up automatically.
+
+### Install
+
+Install dependencies with pnpm:
+
+```bash
+pnpm install
+```
+
+### Run
+
+Start the development server with:
+
+```bash
+pnpm dev
+```
+
+Open http://localhost:3000 after starting the dev server.
+
+## Icons license and attribution
+
+The icons included with the project (see `src/components/icons/collection/LICENSE.md`) are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY‑NC‑ND 4.0).
+
+- Follow the attribution and citation instructions in `src/components/icons/collection/LICENSE.md` when reusing these icons.
+- These icons are not permitted for commercial use and may not be modified or redistributed in adapted form.
+
+## Further information
+
+For contribution guidelines, build scripts, or deployment details, see the repository files or contact the project maintainers.

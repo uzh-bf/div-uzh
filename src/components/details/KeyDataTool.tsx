@@ -30,6 +30,24 @@ function KeyDataTool({ toolpage }: { toolpage: ToolPage }) {
           value={toolpage.softwaretype.join(', ')}
         />
       )}
+      {toolpage.aiCapabilities && (
+        <DetailItem
+          name={t('tools.aiCapabilities')}
+          value={toolpage.aiCapabilities}
+        />
+      )}
+      {toolpage.dataPrivacy && (
+        <DetailItem
+          name={t('tools.dataPrivacy')}
+          value={toolpage.dataPrivacy}
+        />
+      )}
+      {toolpage.aiHosting && (
+        <DetailItem
+          name={t('tools.aiHosting')}
+          value={toolpage.aiHosting.join(', ')}
+        />
+      )}
     </>
   )
 }

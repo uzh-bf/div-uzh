@@ -1,5 +1,5 @@
 import { Box, NoSsr } from '@mui/material'
-import React, { useEffect, useState } from 'react'
+import React, { useMemo } from 'react'
 import { useTranslationContext } from '../lib/TranslationContext'
 import ButtonBar from './footer/ButtonBar'
 import PageFooter from './footer/PageFooter'
@@ -16,18 +16,15 @@ function DefaultLayout({
   title: string
   onClick?: () => void
 }) {
-  const [link, setLink] = useState('/')
   const { locale } = useTranslationContext()
 
-  useEffect(() => {
+  const link = useMemo(() => {
+    if (typeof window === 'undefined') return '/'
     const regex = new RegExp(`/${locale}`, 'g')
     const currentPath = window.location.pathname
-    const currentSite =
-      currentPath.match(regex) !== null
-        ? currentPath.replace(currentPath.match(regex)![0], '')
-        : '/'
-
-    setLink(currentSite)
+    return currentPath.match(regex) !== null
+      ? currentPath.replace(currentPath.match(regex)![0], '')
+      : '/'
   }, [locale])
 
   return (
