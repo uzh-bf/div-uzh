@@ -7,7 +7,7 @@ function IconTile({ icon }: { icon: IconBundleObject }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <Box className="flex flex-col items-center gap-y-2">
+    <Box className="flex flex-col items-center">
       <Button
         className="relative w-full pt-[100%] hover:bg-gray-100"
         onClick={() => setOpen(true)}
@@ -18,9 +18,6 @@ function IconTile({ icon }: { icon: IconBundleObject }) {
           {icon.icon(icon.id)}
         </Box>
       </Button>
-      <p className="mt-1 text-balance text-center text-sm leading-snug">
-        {icon.name}
-      </p>
       <IconDialog open={open} onClose={() => setOpen(false)} icon={icon} />
     </Box>
   )

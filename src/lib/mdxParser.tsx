@@ -10,7 +10,9 @@ function ParsedText({ content }: { content: string }) {
     .use(rehypeStringify)
     .processSync(content).value
 
-  return <div dangerouslySetInnerHTML={{ __html: output }} />
+  return (
+    <div className="parsed-text" dangerouslySetInnerHTML={{ __html: output }} />
+  )
 }
 
 export default ParsedText

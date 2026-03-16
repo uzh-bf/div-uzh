@@ -1,10 +1,12 @@
 import { Grid } from '@mui/material'
 import IconTile from './IconTile'
-import useIcons from './useIcons'
+import type { IconBundleObject } from './useIcons'
 
-function IconsGrid() {
-  const icons = useIcons()
+type IconsGridProps = {
+  icons: IconBundleObject[]
+}
 
+function IconsGrid({ icons }: IconsGridProps) {
   return (
     <Grid container spacing={2}>
       {icons.map((icon) => (
