@@ -1,6 +1,25 @@
 {
   "name": "div",
   "version": "1.0.0",
+  "description": "Digital Visualizations – tool and media catalog for university teaching",
+  "homepage": "https://www.div.uzh.ch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uzh-bf/div-uzh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uzh-bf/div-uzh/issues"
+  },
+  "author": "Department of Finance, University of Zurich",
+  "license": "MIT",
+  "keywords": [
+    "digital-visualizations",
+    "teaching-tools",
+    "university",
+    "catalog",
+    "nextjs",
+    "mdx"
+  ],
   "packageManager": "pnpm@10.32.1",
   "scripts": {
     "dev": "NODE_ENV=development next",
