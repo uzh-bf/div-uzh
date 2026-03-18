@@ -49,6 +49,10 @@ pnpm dev
 
 Open http://localhost:3000 after starting the dev server.
 
+## Analytics
+
+The production site uses Matomo for privacy-friendly web analytics. If you fork this project, update the Matomo variables in `.env.example` or leave them unset to disable analytics.
+
 ## Icons license and attribution
 
 The icons included with the project (see `src/components/icons/collection/LICENSE.md`) are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY‑NC‑ND 4.0).
