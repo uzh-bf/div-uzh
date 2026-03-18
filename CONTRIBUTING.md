@@ -12,7 +12,7 @@ Thank you for your interest in contributing to the DIV tool and media catalog!
 ### Setup
 
 ```bash
-git clone https://github.com/uzh/div-uzh.git
+git clone https://github.com/uzh-bf/div-uzh.git
 cd div-uzh
 pnpm install
 pnpm dev
